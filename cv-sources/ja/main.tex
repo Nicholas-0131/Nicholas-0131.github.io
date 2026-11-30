@@ -20,21 +20,16 @@
 }
 
 % English and Latin characters
-\setmainfont[
-  Ligatures=TeX
-]{TeX Gyre Termes}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont[Ligatures=TeX]{TeX Gyre Termes}}{\setmainfont[Ligatures=TeX,Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}}
 
-% Japanese serif font
-\setCJKmainfont[
-  BoldFont=Yu Mincho Demibold,
-  AutoFakeSlant=true
-]{Yu Mincho}
-
-% Japanese sans-serif font
-\setCJKsansfont[
-  BoldFont=Yu Gothic Bold
-]{Yu Gothic}
-
+% Preserve Yu fonts when available; use open Japanese fonts otherwise.
+\IfFontExistsTF{Yu Mincho}{
+  \setCJKmainfont[BoldFont=Yu Mincho Demibold,AutoFakeSlant=true]{Yu Mincho}
+  \setCJKsansfont[BoldFont=Yu Gothic Bold]{Yu Gothic}
+}{
+  \setCJKmainfont[BoldFont=Noto Serif CJK JP Bold,AutoFakeSlant=true]{Noto Serif CJK JP}
+  \setCJKsansfont{Noto Sans CJK JP}
+}
 
 \definecolor{navy}{HTML}{183650}
 \hypersetup{
@@ -84,7 +79,7 @@
 
 微分幾何学、幾何解析学、凸幾何学、および
 カケヤ問題とその関連問題。
-特に、凸カケヤ集合とその変種、極値的な幾何配置、
+特に、凸 S-掛谷集合とその変種、極値的な幾何配置、
 ならびに凸性や幾何学的制約のもとでの
 面積・直径・周長の相互関係に関心を持つ。
 
@@ -104,22 +99,15 @@
 \section*{研究活動}
 
 \entry
-{凸カケヤ集合に関する研究}
+{「新荷学者計画」：凸 S-掛谷集合の研究}
 {2026年9月～現在}
 {指導教員：王作勤教授（中国科学技術大学）}
 
 \begin{itemize}
-  \item
-  あらゆる方向の長さ1の線分を含む凸集合について、
-  面積・直径・周長の間の定量的関係を研究している。
-
-  \item
-  極値的な幾何配置、幾何不等式、
-  および凸体の極限挙動を考察している。
-
-  \item
-  支持超平面、支持関数、凸包など、
-  凸幾何学の関連手法を研究している。
+\item 与えられた平面集合 $S$ を各角度で回転し、適切に平行移動した像を含む凸集合を対象に、面積・直径・周長の定量的な関係を研究しています。
+\item 極値的な配置、幾何学的不等式、極値配置の安定性、および凸体の極限挙動を探究しています。
+\item 支持超平面、支持関数、凸包など、凸幾何学の手法を学び、活用しています。
+\item 「新荷学者計画」の研究課題として匿名審査に合格し、研究計画の口頭審査で「優秀」の評価を受けました。
 \end{itemize}
 
 \section*{数学論文・執筆活動}
@@ -144,7 +132,7 @@
 
 \section*{学術活動}
 \begin{itemize}
-\item \textbf{2026年11月20--22日：} Riemann200 会議（中国・深圳）に参加予定。
+\item \textbf{2026年11月：}リーマン生誕200周年記念国際会議（Riemann200）に参加（中国・深圳）。
 \end{itemize}
 \section*{受賞歴・表彰}
 

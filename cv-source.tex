@@ -1,7 +1,7 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage[margin=1.8cm,top=1.55cm,bottom=1.55cm]{geometry}
 \usepackage{fontspec,xcolor,enumitem,titlesec,hyperref,tabularx,parskip}
-\setmainfont{TeX Gyre Termes}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}}
 \definecolor{navy}{HTML}{183650}
 \hypersetup{colorlinks=true,urlcolor=navy}
 \setlength{\parindent}{0pt}
@@ -19,7 +19,7 @@ Hefei, China \quad\textbar\quad \href{mailto:shuyiy@mail.ustc.edu.cn}{shuyiy@mai
 \end{center}
 \vspace{-7pt}
 \section*{Research Interests}
-Differential geometry, geometric analysis, convex geometry, and Kakeya-type problems. Particularly interested in convex Kakeya sets and related variants, extremal geometric configurations, and relationships among convexity, geometric constraints, area, diameter, and perimeter.
+Differential geometry, geometric analysis, convex geometry, and Kakeya-type problems. Particularly interested in convex S-Kakeya sets and related variants, extremal geometric configurations, and relationships among convexity, geometric constraints, area, diameter, and perimeter.
 \section*{Education}
 \entry{University of Science and Technology of China (USTC)}{Sep 2025--Present}{School of the Gifted Young; Undergraduate studies in mathematics (pure mathematics track)}
 Admitted through the Special Class for Gifted Young Students selection process with Category A qualification.
@@ -27,11 +27,12 @@ Admitted through the Special Class for Gifted Young Students selection process w
 \textbf{Mathematics coursework:} Mathematical Analysis (B1, B2, B3), Linear Algebra (B1, B2), Foundations of Algebra, Foundations of Geometry, Ordinary Differential Equations, Partial Differential Equations, Differential Geometry, Differentiable Manifolds.\\
 \textbf{Physics coursework:} Mechanics, Electromagnetism, University Physics Laboratory.
 \section*{Research Experience}
-\entry{Research on Convex Kakeya Sets}{Sep 2026--Present}{Advisor: Prof. Zuoqin Wang, USTC}
+\entry{Xinhe Scholars Program: Convex S-Kakeya Sets}{Sep 2026--Present}{Advisor: Prof. Zuoqin Wang, USTC}
 \begin{itemize}
-\item Investigating convex sets containing unit line segments in every direction and quantitative relationships among area, diameter, and perimeter.
-\item Exploring extremal configurations, geometric inequalities, and limiting behavior of convex bodies.
+\item Investigating convex sets that contain a suitably translated copy of a prescribed planar set $S$ at every rotation angle, with a focus on quantitative relationships among area, diameter, and perimeter.
+\item Exploring extremal configurations, geometric inequalities, stability of extremal configurations, and limiting behavior of convex bodies.
 \item Studying supporting hyperplanes, support functions, convex hulls, and related methods of convex geometry.
+\item The Xinhe Scholars Program project passed blind review, and its proposal defense was rated “Excellent.”
 \end{itemize}
 \section*{Independent Mathematical Manuscript}
 \textbf{Some Geometric Properties of Hyperbolic Plane}\hfill{\small 2026}\par
@@ -43,7 +44,7 @@ Admitted through the Special Class for Gifted Young Students selection process w
 \end{itemize}
 \section*{Academic Activities}
 \begin{itemize}
-\item \textbf{Nov 20--22, 2026:} Planned attendance at the Riemann200 conference, Shenzhen, China.
+\item \textbf{November 2026:} Attended the Riemann Bicentennial Conference (Riemann200), Shenzhen, China.
 \end{itemize}
 \section*{Honors and Awards}
 \begin{itemize}

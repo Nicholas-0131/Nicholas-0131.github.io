@@ -1,4 +1,4 @@
-\documentclass[10pt,a4paper,fontset=windows]{ctexart}
+\documentclass[10pt,a4paper,fontset=none]{ctexart}
 
 \usepackage[
   margin=1.8cm,
@@ -16,10 +16,16 @@
 }
 
 % English font
-\setmainfont{TeX Gyre Termes}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}}
 
-% Chinese fonts are automatically
-% configured by ctex (fontset=windows).
+% Preserve the Windows fonts when available; use open CJK fonts otherwise.
+\IfFontExistsTF{SimSun}{
+  \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
+  \setCJKsansfont{SimHei}
+}{
+  \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold,AutoFakeSlant=true]{Noto Serif CJK SC}
+  \setCJKsansfont{Noto Sans CJK SC}
+}
 
 \definecolor{navy}{HTML}{183650}
 
@@ -63,7 +69,7 @@
 \end{center}
 \vspace{-7pt}
 \section*{研究兴趣}
-微分几何、几何分析、凸几何与 Kakeya 型问题。主要关注凸 Kakeya 集及相关变形问题、极值几何构型，以及凸性和几何约束与面积、直径、周长等几何量之间的关系。
+微分几何、几何分析、凸几何与 Kakeya 型问题。主要关注凸 S-Kakeya 集合及相关变形问题、极值几何构型，以及凸性和几何约束与面积、直径、周长等几何量之间的关系。
 \section*{教育背景}
 \entry{中国科学技术大学}{2025.09--至今}{少年班学院 · 数学方向本科生（纯数学方向）}
 2025 年获得中国科学技术大学少年班及创新试点班招生选拔 A 档资格并入学。
@@ -71,11 +77,12 @@
 \textbf{大学数学课程：} 数学分析（B1、B2、B3）、线性代数（B1、B2）、代数学基础、几何学基础、常微分方程、偏微分方程、微分几何、微分流形。\\
 \textbf{大学物理课程：} 力学、电磁学、大学物理实验。
 \section*{科研经历}
-\entry{凸 Kakeya 集的研究}{2026.09--至今}{指导教师：王作勤教授，中国科学技术大学}
+\entry{新荷学者计划：凸 S-Kakeya 集合的研究}{2026.09--至今}{指导教师：王作勤教授，中国科学技术大学}
 \begin{itemize}
-\item 研究在每个方向上均包含单位线段的凸集，关注其面积、直径、周长等几何量之间的定量关系。
-\item 探索极值构型、相关几何不等式及凸体在极限过程中的行为。
+\item 研究包含给定平面集合 $S$ 在各旋转方向下适当平移副本的凸集，关注面积、直径和周长之间的定量关系。
+\item 探索极值构型、相关几何不等式，以及极值构型的稳定性和凸体的极限行为。
 \item 学习并应用支撑超平面、支撑函数、凸包等凸几何工具。
+\item 新荷学者计划项目已通过盲审，开题答辩获评“优秀”。
 \end{itemize}
 \section*{独立数学论文写作}
 \textbf{《双曲平面的一些几何性质》}\hfill{\small 2026}\par
@@ -87,7 +94,7 @@
 \end{itemize}
 \section*{学术活动}
 \begin{itemize}
-\item \textbf{2026.11.20--22：} 计划参加 Riemann200 会议，中国深圳。
+\item \textbf{2026年11月：}参加黎曼诞辰200周年学术会议（Riemann200），中国深圳。
 \end{itemize}
 \section*{荣誉与奖项}
 \begin{itemize}
