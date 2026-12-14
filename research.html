@@ -39,6 +39,7 @@
 <span data-lang="ja" lang="ja">ブログ</span></a>
           <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span>
 <span data-lang="ja" lang="ja">お問い合わせ</span></a>
+        <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究ワークスペース</span></a>
         </nav>
         <div class="nav-actions">
           <select class="lang-select" aria-label="Language / 语言 / 言語">
@@ -73,6 +74,12 @@
 <span data-lang="ja" lang="ja">現在は、微分幾何学、幾何解析、楕円型偏微分方程式、凸幾何学が交わる領域に関心があります。</span>
       </p>
     </section>
+
+    <aside id="kakeya-workspace" style="padding:clamp(1.25rem,3vw,2rem);border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-elevated)">
+      <h2 style="font-size:1.6rem"><span data-lang="zh">凸 Kakeya 研究工作台</span><span data-lang="en">Convex Kakeya Workspace</span><span data-lang="ja" lang="ja">凸掛谷研究ワークスペース</span></h2>
+      <p style="margin-top:1rem;color:var(--muted)"><span data-lang="zh">论文整理、中文翻译摘要、研究看板与每周记录。工作台通过 ChatGPT 登录，研究记录仅对我开放。</span><span data-lang="en">Papers, Chinese summaries, a research board, and weekly records. The workspace requires ChatGPT sign-in and is private to its owner.</span><span data-lang="ja" lang="ja">論文、中国語要約、研究ボード、毎週の記録を管理します。ChatGPT でログインし、所有者のみが研究記録にアクセスできます。</span></p>
+      <a class="cv-trigger" href="kakeya.html" style="margin-top:1rem"><span data-lang="zh">进入项目入口</span><span data-lang="en">Open the project hub</span><span data-lang="ja" lang="ja">プロジェクトの入口を開く</span></a>
+    </aside>
 
     <!-- Research Interests -->
     <section class="section">
@@ -193,6 +200,9 @@
                 Thus, at every rotation angle, \(A\) contains a suitably translated copy of \(S\).
               </p>
 <p data-lang="ja" lang="ja">凸 S-掛谷集合を研究しています。与えられた平面集合 \(S \subset \mathbb{R}^2\) に対し、\[ \forall\theta\in[0,2\pi),\quad \exists x_\theta\in\mathbb{R}^2,\quad R_\theta S+x_\theta\subseteq A. \] を満たす凸集合 \(A \subset \mathbb{R}^2\) を考えます。すなわち、各回転角について、\(S\) の回転像を適切に平行移動したものを \(A\) が含むことを求めます。</p>
+              <p data-lang="zh"><strong>研究约束：</strong>在满足逐方向覆盖条件的凸集 A 中最小化面积。逐方向存在平移，不等于存在连续平移选择；连续选择需要另行证明。</p>
+              <p data-lang="en"><strong>Research constraint:</strong> Minimize the area of convex A under the directionwise covering condition. Directionwise existence of translations does not imply a continuous choice; continuity requires a separate argument.</p>
+              <p data-lang="ja" lang="ja"><strong>研究上の条件：</strong>各方向の被覆条件を満たす凸集合 A の面積を最小化します。各方向で平行移動が存在することと、連続な選択が存在することは区別し、連続性は別途証明する必要があります。</p>
               <p data-lang="zh">我目前正在思考的问题包括：</p>
               <p data-lang="en">Questions I am currently thinking about include:</p>
 <p data-lang="ja" lang="ja">現在考えている問題は次のとおりです。</p>
@@ -682,3 +692,4 @@
   <script src="script.js?v=20261022-refresh1"></script>
 </body>
 </html>
+
