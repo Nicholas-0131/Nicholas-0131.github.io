@@ -1,31 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" data-title-ja="凸掛谷研究 | 舒屹扬" data-title-zh="凸 Kakeya 研究工作台 | 舒屹扬" data-title-en="Convex Kakeya Workspace | Nick Shu">
+<html lang="en" data-title-ja="凸掛谷研究 | 舒屹扬" data-title-zh="凸 Kakeya 研究工作台 | 舒屹扬" data-title-en="Convex Kakeya Workspace | Nicholas Shu">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Convex Kakeya Workspace | Nick Shu</title>
+  <title>Convex Kakeya Workspace | Nicholas Shu</title>
   <meta name="description" content="Convex S-Kakeya research workspace: literature, proof ideas, weekly progress, and research exports.">
   <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=2">
   <script>
-    (function(){var r=document.documentElement,d='light',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();
+    (function(){var r=document.documentElement,d='dark',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:'dark';}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261022-purple1">
+  <link rel="stylesheet" href="style.css?v=20261216-atlas">
+  <link rel="stylesheet" href="atlas-links.css?v=1">
   <link rel="canonical" href="https://nicholasshu.com/kakeya.html">
   <style>
-    .workspace-hero{padding:clamp(1.5rem,5vw,3.5rem);border:1px solid var(--border-strong);border-radius:12px;background:var(--bg-elevated);position:relative;overflow:hidden}
+    .workspace-hero{padding:clamp(1.5rem,5vw,3.5rem);border:1px solid var(--border-strong);border-radius:2px;background:radial-gradient(ellipse at 95% 5%,var(--accent-soft),transparent 70%),var(--bg-elevated);position:relative;overflow:hidden}
     .workspace-hero h1{font-size:clamp(2rem,5vw,3.7rem);max-width:840px;margin:1.25rem 0;line-height:1.2}
     .workspace-hero p{max-width:770px;color:var(--muted);font-size:1rem;line-height:1.9}
     .workspace-actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}.workspace-actions .cv-trigger{margin:0;min-height:48px}
     .workspace-actions .enter{background:var(--accent);color:var(--bg);border-color:var(--accent)}
     .workspace-note{font-size:.875rem!important;margin-top:1.25rem}
     .workspace-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-top:2rem}
-    .workspace-card{padding:1.5rem;border:1px solid var(--border);border-radius:8px;background:var(--bg);text-decoration:none;display:block}
+    .workspace-card{padding:1.5rem;border:1px solid var(--border);border-radius:2px;background:var(--bg);text-decoration:none;display:block}
     .workspace-card:hover{border-color:var(--accent);background:var(--accent-soft)}.workspace-card h2{font-size:1.4rem;margin-bottom:.8rem}.workspace-card p{font-size:1rem;color:var(--muted)}
     .workspace-definition{margin-top:3rem;border-top:1px solid var(--border);padding-top:2rem}.workspace-definition h2{font-size:1.75rem;margin-bottom:1rem}.workspace-definition p{line-height:1.9;margin:.75rem 0}
-    .workspace-formula{padding:1.5rem;background:var(--bg-elevated);border:1px solid var(--border);font-family:var(--font-serif);font-size:clamp(1rem,3vw,1.4rem);text-align:center;border-radius:8px;overflow-wrap:anywhere}
+    .workspace-formula{padding:1.5rem;background:var(--bg-elevated);border:1px solid var(--border);font-family:var(--font-serif);font-size:clamp(1rem,3vw,1.4rem);text-align:center;border-radius:2px;overflow-wrap:anywhere}
     .workspace-rule{border-left:3px solid var(--accent);padding:.5rem 1.25rem;margin-top:1.5rem;color:var(--muted)}
     @media(max-width:650px){.workspace-grid{grid-template-columns:1fr}.workspace-actions{flex-direction:column}.workspace-actions a{justify-content:center}.workspace-hero{padding:1.5rem}.workspace-card{padding:1.25rem}}
   </style>
@@ -33,19 +34,19 @@
 <body>
 <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a href="index.html" class="brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span>
-<span data-lang="ja" lang="ja">舒屹扬</span></a>
+      <a href="index.html#homepage" class="brand"><svg width="31" height="31" viewBox="-22 -22 44 44" fill="none" stroke="currentColor" stroke-width=".85" aria-hidden="true">
+          <circle r="14.8"/><ellipse rx="21" ry="6.5" transform="rotate(-37)"/><circle cx="10" cy="-11" r="2" fill="currentColor"/>
+          <path d="M0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0 Q-1 -1 0 -13" fill="currentColor"/>
+        </svg><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></a>
       <div class="header-right">
         <nav class="nav" id="nav" aria-label="Primary">
-          <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span>
-<span data-lang="ja" lang="ja">プロフィール</span></a>
-          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span>
-<span data-lang="ja" lang="ja">研究</span></a>
-          <a href="blog.html"><span data-lang="zh">博客</span><span data-lang="en">Blog</span>
-<span data-lang="ja" lang="ja">ブログ</span></a>
-          <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span>
-<span data-lang="ja" lang="ja">お問い合わせ</span></a>
-        <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究ワークスペース</span></a>
+          <a href="index.html#universe" class="back-atlas"><span aria-hidden="true">✧ </span><span data-lang="zh">数学宇宙</span><span data-lang="en">Universe</span><span data-lang="ja" lang="ja">数学宇宙</span></a>
+          <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span><span data-lang="ja" lang="ja">自己紹介</span></a>
+          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
+          <a href="blog.html"><span data-lang="zh">笔记</span><span data-lang="en">Notes</span><span data-lang="ja" lang="ja">ノート</span></a>
+          <a href="kakeya.html" class="active" aria-current="page"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究室</span></a>
+          <a href="cv.html"><span data-lang="zh">简历</span><span data-lang="en">CV</span><span data-lang="ja" lang="ja">履歴書</span></a>
+          <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span><span data-lang="ja" lang="ja">連絡先</span></a>
         </nav>
         <div class="nav-actions">
           <select class="lang-select" aria-label="Language / 语言 / 言語">
@@ -87,16 +88,17 @@
 <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-top">
-        <span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span>
+        <span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span>
 <span data-lang="ja" lang="ja">舒屹扬</span></span>
         <span class="footer-meta"><span data-lang="zh">数学 · 中国科大</span><span data-lang="en">Mathematics · USTC</span><span data-lang="ja" lang="ja">数学 · 中国科学技術大学</span></span>
       </div>
-      <p class="footer-meta">© 2026 Nick Shu</p>
+      <p class="footer-meta">© 2026 Nicholas Shu</p>
       <p class="friend-links"><span data-lang="zh">友情链接：</span><span data-lang="en">Friends: </span><span data-lang="ja" lang="ja">友人のサイト：</span><a href="https://www.raymondzylei.me/" target="_blank" rel="noopener noreferrer">https://www.raymondzylei.me/</a> <span aria-hidden="true">↗</span></p>
       <p class="footer-tagline"><span data-lang="zh">为数学而建。</span><span data-lang="en">Built with passion for Mathematics.</span>
 <span data-lang="ja" lang="ja">数学への情熱を込めて。</span></p>
     </div>
   </footer>
-<script src="script.js?v=20261022-refresh1"></script>
+<script src="script.js?v=20261216-atlas"></script>
+  <script src="atlas-links.js?v=1"></script>
 </body>
 </html>

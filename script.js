@@ -4,17 +4,6 @@
   var root = document.documentElement;
 
   /* ---------- Theme ---------- */
-  function getTheme() {
-    try {
-      var stored = localStorage.getItem("theme");
-      if (stored === "light" || stored === "dark") return stored;
-    } catch (e) {}
-    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-      return "dark";
-    }
-    return "light";
-  }
-
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
     try { localStorage.setItem("theme", theme); } catch (e) {}
@@ -58,7 +47,7 @@
     });
     // Explicit language links also work when browser storage is unavailable.
     document.querySelectorAll("a[href]").forEach(function (link) {
-      if (link.hasAttribute("download")) return;
+      if (link.hasAttribute("download") || link.getAttribute("href").startsWith("#")) return;
       try {
         var target = new URL(link.getAttribute("href"), window.location.href);
         if (target.origin !== window.location.origin || !/\.html$/.test(target.pathname)) return;
@@ -210,37 +199,6 @@
       }
     });
   }
-  var scene = document.querySelector(".geometry-scene");
-  if (scene) {
-    var hero = document.querySelector(".hero");
-    var pause = document.createElement("button");
-    pause.type = "button";
-    pause.className = "motion-toggle";
-    pause.setAttribute("aria-pressed", "false");
-    function motionLabel() {
-      var paused = hero.classList.contains("motion-paused");
-      var names = { zh: ["暂停动画", "播放动画"], en: ["Pause motion", "Play motion"], ja: ["動きを停止", "動きを再生"] };
-      pause.textContent = names[getLang()][paused ? 1 : 0];
-      pause.setAttribute("aria-pressed", String(paused));
-    }
-    pause.addEventListener("click", function () { hero.classList.toggle("motion-paused"); motionLabel(); });
-    document.addEventListener("site:language", motionLabel);
-    motionLabel();
-    hero.appendChild(pause);
-    hero.addEventListener("pointermove", function (event) {
-      if (reducedMotion.matches || hero.classList.contains("motion-paused") || event.pointerType !== "mouse") return;
-      var bounds = scene.getBoundingClientRect();
-      var x = Math.max(-1, Math.min(1, (event.clientX - bounds.left) / bounds.width * 2 - 1));
-      var y = Math.max(-1, Math.min(1, (event.clientY - bounds.top) / bounds.height * 2 - 1));
-      scene.style.setProperty("--scene-x", (-y * 8) + "deg");
-      scene.style.setProperty("--scene-y", (x * 8) + "deg");
-    });
-    hero.addEventListener("pointerleave", function () {
-      scene.style.setProperty("--scene-x", "0deg");
-      scene.style.setProperty("--scene-y", "0deg");
-    });
-  }
-
   /* ---------- Copy email buttons ---------- */
   document.querySelectorAll("[data-copy]").forEach(function (btn) {
     btn.addEventListener("click", function () {

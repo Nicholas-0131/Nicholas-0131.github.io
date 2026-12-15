@@ -1,0 +1,85 @@
+/* A small cross-reference line, shared by articles, projects and the notebook. */
+.atlas-crosslinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .18rem 1rem;
+  margin-top: 1.15rem;
+  padding-top: .7rem;
+  border-top: 1px solid var(--border);
+  font: 400 .84rem/1.65 var(--font-ui);
+  color: var(--muted);
+}
+.atlas-crosslinks .atlas-caption {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .77rem;
+  letter-spacing: .02em;
+}
+.atlas-crosslinks .atlas-caption::before {
+  content: "✧";
+  color: var(--accent);
+  font-size: 1rem;
+}
+.atlas-crosslinks a.atlas-topic {
+  display: inline-block;
+  padding: .17rem 0;
+  color: var(--accent);
+  border: 0;
+  text-decoration: none;
+  text-underline-offset: .27em;
+  overflow-wrap: anywhere;
+}
+.atlas-crosslinks a.atlas-topic:is(:focus-visible, :hover) {
+  color: var(--text);
+  text-decoration: underline;
+}
+.article-header .atlas-crosslinks,
+.post-list .atlas-crosslinks {
+  border: 0;
+  padding-top: 0;
+}
+.post-list .post-item:has(+ .atlas-crosslinks) {
+  border-bottom: 0;
+  padding-bottom: .5rem;
+}
+.post-list .atlas-crosslinks {
+  margin: 0;
+  padding: 0 .8rem 1.25rem 8.8rem;
+  border-bottom: 1px solid var(--border);
+  column-gap: .85rem;
+  font-size: .8rem;
+}
+@media (max-width: 768px) {
+  .post-list .atlas-crosslinks { padding-inline: .4rem; }
+  .atlas-crosslinks .atlas-caption { flex-basis: 100%; }
+  .atlas-crosslinks a.atlas-topic { padding-block: .35rem; }
+}
+
+#universe .atlas-crosslinks {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .24rem;
+  padding-block: .85rem;
+  margin-block: 1.25rem;
+  border-block: 1px solid var(--rule);
+  color: var(--silver);
+}
+#universe .atlas-crosslinks a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .8rem;
+  line-height: 1.5;
+}
+#universe .atlas-crosslinks a::after {
+  content: "→";
+  flex-shrink: 0;
+}
+@media (pointer: coarse) {
+  #universe .atlas-crosslinks a { padding-block: .45rem; }
+}
+@media print {
+  .atlas-crosslinks { display: none; }
+}

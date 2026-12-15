@@ -96,7 +96,7 @@ export function createCamera(reduce) {
       c.pitch=Math.max(-1.4,Math.min(1.4,c.pitch+dy*.004))
     },
     magnify(f) {if(flight) stop();scale=clamp(scale*f)},
-    update(now,dt,intro,depart,drift){
+    update(now,dt,intro,depart,drift,destination){
       if(flight) {
         const t=reduce.matches?1:Math.min(1,Math.max(0,(now-flight.start)/1150))
         const ease=t*t*(3-2*t)
@@ -104,11 +104,19 @@ export function createCamera(reduce) {
         for(const k in base) c[k]=from[k]+(to[k]-from[k])*ease
         if(t===1) flight=null
       } else c.zoom+=(scale-c.zoom)*(reduce.matches?1:1-Math.exp(-dt/88))
-      const r=148/(c.zoom*(1+.38*(1-intro)+.95*depart*depart))
+      // Keep the departure independent of the user's zoom/flight. Use the
+      // same temporary camera for the WebGL sky and the projected stars.
+      const view=depart&&destination?{
+        x:c.x+(destination.x-c.x)*depart,
+        y:c.y+(destination.y-c.y)*depart,
+        z:c.z+(destination.z-c.z)*depart,
+        yaw:c.yaw,pitch:c.pitch,zoom:c.zoom+(1.52-c.zoom)*depart
+      }:c
+      const r=148/(view.zoom*(1+.38*(1-intro)))
       const ca=Math.cos(c.yaw),sa=Math.sin(c.yaw),cb=Math.cos(c.pitch),sb=Math.sin(c.pitch)
-      c.dx=r*sa*cb; c.dy=r*sb; c.dz=r*ca*cb
+      view.dx=r*sa*cb; view.dy=r*sb; view.dz=r*ca*cb
       c.project=(n,w,h) => {
-        const x=n.x-c.x,y=n.y-c.y,z=n.z-c.z
+        const x=n.x-view.x,y=n.y-view.y,z=n.z-view.z
         const p=x*sa+z*ca
         const depth=r-(p*cb+y*sb)
         const m=h*1.48/Math.max(2,depth)
@@ -117,6 +125,7 @@ export function createCamera(reduce) {
         n.scale=148/depth
         n.on=depth>2 && n.sx>-40 && n.sx<w+40 && n.sy>-40 && n.sy<h+40
       }
+      return view
     }
   })
 }

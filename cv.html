@@ -6,17 +6,17 @@
 <title>English CV | Shu Yiyang</title>
 <meta name="description" content="Academic CV of Shu Yiyang — education, research, honors, and mathematical preparation.">
 <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=2">
-<script>(function(){var r=document.documentElement,d='light',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();</script>
+<script>(function(){var r=document.documentElement,d='dark',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:'dark';}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261022-purple1">
+<link rel="stylesheet" href="style.css?v=20261216-atlas">
 <style>
-.container.cv-page{--cv-paper:#fffefa;--cv-ink:#273f4c;max-width:1000px;padding-top:calc(var(--header-height,72px) + 2rem);padding-bottom:5rem}
-html[data-theme="dark"] .cv-page{--cv-paper:#191b18;--cv-ink:#b6cbd5}
+.container.cv-page{--cv-paper:#fbf9f3;--cv-ink:#775930;max-width:1000px;padding-top:calc(var(--header-height,72px) + 2rem);padding-bottom:5rem}
+html[data-theme="dark"] .cv-page{--cv-paper:#0b111c;--cv-ink:#d8bc83}
 .cv-toolbar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.5rem}
 .cv-toolbar .arrow-link{font-size:.82rem;color:var(--muted)}
-.cv-name-row .cv-trigger{margin-top:0;flex-shrink:0;padding:.7rem 1.15rem;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);font-size:.82rem;font-weight:500;transition:opacity .2s ease,transform .2s ease;display:inline-flex;gap:.4rem;align-items:center;cursor:pointer}
+.cv-name-row .cv-trigger{margin-top:0;flex-shrink:0;padding:.7rem 1.15rem;border-radius:2px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);font-size:.82rem;font-weight:500;transition:opacity .2s ease,transform .2s ease;display:inline-flex;gap:.4rem;align-items:center;cursor:pointer}
 .cv-name-row .cv-trigger:hover{opacity:.88;transform:translateY(-1px)}
 .cv-name-row .cv-trigger svg{width:1.1rem;height:1.1rem}
 .cv-document{padding:clamp(1.5rem,6vw,4.5rem) clamp(1.5rem,6vw,4.5rem) 3.5rem;background:var(--cv-paper);border:1px solid var(--border);border-top:3px solid var(--cv-ink);border-radius:3px;box-shadow:0 8px 36px rgba(25,35,30,.045)}
@@ -48,14 +48,20 @@ html[data-lang="en"] [data-lang="zh"],html[data-lang="en"] [data-lang="ja"],html
 <body>
 <header class="site-header" id="site-header">
 <div class="header-inner">
-<a href="index.html" class="brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></a>
+<a href="index.html#homepage" class="brand"><svg width="31" height="31" viewBox="-22 -22 44 44" fill="none" stroke="currentColor" stroke-width=".85" aria-hidden="true">
+          <circle r="14.8"/><ellipse rx="21" ry="6.5" transform="rotate(-37)"/><circle cx="10" cy="-11" r="2" fill="currentColor"/>
+          <path d="M0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0 Q-1 -1 0 -13" fill="currentColor"/>
+        </svg><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></a>
 <div class="header-right">
 <nav class="nav" id="nav" aria-label="Primary">
-<a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span><span data-lang="ja" lang="ja">プロフィール</span></a>
-<a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
-<a href="blog.html"><span data-lang="zh">博客</span><span data-lang="en">Blog</span><span data-lang="ja" lang="ja">ブログ</span></a>
-<a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span><span data-lang="ja" lang="ja">お問い合わせ</span></a>
-</nav>
+          <a href="index.html#universe" class="back-atlas"><span aria-hidden="true">✧ </span><span data-lang="zh">数学宇宙</span><span data-lang="en">Universe</span><span data-lang="ja" lang="ja">数学宇宙</span></a>
+          <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span><span data-lang="ja" lang="ja">自己紹介</span></a>
+          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
+          <a href="blog.html"><span data-lang="zh">笔记</span><span data-lang="en">Notes</span><span data-lang="ja" lang="ja">ノート</span></a>
+          <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究室</span></a>
+          <a href="cv.html" class="active" aria-current="page"><span data-lang="zh">简历</span><span data-lang="en">CV</span><span data-lang="ja" lang="ja">履歴書</span></a>
+          <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span><span data-lang="ja" lang="ja">連絡先</span></a>
+        </nav>
 <div class="nav-actions">
 <select class="lang-select" aria-label="Language / 语言 / 言語"><option value="zh" lang="zh">中文</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option></select>
 <button class="theme-toggle" aria-label="Toggle theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
@@ -90,7 +96,7 @@ html[data-lang="en"] [data-lang="zh"],html[data-lang="en"] [data-lang="ja"],html
 </div>
 <form method="dialog"><button class="cv-close" type="submit"><span data-lang="zh">取消</span><span data-lang="en">Cancel</span><span data-lang="ja" lang="ja">キャンセル</span></button></form>
 </dialog>
-<footer class="site-footer"><div class="container footer-inner"><div class="footer-top"><span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></span><span class="footer-meta"><span data-lang="zh">数学 · 中国科大</span><span data-lang="en">Mathematics · USTC</span><span data-lang="ja" lang="ja">数学 · 中国科学技術大学</span></span></div><p class="footer-meta">© 2026 Nick Shu</p><p class="footer-tagline"><span data-lang="zh">为数学而建。</span><span data-lang="en">Built with passion for Mathematics.</span><span data-lang="ja" lang="ja">数学への情熱を込めて。</span></p></div></footer>
-<script src="script.js?v=20261022-refresh1"></script>
+<footer class="site-footer"><div class="container footer-inner"><div class="footer-top"><span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></span><span class="footer-meta"><span data-lang="zh">数学 · 中国科大</span><span data-lang="en">Mathematics · USTC</span><span data-lang="ja" lang="ja">数学 · 中国科学技術大学</span></span></div><p class="footer-meta">© 2026 Nicholas Shu</p><p class="footer-tagline"><span data-lang="zh">为数学而建。</span><span data-lang="en">Built with passion for Mathematics.</span><span data-lang="ja" lang="ja">数学への情熱を込めて。</span></p></div></footer>
+<script src="script.js?v=20261216-atlas"></script>
 </body>
 </html>

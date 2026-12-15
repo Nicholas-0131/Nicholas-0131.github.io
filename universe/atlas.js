@@ -1,7 +1,7 @@
 import {tr,types,relations,era,yearText} from './locales.js'
 import {icon} from './icons.js'
 import {loadGraph,filterGraph,search,pathBetween,present,statusAt,demos} from './graph.js'
-import {renderer} from './engine/renderer.js'
+import {renderer} from './engine/renderer.js?v=2'
 
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 let formulaLib
@@ -28,7 +28,7 @@ export async function createAtlas(env){
   const state={
     lang:document.documentElement.lang, panel:'',filter:{},year:present,
     sound:pref.get('sound'), direct:pref.get('direct'),lite:pref.get('lite',innerWidth<680),
-    intro:!reduce.matches&&!pref.get('seen')&&scrollY===0, selected:null,
+    intro:!location.hash&&!reduce.matches&&!pref.get('seen')&&scrollY===0, selected:null,
     explore:false,engaged:false,history:false,playing:false,speed:1
   }
   let audio,screen,tour,timer,clock,playTime,query='',pathStart,pathEnd,active=false,returnFocus
@@ -70,7 +70,9 @@ export async function createAtlas(env){
     $('#toolset').innerHTML=tool('search')+tool('filter')+
       tool('explore',true,'explore',t(state.explore?'exit':'explore'))+tool('settings')+
       btn('skip',t('skip')+'  ↠','skip')
-    $('#atlas-controls').innerHTML=tool('history',true,'timeline-toggle')+
+    const research={en:'My Research',zh:'我的研究',ja:'私の研究'}[state.lang]
+    $('#atlas-controls').innerHTML='<div class="atlas-dock">'+tool('history',true,'timeline-toggle')+
+      btn('frontier','<span aria-hidden="true">✧</span>'+research,'tool research-toggle')+'</div>'+
       '<div class="zoom-tools">'+tool('minus')+tool('plus')+tool('reset')+'</div>'+
       '<aside class="atlas-panel" hidden></aside><section class="history-bar" hidden></section><div class="hint"></div>'
     sky.setAttribute('aria-label',t('title')+'. '+t('guide'))
@@ -86,6 +88,8 @@ export async function createAtlas(env){
     el.querySelector('span').textContent=text
     for(const id of ['search','filter','settings']) $('[data-act="'+id+'"]').setAttribute('aria-expanded',state.panel===id)
     $('.timeline-toggle').hidden=state.history
+    $('.research-toggle').hidden=state.history
+    $('.research-toggle').setAttribute('aria-expanded',state.selected?.id==='frontier')
     $('.hint').textContent=state.explore&&!state.panel&&!state.history?t(innerWidth<680?'mobileHint':'hint'):''
     if(allFilters()&&!state.panel) $('.hint').innerHTML=btn('clear',t('clear')+' ×')
   }
@@ -208,6 +212,7 @@ export async function createAtlas(env){
       '<h3>'+name(n)+'</h3><small>'+escape(n.name[other])+'</small><p>'+label+(n.solvedYear&&n.solvedYear<=state.year?' · '+t('solved')+' '+year(n.solvedYear):'')+'</p>'+
       (n.formula?'<div class="math"></div>':'')+'<p>'+escape(n.description[state.lang])+'</p>'+
       row(btn('focus')+btn('path')+(n.type==='research'?sources[0]:''))+
+      (window.AtlasLinks?.forStar(n.id,state.lang)||'')+
       (demos.includes(n.id)?kicker('labs')+'<div class="lab"></div>':'')+
       (n.type!=='research'?kicker('sources')+sources.map(s=>'<small>'+s+'</small>').join(''):'')+
       kicker('about')+rel.map(e=>{
@@ -275,9 +280,22 @@ export async function createAtlas(env){
     screen.camera.fly(null)
     updateControls();timeline()
   }
+  function focusStar(id){
+    const n=map.get(id)
+    if(!n) return
+    state.history=false
+    clear();timeline()
+    select(n,true)
+    $('.atlas-panel .panel-head button')?.focus({preventScroll:true})
+  }
   function zoom(f){engage();screen.camera.magnify(f)}
   function action(id){
     const [cmd,arg]=id.split(':')
+    if(cmd==='frontier'){
+      if(state.selected?.id==='frontier')return action('close')
+      returnFocus=$('.research-toggle')
+      return focusStar('frontier')
+    }
     if(cmd==='skip') return skip()
     if(cmd==='close'){closePanel();(returnFocus?.isConnected?returnFocus:sky).focus({preventScroll:true});return}
     if(cmd==='reset') return home()
@@ -407,7 +425,7 @@ export async function createAtlas(env){
     } else return false
     return true
   }
-  return {visible,key,zoom,home,exploring:actions.exploring,
+  return {visible,key,zoom,home,focusStar,exploring:actions.exploring,
     depart(){skip();pause();state.exit=performance.now();tone(164)},
     leave(){state.exit=0;home()}
   }

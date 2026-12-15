@@ -47,12 +47,29 @@ html:not([data-lang=en]) .atlas-heading p {font-style:normal;letter-spacing:.16e
 @keyframes atlas-nudge {50%{transform:translateY(6px)}}
 #universe:is(.engaged,.opening,.depart) .atlas-heading,#universe.depart .enter-site {opacity:0}
 #universe.opening .enter-site {opacity:.35}
-#universe.depart {position:fixed;inset:0;transition:opacity .62s .38s;opacity:0;pointer-events:auto}
+#universe.depart {position:fixed;inset:0;transition:opacity .81s .55s;opacity:0;pointer-events:auto}
 #universe.depart :is(.atlas-top,#atlas-controls,.atlas-heading) {opacity:0;transition:opacity .3s}
 #universe .skip {position:absolute;top:52px;right:0;color:var(--silver);font-size:12px}
 #universe:not(.opening) .skip {display:none}
-#universe .zoom-tools,#universe .timeline-toggle {position:absolute;bottom:var(--dock);right:var(--gutter);gap:10px;color:#dae2ec}
-#universe .timeline-toggle {right:auto;left:var(--gutter);font-size:12px;letter-spacing:.06em}
+#universe .zoom-tools,#universe .atlas-dock {position:absolute;bottom:var(--dock);right:var(--gutter);gap:10px;color:#dae2ec}
+#universe .atlas-dock {right:auto;left:var(--gutter);display:flex;align-items:center;gap:clamp(12px,1.65vw,30px)}
+#universe .atlas-dock button {font-size:12px;letter-spacing:.045em}
+#universe .research-toggle {gap:7px;color:var(--gold)}
+#universe .research-toggle:hover {color:white}
+#universe .research-toggle span {font:24px/1 var(--font-serif)}
+@media(max-width:810px) {
+  #universe .atlas-dock {align-items:flex-start;flex-direction:column-reverse;gap:0}
+  #universe .research-toggle {gap:4px;font-size:11px;letter-spacing:0}
+}
+@media(max-width:520px) {
+  #universe .atlas-dock {gap:36px}
+  #universe .atlas-dock .research-toggle {font-size:11px;letter-spacing:0}
+}
+@media(max-width:520px) and (max-height:540px) {
+  #universe .atlas-dock {gap:2px}
+  #universe .atlas-dock .research-toggle {flex-direction:column;gap:0;font-size:10px}
+  #universe .enter-site small {display:none}
+}
 #universe .zoom-tools .tool:last-child {margin-left:5px}
 #universe .zoom-tools:has(button) .tool+button {border-left:1px solid var(--rule);padding-left:10px}
 #universe .atlas-panel,.history-bar {
@@ -90,17 +107,6 @@ html:not([data-lang=en]) .atlas-heading p {font-style:normal;letter-spacing:.16e
 #universe .atlas-panel .lab {padding:12px 0;border-bottom:1px solid var(--rule)}
 #universe .atlas-panel .lab p {font-variant-numeric:tabular-nums;white-space:pre-wrap}
 #homepage:focus {outline:none}
-@media (min-width:769px) and (max-width:1050px) {
-  .home-page .nav {gap:1rem}
-  .home-page .header-right {gap:1rem}
-  .home-page .nav a {font-size:.72rem}
-}
-@media (min-width:769px) and (max-width:930px) {
-  .home-page .back-atlas {font-size:0!important}
-  .home-page .back-atlas::before {content:"✧";font-size:1.3rem}
-  .home-page .nav {gap:.8rem}
-  .home-page .header-inner {padding-inline:1rem}
-}
 @media (max-width:930px) {
   #universe .history-bar {width:calc(100% - 2 * var(--gutter));bottom:calc(var(--dock) + 94px)}
   #universe .atlas-panel {z-index:5}

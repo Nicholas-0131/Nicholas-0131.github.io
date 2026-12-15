@@ -1,19 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" data-title-ja="舒屹扬 | 数学" data-title-zh="舒屹扬 | 数学" data-title-en="Nick Shu | Mathematics">
+<html lang="en" data-title-ja="舒屹扬 | 数学" data-title-zh="舒屹扬 | 数学" data-title-en="Nicholas Shu | Mathematics">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nick Shu | Mathematics</title>
-  <meta name="description" content="Nick Shu — Mathematics student at the School of the Gifted Young, University of Science and Technology of China.">
+  <title>Nicholas Shu | Mathematics</title>
+  <meta name="description" content="Nicholas Shu — Mathematics student at the School of the Gifted Young, University of Science and Technology of China.">
   <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=2">
   <script>
-    (function(){var r=document.documentElement,d='light',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();
+    (function(){var r=document.documentElement,d='dark',l='en';try{var t=localStorage.getItem('theme');l=localStorage.getItem('lang');d=(t==='dark'||t==='light')?t:'dark';}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='zh'||q==='en'||q==='ja')l=q;if(l!=='zh'&&l!=='en'&&l!=='ja')l='en';r.setAttribute('data-theme',d);r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="style.css?v=20261022-purple1">
-  <link rel="stylesheet" href="universe/atlas.css">
+  <link rel="stylesheet" href="style.css?v=20261216-atlas">
+  <link rel="stylesheet" href="atlas-links.css?v=1">
+  <link rel="stylesheet" href="universe/figures.css?v=1">
+  <link rel="stylesheet" href="universe/atlas.css?v=2">
 </head>
 <body class="home-page">
 
@@ -57,20 +59,19 @@
   <div id="homepage" tabindex="-1"></div>
   <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a href="index.html" class="brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span>
-<span data-lang="ja" lang="ja">舒屹扬</span></a>
+      <a href="#homepage" class="brand"><svg width="31" height="31" viewBox="-22 -22 44 44" fill="none" stroke="currentColor" stroke-width=".85" aria-hidden="true">
+          <circle r="14.8"/><ellipse rx="21" ry="6.5" transform="rotate(-37)"/><circle cx="10" cy="-11" r="2" fill="currentColor"/>
+          <path d="M0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0 Q-1 -1 0 -13" fill="currentColor"/>
+        </svg><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span><span data-lang="ja" lang="ja">舒屹扬</span></a>
       <div class="header-right">
         <nav class="nav" id="nav" aria-label="Primary">
-          <a href="#universe" class="back-atlas">✧ <span data-lang="en">Return to the Universe</span><span data-lang="zh">返回数学宇宙</span><span data-lang="ja">数学宇宙に戻る</span></a>
-          <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span>
-<span data-lang="ja" lang="ja">プロフィール</span></a>
-          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span>
-<span data-lang="ja" lang="ja">研究</span></a>
-          <a href="blog.html"><span data-lang="zh">博客</span><span data-lang="en">Blog</span>
-<span data-lang="ja" lang="ja">ブログ</span></a>
-          <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span>
-<span data-lang="ja" lang="ja">お問い合わせ</span></a>
-        <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究ワークスペース</span></a>
+          <a href="#universe" class="back-atlas"><span aria-hidden="true">✧ </span><span data-lang="zh">返回数学宇宙</span><span data-lang="en">Return to the Universe</span><span data-lang="ja" lang="ja">数学宇宙に戻る</span></a>
+          <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span><span data-lang="ja" lang="ja">自己紹介</span></a>
+          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
+          <a href="blog.html"><span data-lang="zh">笔记</span><span data-lang="en">Notes</span><span data-lang="ja" lang="ja">ノート</span></a>
+          <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究室</span></a>
+          <a href="cv.html"><span data-lang="zh">简历</span><span data-lang="en">CV</span><span data-lang="ja" lang="ja">履歴書</span></a>
+          <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span><span data-lang="ja" lang="ja">連絡先</span></a>
         </nav>
         <div class="nav-actions">
           <select class="lang-select" aria-label="Language / 语言 / 言語">
@@ -93,62 +94,28 @@
   <main>
     <!-- Hero -->
     <section class="hero">
-<div class="geometry-scene" aria-hidden="true">
- <div class="geometry-halo"></div>
- <svg viewBox="0 0 520 520" class="geometry-art" fill="none">
-  <defs><radialGradient id="sphere-glow"><stop stop-color="currentColor" stop-opacity=".16"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient></defs>
-  <circle cx="260" cy="260" r="245" fill="url(#sphere-glow)"/>
-  <g class="geometry-grid"><path d="M20 260H500M260 20V500"/><circle cx="260" cy="260" r="225"/><circle cx="260" cy="260" r="175"/></g>
-  <g class="geometry-orbit"><ellipse cx="260" cy="260" rx="52" ry="125" transform="rotate(0 260 260)"/>
-<ellipse cx="260" cy="260" rx="63" ry="121" transform="rotate(12 260 260)"/>
-<ellipse cx="260" cy="260" rx="74" ry="117" transform="rotate(24 260 260)"/>
-<ellipse cx="260" cy="260" rx="85" ry="113" transform="rotate(36 260 260)"/>
-<ellipse cx="260" cy="260" rx="96" ry="109" transform="rotate(48 260 260)"/>
-<ellipse cx="260" cy="260" rx="107" ry="105" transform="rotate(60 260 260)"/>
-<ellipse cx="260" cy="260" rx="118" ry="101" transform="rotate(72 260 260)"/>
-<ellipse cx="260" cy="260" rx="129" ry="97" transform="rotate(84 260 260)"/>
-<ellipse cx="260" cy="260" rx="140" ry="93" transform="rotate(96 260 260)"/>
-<ellipse cx="260" cy="260" rx="151" ry="89" transform="rotate(108 260 260)"/>
-<ellipse cx="260" cy="260" rx="162" ry="85" transform="rotate(120 260 260)"/>
-<ellipse cx="260" cy="260" rx="173" ry="81" transform="rotate(132 260 260)"/>
-<ellipse cx="260" cy="260" rx="184" ry="77" transform="rotate(144 260 260)"/>
-<ellipse cx="260" cy="260" rx="195" ry="73" transform="rotate(156 260 260)"/>
-<ellipse cx="260" cy="260" rx="206" ry="69" transform="rotate(168 260 260)"/></g>
-  <g class="geometry-satellite"><circle cx="260" cy="35" r="5" fill="currentColor"/><circle cx="260" cy="35" r="12" opacity=".25" stroke="currentColor"/></g>
-  <circle cx="260" cy="260" r="3" fill="currentColor"/>
- </svg>
- <span class="geometry-label label-top">01 / GEOMETRY</span>
- <span class="geometry-label label-bottom">∂Ω &nbsp; · &nbsp; Δu = 0 &nbsp; · &nbsp; ℝⁿ</span>
-</div>
-
       <div class="container hero-inner">
-        <p class="hero-eyebrow"><span data-lang="zh">数学</span><span data-lang="en">Mathematics</span>
-<span data-lang="ja" lang="ja">数学</span></p>
-        <h1 class="display hero-name">
-          <span class="line" data-lang="zh">舒屹扬</span>
-          <span class="line" data-lang="en">Nick</span>
-<span class="line" data-lang="ja" lang="ja">舒屹扬</span>
-          <span class="line" data-lang="en">Shu</span>
-
-        </h1>
-        <p class="hero-sub">
-          <span data-lang="zh">数学专业本科生，就读于 <a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">中国科学技术大学</a><a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">少年班学院</a>。</span>
-          <span data-lang="en">Undergraduate student in Mathematics at the <a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">University of Science and Technology of China</a>, <a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">School of the Gifted Young</a>.</span>
-<span data-lang="ja" lang="ja"><a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">中国科学技術大学</a><a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">少年班学院</a>で数学を学ぶ学部生です。</span>
-        </p>
-        <div class="hero-interests"><span data-lang="zh">几何分析 · 偏微分方程 · 凸几何</span><span data-lang="en">Geometric analysis · PDEs · Convex geometry</span><span data-lang="ja">幾何解析 · 偏微分方程式 · 凸幾何学</span></div>
-        <p class="hero-meta">
-          <span data-lang="zh">中国安徽省合肥市金寨路 96 号，230026</span>
-          <span data-lang="en">96 Jinzhai Road, Hefei, Anhui 230026, P. R. China</span>
-<span data-lang="ja" lang="ja">中国安徽省合肥市金寨路96号、郵便番号230026</span>
-        </p>
-        <div class="hero-actions"><a href="blog.html" class="primary-link"><span data-lang="zh">阅读数学笔记</span><span data-lang="en">Explore my notes</span><span data-lang="ja">数学ノートを読む</span><span aria-hidden="true">↗</span></a>
-        <a class="cv-trigger" href="cv.html" data-cv-link>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>
-          <span data-lang="zh">我的简历</span><span data-lang="en">My CV</span>
-<span data-lang="ja" lang="ja">履歴書</span>
-          <span aria-hidden="true">→</span>
-        </a></div>
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span data-lang="zh">从数学宇宙到我的研究</span><span data-lang="en">From the mathematical universe to my own research</span><span data-lang="ja" lang="ja">数学の宇宙から私の研究へ</span></p>
+          <h1 class="display hero-name"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas <em>Shu</em></span><span data-lang="ja" lang="ja">舒屹扬</span></h1>
+          <p class="hero-sub">
+            <span data-lang="zh">数学专业本科生，就读于 <a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">中国科学技术大学</a><a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">少年班学院</a>。</span>
+            <span data-lang="en">Undergraduate student in Mathematics at the <a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">University of Science and Technology of China</a>, <a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">School of the Gifted Young</a>.</span>
+            <span data-lang="ja" lang="ja"><a href="https://www.ustc.edu.cn" target="_blank" rel="noopener">中国科学技術大学</a><a href="https://sgy.ustc.edu.cn" target="_blank" rel="noopener">少年班学院</a>で数学を学ぶ学部生です。</span>
+          </p>
+          <div class="hero-interests"><span data-lang="zh"><a href="research.html#geometry">几何分析</a> · <a href="research.html#analysis">偏微分方程</a> · <a href="research.html#convex-geometry">凸几何</a></span><span data-lang="en"><a href="research.html#geometry">Geometric analysis</a> · <a href="research.html#analysis">PDEs</a> · <a href="research.html#convex-geometry">Convex geometry</a></span><span data-lang="ja"><a href="research.html#geometry">幾何解析</a> · <a href="research.html#analysis">偏微分方程式</a> · <a href="research.html#convex-geometry">凸幾何学</a></span></div>
+          <p class="hero-meta">
+            <span data-lang="zh">中国安徽省合肥市金寨路 96 号，230026</span>
+            <span data-lang="en">96 Jinzhai Road, Hefei, Anhui 230026, P. R. China</span>
+            <span data-lang="ja" lang="ja">中国安徽省合肥市金寨路96号、郵便番号230026</span>
+          </p>
+          <div class="hero-actions">
+            <a href="research.html"><span data-lang="zh">我的研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span><span aria-hidden="true">↗</span></a>
+            <a href="blog.html"><span data-lang="zh">数学笔记</span><span data-lang="en">Notes</span><span data-lang="ja" lang="ja">数学ノート</span><span aria-hidden="true">↗</span></a>
+            <a href="cv.html" data-cv-link><span data-lang="zh">简历</span><span data-lang="en">CV</span><span data-lang="ja" lang="ja">履歴書</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure id="math-figure"></figure>
       </div>
       <a class="scroll-cue" href="#about-preview"><span data-lang="zh">向下探索</span><span data-lang="en">SCROLL TO EXPLORE</span><span data-lang="ja">下へスクロール</span><span aria-hidden="true">↓</span></a>
     </section>
@@ -188,6 +155,7 @@
 <span data-lang="ja" lang="ja">研究</span></span>
         <h2 class="section-title"><span data-lang="zh">研究方向</span><span data-lang="en">Research Interests</span>
 <span data-lang="ja" lang="ja">研究関心</span></h2>
+        <a class="frontier-link" href="#star=frontier"><span aria-hidden="true">✧</span> <span data-lang="zh">在星图中查看我的研究</span><span data-lang="en">My research in the Atlas</span><span data-lang="ja">星図で私の研究を見る</span></a>
       </div>
       <div class="split">
         <div class="split-left">
@@ -315,19 +283,21 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-top">
-        <span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span>
+        <span class="footer-brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nicholas Shu</span>
 <span data-lang="ja" lang="ja">舒屹扬</span></span>
         <span class="footer-meta"><span data-lang="zh">数学 · 中国科大</span><span data-lang="en">Mathematics · USTC</span><span data-lang="ja" lang="ja">数学 · 中国科学技術大学</span></span>
       </div>
-      <p class="footer-meta">© 2026 Nick Shu</p>
+      <p class="footer-meta">© 2026 Nicholas Shu</p>
       <p class="friend-links"><span data-lang="zh">友情链接：</span><span data-lang="en">Friends: </span><span data-lang="ja" lang="ja">友人のサイト：</span><a href="https://www.raymondzylei.me/" target="_blank" rel="noopener noreferrer">https://www.raymondzylei.me/</a> <span aria-hidden="true">↗</span></p>
       <p class="footer-tagline"><span data-lang="zh">为数学而建。</span><span data-lang="en">Built with passion for Mathematics.</span>
 <span data-lang="ja" lang="ja">数学への情熱を込めて。</span></p>
     </div>
   </footer>
 
-  <script src="script.js?v=20261022-refresh1"></script>
-  <script src="universe/entry.js"></script>
+  <script src="script.js?v=20261216-atlas"></script>
+  <script src="atlas-links.js?v=1"></script>
+  <script src="universe/entry.js?v=2"></script>
+  <script type="module" src="universe/figures.js?v=1"></script>
 </body>
 </html>
 

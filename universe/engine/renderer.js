@@ -1,7 +1,8 @@
 import {createStars} from './stars.js'
-import {place, createCamera, constellation} from './layout.js'
+import {place, createCamera, constellation} from './layout.js?v=2'
 
 const clamp=x=>Math.max(0,Math.min(1,x))
+const ease=x=>{const t=clamp(x);return t*t*(3-2*t)}
 const cache=new Map()
 const epochs=[
   ['pythagoras','euclid','archimedes'],
@@ -39,6 +40,50 @@ function sprite(color, shape){
   }
   cache.set(key,el)
   return el
+}
+
+// Build a still of the homepage globe once per departure. Work in CSS
+// pixels so the two canvases can use different pixel ratios.
+function landingGrid(nodes,canvas,w,h){
+  const figure=document.querySelector('#math-figure canvas')?.getBoundingClientRect()
+  if(!figure?.width||!figure.height) return null
+  const rect=canvas.getBoundingClientRect()
+  const cx=figure.left-rect.left+figure.width/2, cy=figure.top-rect.top+figure.height/2
+  if(cx<0||cx>w||cy<0||cy>h) return null
+  const r=163*Math.min(figure.width/520,figure.height/420)
+  const cp=Math.cos(.34),sp=Math.sin(.34),cr=Math.cos(.35),sr=Math.sin(.35)
+  const front=new Path2D(),back=new Path2D(),points=[]
+  function project(u,v){
+    const x=Math.cos(u+.15)*Math.cos(v),z=Math.sin(u+.15)*Math.cos(v)
+    const y=Math.sin(v)*cp-z*sp
+    return {x:cx+r*(x*cr-y*sr),y:cy-r*(x*sr+y*cr),depth:z*cp+Math.sin(v)*sp}
+  }
+  function arc(meridian,angle){
+    let last
+    for(let i=0;i<=(meridian?48:96);i++){
+      const a=i*Math.PI/48
+      const p=meridian?project(angle,a-Math.PI/2):project(a,angle)
+      if(meridian&&i%2===0&&i>0&&i<48) points.push(p)
+      if(last){
+        const path=p.depth>0?front:back
+        path.moveTo(last.x,last.y);path.lineTo(p.x,p.y)
+      }
+      last=p
+    }
+  }
+  for(let i=0;i<24;i++) arc(true,i*Math.PI/12)
+  for(let i=-5;i<=5;i++) arc(false,i*Math.PI/12)
+  // Pair neighbours in horizontal bands to keep their paths coherent.
+  const rows=nodes.slice().sort((a,b)=>a.sy-b.sy)
+  points.sort((a,b)=>a.y-b.y)
+  const step=Math.ceil(Math.sqrt(rows.length)),targets=new Map()
+  const samples=rows.map((_,i)=>points[Math.floor((i+.5)*points.length/rows.length)])
+  for(let i=0;i<rows.length;i+=step){
+    const row=rows.slice(i,i+step).sort((a,b)=>a.sx-b.sx)
+    const band=samples.slice(i,i+step).sort((a,b)=>a.x-b.x)
+    row.forEach((n,j)=>targets.set(n,band[j]))
+  }
+  return {front,back,targets}
 }
 
 function bindPointers(el,camera,pick,actions){
@@ -102,19 +147,24 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
   sky.append(canvas)
   const c=canvas.getContext('2d')
   const camera=createCamera(reduce)
+  const geometry=graph.map.get('geometry')
+  let landing,departure
   let w,h,dpr,labels=[],running=false,frame,prev=0,offsetX=0,offsetY=0
-  let slow=0,adaptive=false,lastSelection
+  let slow=0,adaptive=false,lastSelection,lite
   const heading=atlas.querySelector('.atlas-heading')
   let titleHeight=heading.offsetHeight
   new ResizeObserver(()=>{titleHeight=heading.offsetHeight}).observe(heading)
   function resize(){
     const old=w/h
-    w=sky.clientWidth;h=sky.clientHeight
-    if(!h||!w) return
-    dpr=Math.min(devicePixelRatio,state.lite||adaptive?1.15:1.8)
+    const width=sky.clientWidth,height=sky.clientHeight
+    const lowPower=state.lite||adaptive
+    const ratio=Math.min(devicePixelRatio,lowPower?1.15:1.8)
+    if(!height||!width||(w===width&&h===height&&dpr===ratio&&lowPower===lite)) return
+    w=width;h=height;dpr=ratio;lite=lowPower
+    departure=0
     canvas.width=w*dpr;canvas.height=h*dpr
     c.setTransform(dpr,0,0,dpr,0,0)
-    stars.resize(w,h,dpr,state.lite||adaptive)
+    stars.resize(w,h,dpr,lite)
     if(old!==w/h){
       place(nodes,edges,w/h)
       lastSelection=null
@@ -192,13 +242,21 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
     const epoch=intro*6.5
     const highlights=epochs[Math.floor(epoch)]
     const flare=highlights?Math.sin(Math.PI*(epoch%1)):0
-    const exit=state.exit?clamp((now-state.exit)/1000):0
+    const elapsed=state.exit&&!reduce.matches?Math.max(0,now-state.exit):0
+    if(departure!==state.exit){
+      departure=state.exit
+      landing=departure&&!reduce.matches?landingGrid(nodes,canvas,w,h):null
+    }
+    const flight=ease(elapsed/640)
+    const gather=landing?ease((elapsed-235)/695):0
+    const trail=landing?ease(elapsed/200)*(1-ease((elapsed-600)/320)):0
+    const links=clamp((intro-.61)*4)*(1-ease((elapsed-90)/320))
     const fade=reduce.matches?1:1-Math.exp(-dt/165)
     const detail=state.panel==='detail'&&state.flying
     offsetX+=((detail&&w>680?-Math.min(w*.2,215):0)-offsetX)*fade
     offsetY+=((detail&&w<=680?-h*.25:0)-offsetY)*fade
-    camera.update(now,dt,intro,exit,Math.sin(t*.15)*.52)
-    stars.draw(camera,t)
+    const view=camera.update(now,dt,intro,flight,Math.sin(t*.15)*.52,geometry)
+    stars.draw(view,t)
     c.clearRect(0,0,w,h)
     // A smooth local focus lens compresses distant neighbours in 3D, before
     // projecting, so the constellation stays visible on narrow screens.
@@ -209,6 +267,8 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
     }
     const lens=detail?clamp((camera.zoom-1)/2.55):0
     const spread=Math.min(w/h*.32,w<=680?.145:.30)*100/3.65
+    const f=reduce.matches?1:1-Math.exp(-dt/112)
+    if(trail) c.beginPath()
     for(const n of nodes){
       const near=selected&&n.near&&n.show
       let tx=n.x,ty=n.y,tz=n.z
@@ -217,13 +277,27 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
         ty+=(selected.y+spread*n.local.y-ty)*lens
         tz+=(selected.z+spread*n.local.z-tz)*lens
       }
-      const f=reduce.matches?1:1-Math.exp(-dt/112)
       const pos=n.renderPos??={x:tx,y:ty,z:tz}
       pos.x+=(tx-pos.x)*f;pos.y+=(ty-pos.y)*f;pos.z+=(tz-pos.z)*f
       camera.project(pos,w,h)
+      const x=n.sx,y=n.sy
       n.sx=pos.sx;n.sy=pos.sy;n.scale=pos.scale
       n.sx+=offsetX;n.sy+=offsetY
+      const p=gather&&landing.targets.get(n)
+      if(p){
+        n.sx+=(p.x-n.sx)*gather
+        n.sy+=(p.y-n.sy)*gather
+      }
       n.on=n.scale>0&&n.scale<74&&n.sx>-50&&n.sx<w+50&&n.sy>-50&&n.sy<h+50
+      if(trail&&n.on&&n.alpha>.18){
+        const dx=x-n.sx,dy=y-n.sy,d=Math.hypot(dx,dy)
+        if(d>1&&d<Math.max(w,h)*.35){
+          const k=Math.min(48/d,32/dt)
+          c.moveTo(n.sx-dy*.53/d,n.sy+dx*.53/d)
+          c.lineTo(n.sx+dx*k,n.sy+dy*k)
+          c.lineTo(n.sx+dy*.53/d,n.sy-dx*.53/d)
+        }
+      }
       const focus=n===state.selected||n===state.hover
       const seq=n.year<500?0:n.year<1780?1:n.year<1870?2:n.year<1960?3:4
       const appear=clamp((epoch-seq)*1.8)
@@ -233,20 +307,30 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
       const target=!n.show?0:focus||featured?1:state.selected&&!n.near?.13:ui?.15:title?.19:n.anchor||n.near?1:.34+n.importance*.055
       n.alpha=(n.alpha??0)+(target*appear-(n.alpha??0))*fade
       const size=n.anchor?(near?21:42):n.type==='concept'?(near?15:10):8+n.importance*1.33
-      n.radius=size*Math.min(2.1,Math.max(.62,Math.sqrt(n.scale||1)))*(focus?1.5:w<680?.64:1)
+      n.radius=size*Math.min(2.1,Math.sqrt(Math.max(.62*.62,n.scale)))*(focus?1.5:w<680?.64:1)
       if(featured) n.radius*=1+flare*(n.type==='research'?.35:1.6)
+      if(p) n.radius+=(8+p.depth*3-n.radius)*gather
     }
 
     c.globalCompositeOperation='lighter'
-    for(const edge of edges){
+    if(trail){
+      c.fillStyle='#c9dfff';c.globalAlpha=.36*trail;c.fill()
+    }
+    if(landing&&elapsed>530){
+      const wire=ease((elapsed-530)/370)
+      c.strokeStyle='#a5c9f8';c.lineWidth=.75
+      c.globalAlpha=wire*.13;c.stroke(landing.back)
+      c.globalAlpha=wire*.42;c.stroke(landing.front)
+    }
+    if(links) for(const edge of edges){
       const {a,b}=edge
       if((!a.on&&!b.on)||a.scale<0||b.scale<0||!edge.allowed) continue
-      const d=Math.hypot(a.sx-b.sx,a.sy-b.sy)
+      const dx=a.sx-b.sx,dy=a.sy-b.sy
       const hot=edge.hot
       const opacity=hot?.62:state.selected?.05:state.filter.relation?.72:edge.type==='BELONGS_TO'?.14:
         Math.min(a.importance,b.importance)>=8?.46:.22
-      const attenuation=hot?1:Math.min(1,(h*.18*camera.zoom)/(d||1))**2
-      const alpha=opacity*attenuation*Math.min(a.alpha,b.alpha)*clamp((intro-.61)*4)
+      const attenuation=hot?1:Math.min(1,(h*.18*camera.zoom)**2/(dx*dx+dy*dy||1))
+      const alpha=opacity*attenuation*Math.min(a.alpha,b.alpha)*links
       if(alpha<.014) continue
       c.globalAlpha=alpha;c.lineWidth=hot?1.15:.72;c.strokeStyle=hot?'#ffdf9d':a.color
       c.beginPath();c.moveTo(a.sx,a.sy)
@@ -261,23 +345,25 @@ export async function renderer({sky,atlas,reduce},graph,state,actions) {
       const r=n.radius*pulse
       c.globalAlpha=n.alpha
       const s=sprite(n.color,n.type)
-      if(n.anchor){
+      if(n.anchor&&gather<1){
         c.save()
         c.translate(n.sx,n.sy);c.rotate(-.38+n.z*.015);c.scale(1,.42)
-        c.globalAlpha=n.alpha*.52
+        c.globalAlpha=n.alpha*.52*(1-gather)
         c.drawImage(sprite(n.color,'cloud'),-r*4,-r*4,r*8,r*8)
         c.restore()
       }
       if(n.type==='problem') c.globalCompositeOperation='source-over'
       c.drawImage(s,n.sx-r,n.sy-r,2*r,2*r)
-      c.globalCompositeOperation='lighter'
-      if(focus){
+      if(n.type==='problem') c.globalCompositeOperation='lighter'
+      if(focus&&!elapsed){
         c.strokeStyle='#ffde9d';c.lineWidth=1
         c.beginPath();c.arc(n.sx,n.sy,Math.max(12,r*.29)+Math.sin(2*t),0,Math.PI*2);c.stroke()
       }
     }
     c.globalCompositeOperation='source-over'
-    drawLabels(dt,clamp((intro-.77)*6)*(1-clamp(exit*3)))
+    const labelOpacity=clamp((intro-.77)*6)*(1-ease(elapsed/260))
+    if(labelOpacity) drawLabels(dt,labelOpacity)
+    else labels=[]
     c.globalAlpha=1
   }
   return {camera,resize,visible(on){
