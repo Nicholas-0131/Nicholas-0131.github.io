@@ -1,0 +1,662 @@
+[
+  {
+    "source": "eudoxus",
+    "target": "euclid",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": -300,
+    "description": {
+      "en": "Euclid organized results of Eudoxus on ratios in Book V of the Elements.",
+      "zh": "《几何原本》第五卷整理了欧多克索斯的比例理论。",
+      "ja": "『原論』第5巻ではエウドクソスの比例論が体系化された。"
+    }
+  },
+  {
+    "source": "euclid",
+    "target": "archimedes",
+    "type": "RELATED_TO",
+    "year": -250,
+    "description": {
+      "en": "The method of exhaustion appears in Book XII of the Elements and in Archimedes’ work on areas and volumes.",
+      "zh": "《几何原本》第十二卷和阿基米德关于面积、体积的论证都用到穷竭法。",
+      "ja": "『原論』第12巻とアルキメデスの面積・体積の論証には取り尽くし法が用いられる。"
+    }
+  },
+  {
+    "source": "apollonius",
+    "target": "hypatia",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 400,
+    "description": {
+      "en": "An ancient account attributes a commentary on the Conics of Apollonius to Hypatia.",
+      "zh": "古代文献称希帕提娅为阿波罗尼奥斯的《圆锥曲线论》作过注释。",
+      "ja": "古代の記録では、ヒュパティアはアポロニオスの『円錐曲線論』に注釈を付けたとされる。"
+    }
+  },
+  {
+    "source": "diophantus",
+    "target": "hypatia",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 400,
+    "description": {
+      "en": "A commentary on the Arithmetica is attributed to Hypatia.",
+      "zh": "古代记载将《算术》的一部注释归于希帕提娅。",
+      "ja": "『算術』の注釈書の一つがヒュパティアの著作と伝えられている。"
+    }
+  },
+  {
+    "source": "brahmagupta",
+    "target": "bhaskara",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1150,
+    "description": {
+      "en": "Bhāskara developed Brahmagupta’s work on arithmetic and indeterminate equations.",
+      "zh": "婆什迦罗二世发展了婆罗摩笈多关于算术和不定方程的研究。",
+      "ja": "バースカラ二世はブラフマグプタによる算術と不定方程式の研究を発展させた。"
+    }
+  },
+  {
+    "source": "liu-hui",
+    "target": "zu-chongzhi",
+    "type": "RELATED_TO",
+    "year": 480,
+    "description": {
+      "en": "Both computed close approximations of π. Liu Hui’s polygon argument survives in his commentary.",
+      "zh": "两人都计算了圆周率的近似值，刘徽的注释还保存了割圆论证。",
+      "ja": "二人とも円周率を精密に近似した。劉徽の注には多角形による論証が残る。"
+    }
+  },
+  {
+    "source": "diophantus",
+    "target": "fermat",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1637,
+    "description": {
+      "en": "Fermat’s famous marginal note appears in his copy of Bachet’s edition of the Arithmetica.",
+      "zh": "费马在巴歇编译本《算术》的页边写下著名的旁注。",
+      "ja": "フェルマーはバシェ版『算術』の余白に有名な書き込みをした。"
+    }
+  },
+  {
+    "source": "fermat",
+    "target": "pascal",
+    "type": "RELATED_TO",
+    "year": 1654,
+    "description": {
+      "en": "Their letters explore fair division of the stakes in an interrupted game.",
+      "zh": "两人的通信探讨比赛中断时如何公平分配赌注。",
+      "ja": "二人は途中で中断されたゲームの賭け金の公平な配分を手紙で論じた。"
+    }
+  },
+  {
+    "source": "pascal",
+    "target": "huygens",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1657,
+    "description": {
+      "en": "Huygens learned of the problems on games of chance discussed by Pascal and Fermat before writing his own treatise.",
+      "zh": "惠更斯撰写概率论著前就听说了帕斯卡和费马讨论的机会游戏问题。",
+      "ja": "ホイヘンスは自らの論考を書く前に、パスカルとフェルマーが論じた確率の問題を知った。"
+    }
+  },
+  {
+    "source": "newton",
+    "target": "leibniz",
+    "type": "RELATED_TO",
+    "year": 1684,
+    "description": {
+      "en": "They developed calculus independently, using fluxions and differentials respectively.",
+      "zh": "两人独立发展微积分，分别使用流数和微分描述变化。",
+      "ja": "それぞれ流率と微分を用いて独立に微積分法を発展させた。"
+    }
+  },
+  {
+    "source": "leibniz",
+    "target": "bernoulli",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1690,
+    "description": {
+      "en": "Jacob Bernoulli studied the differential calculus in Leibniz’s paper of 1684.",
+      "zh": "雅各布·伯努利研读莱布尼茨 1684 年的微分法论文。",
+      "ja": "ヤコブ・ベルヌーイはライプニッツが1684年に発表した微分法の論文を研究した。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "lagrange",
+    "type": "RELATED_TO",
+    "year": 1755,
+    "description": {
+      "en": "Their correspondence helped shape variational calculus and its stationarity equation.",
+      "zh": "两人围绕变分法的通信推动了驻值方程的发展。",
+      "ja": "二人の往復書簡は変分法とその停留条件の発展を促した。"
+    }
+  },
+  {
+    "source": "laplace",
+    "target": "poisson",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1813,
+    "description": {
+      "en": "Laplace taught Poisson, whose work extended potential theory to regions containing sources.",
+      "zh": "拉普拉斯曾教授泊松。泊松的工作把势理论扩展到含源区域。",
+      "ja": "ラプラスはポアソンを教えた。ポアソンはポテンシャル論を源を含む領域へ広げた。"
+    }
+  },
+  {
+    "source": "fourier",
+    "target": "dirichlet",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1829,
+    "description": {
+      "en": "Dirichlet established precise conditions for convergence of Fourier’s trigonometric expansions.",
+      "zh": "狄利克雷给出了傅里叶三角级数展开的严格收敛条件。",
+      "ja": "ディリクレはフーリエの三角級数展開が収束する条件を厳密に示した。"
+    }
+  },
+  {
+    "source": "gauss",
+    "target": "riemann",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1851,
+    "description": {
+      "en": "Gauss examined Riemann’s doctoral thesis on complex functions at Göttingen.",
+      "zh": "高斯在哥廷根评阅了黎曼关于复变函数的博士论文。",
+      "ja": "ガウスはゲッティンゲンでリーマンの複素関数に関する博士論文を審査した。"
+    }
+  },
+  {
+    "source": "riemann",
+    "target": "dedekind",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1868,
+    "description": {
+      "en": "Dedekind prepared Riemann’s inaugural lecture on the foundations of geometry for publication after Riemann’s death.",
+      "zh": "黎曼去世后，戴德金整理出版了他关于几何基础的就职演讲。",
+      "ja": "デデキントはリーマン没後、幾何学の基礎に関する就任講演を出版に向けて整理した。"
+    }
+  },
+  {
+    "source": "weierstrass",
+    "target": "sonya",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1874,
+    "description": {
+      "en": "Weierstrass taught Kovalevskaya privately in Berlin and advised her doctoral research.",
+      "zh": "魏尔斯特拉斯在柏林私下教授柯瓦列夫斯卡娅，并指导其博士研究。",
+      "ja": "ワイエルシュトラスはベルリンでコワレフスカヤに個人教授を行い、博士研究を指導した。"
+    }
+  },
+  {
+    "source": "chebyshev",
+    "target": "markov",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1906,
+    "description": {
+      "en": "Markov studied under Chebyshev in St Petersburg and extended the study of limit laws to dependent trials.",
+      "zh": "马尔可夫在圣彼得堡师从切比雪夫，将极限定律的研究推广到相依试验。",
+      "ja": "マルコフはサンクトペテルブルクでチェビシェフに学び、極限定理の研究を従属試行へ広げた。"
+    }
+  },
+  {
+    "source": "lie",
+    "target": "klein",
+    "type": "RELATED_TO",
+    "year": 1872,
+    "description": {
+      "en": "Their joint geometric work included the asymptotic curves of the Kummer surface.",
+      "zh": "两人在几何上的合作涉及库默曲面的渐近曲线。",
+      "ja": "二人はクンマー曲面の漸近曲線などを共同研究した。"
+    }
+  },
+  {
+    "source": "hilbert",
+    "target": "noether",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1918,
+    "description": {
+      "en": "Hilbert and Klein invited Noether to Göttingen, where she investigated invariants and conservation laws.",
+      "zh": "希尔伯特与克莱因邀请诺特到哥廷根，她在那里研究不变量与守恒律。",
+      "ja": "ヒルベルトとクラインはネーターをゲッティンゲンに招き、ネーターはそこで不変量と保存則を研究した。"
+    }
+  },
+  {
+    "source": "radon",
+    "target": "nikodym",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1930,
+    "description": {
+      "en": "Nikodym generalized Radon’s density theorem from the Euclidean setting to abstract measure spaces.",
+      "zh": "尼科迪姆将拉东的密度定理从欧氏情形推广到抽象测度空间。",
+      "ja": "ニコディムはラドンの密度定理をユークリッド空間から抽象的な測度空間へ一般化した。"
+    }
+  },
+  {
+    "source": "serre",
+    "target": "grothendieck",
+    "type": "RELATED_TO",
+    "year": 1960,
+    "description": {
+      "en": "Their correspondence explored sheaf cohomology and the foundations of modern algebraic geometry.",
+      "zh": "两人在通信中探讨层上同调与现代代数几何的基础。",
+      "ja": "二人は書簡を通して層コホモロジーと現代代数幾何学の基礎を論じた。"
+    }
+  },
+  {
+    "source": "bott",
+    "target": "smale",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1961,
+    "description": {
+      "en": "Bott supervised Smale’s dissertation on regular curves on Riemannian manifolds.",
+      "zh": "博特指导了斯梅尔关于黎曼流形上正则曲线的博士论文。",
+      "ja": "ボットはリーマン多様体上の正則曲線を扱うスメイルの博士論文を指導した。"
+    }
+  },
+  {
+    "source": "atiyah",
+    "target": "singer",
+    "type": "RELATED_TO",
+    "year": 1963,
+    "description": {
+      "en": "Their joint index theorem identifies an analytic integer with a topological one.",
+      "zh": "两人的指标定理揭示解析指标和拓扑指标是同一个整数。",
+      "ja": "二人の指数定理は解析的指数と位相的指数が同じ整数であることを示す。"
+    }
+  },
+  {
+    "source": "hua",
+    "target": "wang",
+    "type": "RELATED_TO",
+    "year": 1970,
+    "description": {
+      "en": "They studied numerical integration in many dimensions using number-theoretic constructions of sampling points.",
+      "zh": "两人研究如何利用数论构造采样点进行多维数值积分。",
+      "ja": "二人は数論を用いて標本点を構成し、多次元の数値積分を研究した。"
+    }
+  },
+  {
+    "source": "hamilton",
+    "target": "perelman",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 2002,
+    "description": {
+      "en": "Perelman’s work on geometrization built on Hamilton’s Ricci flow program.",
+      "zh": "佩雷尔曼对几何化猜想的研究建立在哈密尔顿的里奇流纲领之上。",
+      "ja": "ペレルマンの幾何化予想の研究はハミルトンのリッチフローの構想に基づく。"
+    }
+  },
+  {
+    "source": "hong-wang",
+    "target": "zahl",
+    "type": "RELATED_TO",
+    "year": 2025,
+    "description": {
+      "en": "Their paper estimates unions of tubes in three dimensions and proves the three-dimensional Kakeya set conjecture.",
+      "zh": "合作论文估计三维管族并集的体积，并证明三维挂谷集猜想。",
+      "ja": "共著論文で三次元の管の和集合の体積を評価し、三次元の掛谷集合予想を証明した。"
+    }
+  },
+  {
+    "source": "boltzmann",
+    "target": "deng",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 2024,
+    "description": {
+      "en": "Deng, Hani and Ma derived Boltzmann’s kinetic equation from hard-sphere dynamics for rarefied gases.",
+      "zh": "邓煜、Hani 与马骁从稀薄气体的硬球动力学推导了玻尔兹曼的动理学方程。",
+      "ja": "鄧煜、Hani、馬驍は希薄気体の剛体球の力学からボルツマンの運動論的方程式を導出した。"
+    }
+  },
+  {
+    "source": "thales",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": -585,
+    "description": {
+      "en": "Later reports credit him with the equal base angles of an isosceles triangle.",
+      "zh": "后世文献将等腰三角形两底角相等的命题归于他。",
+      "ja": "後世の記録は二等辺三角形の底角が等しいという命題を彼に帰する。"
+    }
+  },
+  {
+    "source": "pythagoras",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": -530,
+    "description": {
+      "en": "The Pythagorean tradition studied geometric relations between lengths. Authorship of the earliest proof remains uncertain.",
+      "zh": "毕达哥拉斯学派研究边长之间的几何关系，最早证明的归属尚无定论。",
+      "ja": "ピタゴラス学派は辺の長さの関係を研究した。最初の証明者は確定していない。"
+    }
+  },
+  {
+    "source": "archimedes",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": -250,
+    "description": {
+      "en": "The sphere occupies two thirds of its circumscribing cylinder when the cylinder’s height equals the diameter.",
+      "zh": "他证明球的体积是高等于直径的外切圆柱体积的三分之二。",
+      "ja": "球の体積が、直径を高さとする外接円柱の体積の三分の二であることを示した。"
+    }
+  },
+  {
+    "source": "apollonius",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": -210,
+    "description": {
+      "en": "He studied the three principal conics within a common theory of sections of a cone.",
+      "zh": "他在统一的圆锥截面理论下研究三类主要圆锥曲线。",
+      "ja": "円錐の切断という共通の枠組みで三種の主要な円錐曲線を調べた。"
+    }
+  },
+  {
+    "source": "aryabhata",
+    "target": "computation",
+    "type": "CONTRIBUTED_TO",
+    "year": 499,
+    "description": {
+      "en": "The tabulation of sine differences supported astronomical calculations.",
+      "zh": "正弦差分表为天文计算提供了工具。",
+      "ja": "正弦の階差表を天文計算に活用した。"
+    }
+  },
+  {
+    "source": "brahmagupta",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 628,
+    "description": {
+      "en": "He expressed the area of a cyclic quadrilateral in terms of its four sides.",
+      "zh": "他用四边长度表示圆内接四边形面积。",
+      "ja": "円に内接する四角形の面積を四辺の長さで表した。"
+    }
+  },
+  {
+    "source": "al-khwarizmi",
+    "target": "algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 825,
+    "description": {
+      "en": "His geometric completion of the square explains algorithms for quadratic equations.",
+      "zh": "他用几何配方解释二次方程求解步骤。",
+      "ja": "幾何学的な平方完成によって二次方程式の解法を説明した。"
+    }
+  },
+  {
+    "source": "al-haytham",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1020,
+    "description": {
+      "en": "The reflection problem reduces paths of light to a geometric construction on a sphere.",
+      "zh": "反射问题把光路的确定化为球面上的几何作图。",
+      "ja": "反射の問題で光路の決定を球面上の作図に帰着させた。"
+    }
+  },
+  {
+    "source": "khayyam",
+    "target": "algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 1070,
+    "description": {
+      "en": "He matched types of cubic equations to pairs of intersecting conics.",
+      "zh": "他把不同类型的三次方程与相交的圆锥曲线对相联系。",
+      "ja": "三次方程式の型と交わる円錐曲線の組を対応させた。"
+    }
+  },
+  {
+    "source": "fibonacci",
+    "target": "computation",
+    "type": "CONTRIBUTED_TO",
+    "year": 1202,
+    "description": {
+      "en": "Liber abaci explained positional arithmetic through practical problems of trade.",
+      "zh": "《算盘书》通过贸易实际问题讲解位值制算术。",
+      "ja": "『算盤の書』で商取引の問題を通じて位取り記数法の計算を解説した。"
+    }
+  },
+  {
+    "source": "al-tusi",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1260,
+    "description": {
+      "en": "Spherical trigonometry relates the angles and sides of triangles on a sphere.",
+      "zh": "他研究球面三角形的边角关系。",
+      "ja": "球面三角形の辺と角の関係を研究した。"
+    }
+  },
+  {
+    "source": "yang-hui",
+    "target": "combinatorics",
+    "type": "CONTRIBUTED_TO",
+    "year": 1261,
+    "description": {
+      "en": "His work preserves a triangular arrangement organizing the coefficients in powers of a binomial.",
+      "zh": "他的著作保存了按三角形排列二项式幂的各项系数的方法。",
+      "ja": "二項式の冪の係数を三角形に並べる方法を著作に残した。"
+    }
+  },
+  {
+    "source": "zhu-shijie",
+    "target": "algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 1303,
+    "description": {
+      "en": "His elimination procedures reduce polynomial systems to problems in fewer variables.",
+      "zh": "他用消元法把多项式方程组化为未知数较少的问题。",
+      "ja": "消去法により連立多項式方程式の未知数の個数を減らした。"
+    }
+  },
+  {
+    "source": "madhava",
+    "target": "computation",
+    "type": "CONTRIBUTED_TO",
+    "year": 1400,
+    "description": {
+      "en": "Series attributed to Mādhava support high-precision approximations to π.",
+      "zh": "归于马德哈瓦的级数可用于高精度地逼近圆周率。",
+      "ja": "マーダヴァに帰される級数は円周率の高精度な近似を可能にする。"
+    }
+  },
+  {
+    "source": "kepler",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1609,
+    "description": {
+      "en": "He described a planetary orbit by an ellipse with the Sun at one focus.",
+      "zh": "他以椭圆描述行星轨道。",
+      "ja": "惑星の軌道を楕円で記述した。"
+    }
+  },
+  {
+    "source": "descartes",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1637,
+    "description": {
+      "en": "His coordinate approach turns the study of curves into algebraic questions.",
+      "zh": "坐标方法把曲线研究转化为代数问题。",
+      "ja": "座標を用いて曲線の研究を代数の問題に変えた。"
+    }
+  },
+  {
+    "source": "seki",
+    "target": "algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 1683,
+    "description": {
+      "en": "His elimination work included an early form of determinants.",
+      "zh": "他的消元研究涉及早期的行列式形式。",
+      "ja": "消去法の研究で初期の行列式を扱った。"
+    }
+  },
+  {
+    "source": "wang-zhenyi",
+    "target": "computation",
+    "type": "CONTRIBUTED_TO",
+    "year": 1790,
+    "description": {
+      "en": "Her mathematical writing explained methods of multiplication and division in accessible terms.",
+      "zh": "她用浅显的文字解释乘除算法。",
+      "ja": "一般の読者に向け、掛け算と割り算の方法を平易に説明した。"
+    }
+  },
+  {
+    "source": "galton",
+    "target": "statistics",
+    "type": "CONTRIBUTED_TO",
+    "year": 1886,
+    "description": {
+      "en": "He observed regression toward the mean in data on parents’ and children’s heights.",
+      "zh": "他从亲子身高数据中观察到向均值回归现象。",
+      "ja": "親子の身長のデータから平均への回帰を見いだした。"
+    }
+  },
+  {
+    "source": "laguerre",
+    "target": "analysis",
+    "type": "CONTRIBUTED_TO",
+    "year": 1879,
+    "description": {
+      "en": "Laguerre polynomials are orthogonal on the positive half-line with weight exp(−x).",
+      "zh": "拉盖尔多项式在正半轴上关于权 exp(−x) 正交。",
+      "ja": "ラゲール多項式は正の半直線上で重み exp(−x) に関して直交する。"
+    }
+  },
+  {
+    "source": "ramanujan",
+    "target": "number-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 1919,
+    "description": {
+      "en": "He discovered that the number of partitions of 5n + 4 is divisible by five for every nonnegative integer n.",
+      "zh": "他发现对任意非负整数 n，5n + 4 的分拆数都能被 5 整除。",
+      "ja": "非負整数 n に対して 5n + 4 の分割数が 5 の倍数になることを発見した。"
+    }
+  },
+  {
+    "source": "milnor",
+    "target": "topology",
+    "type": "CONTRIBUTED_TO",
+    "year": 1956,
+    "description": {
+      "en": "His exotic seven-spheres distinguish smooth classification from classification up to homeomorphism.",
+      "zh": "他构造的怪异七维球面揭示了微分同胚分类与同胚分类的差异。",
+      "ja": "エキゾチック七次元球面を構成し、微分同相と同相による分類の違いを示した。"
+    }
+  },
+  {
+    "source": "smale",
+    "target": "dynamics",
+    "type": "CONTRIBUTED_TO",
+    "year": 1965,
+    "description": {
+      "en": "The horseshoe map models stretching and folding that gives rise to symbolic dynamics.",
+      "zh": "马蹄映射模拟拉伸与折叠，由此产生符号动力学。",
+      "ja": "馬蹄形写像で記号力学を生み出す引き伸ばしと折り畳みをモデル化した。"
+    }
+  },
+  {
+    "source": "gromov",
+    "target": "geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1981,
+    "description": {
+      "en": "His compactness methods compare families of Riemannian manifolds via metric spaces.",
+      "zh": "他的紧性方法借助度量空间比较不同的黎曼流形。",
+      "ja": "距離空間を介してリーマン多様体の族を比較するコンパクト性の手法を発展させた。"
+    }
+  },
+  {
+    "source": "donaldson",
+    "target": "topology",
+    "type": "CONTRIBUTED_TO",
+    "year": 1983,
+    "description": {
+      "en": "Gauge-theoretic methods led to restrictions on the intersection forms of smooth four-manifolds.",
+      "zh": "他用规范理论方法给出光滑四维流形交叉型的限制条件。",
+      "ja": "ゲージ理論を用いて滑らかな四次元多様体の交叉形式に制約を与えた。"
+    }
+  },
+  {
+    "source": "meyer",
+    "target": "harmonic-analysis",
+    "type": "CONTRIBUTED_TO",
+    "year": 1985,
+    "description": {
+      "en": "His orthonormal wavelets decompose functions into contributions at different locations and scales.",
+      "zh": "他构造的正交归一小波把函数分解成不同位置、尺度的分量。",
+      "ja": "正規直交ウェーブレットによって関数を異なる位置と尺度の成分に分解した。"
+    }
+  },
+  {
+    "source": "witten",
+    "target": "physics",
+    "type": "CONTRIBUTED_TO",
+    "year": 1989,
+    "description": {
+      "en": "He gave a quantum field theoretic formulation of the Jones polynomial through Chern–Simons theory.",
+      "zh": "他用陈－西蒙斯理论给出琼斯多项式的量子场论表述。",
+      "ja": "チャーン・サイモンズ理論を通じてジョーンズ多項式を量子場理論で定式化した。"
+    }
+  },
+  {
+    "source": "tao",
+    "target": "number-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 2004,
+    "description": {
+      "en": "Green and Tao used a transference argument to establish long arithmetic progressions in the primes.",
+      "zh": "格林和陶哲轩用迁移论证证明素数中存在任意长的等差数列。",
+      "ja": "グリーンとタオは移行原理を用い、素数の中に任意の長さの等差数列があることを証明した。"
+    }
+  },
+  {
+    "source": "scholze",
+    "target": "algebraic-geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 2012,
+    "description": {
+      "en": "Perfectoid spaces support a correspondence called tilting in p-adic geometry.",
+      "zh": "他引入的 perfectoid 空间为 p 进几何中的倾斜对应提供了基础。",
+      "ja": "パーフェクトイド空間は p 進幾何におけるティルト対応の基礎となる。"
+    }
+  },
+  {
+    "source": "maynard",
+    "target": "number-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 2013,
+    "description": {
+      "en": "He developed a multidimensional sieve to detect several primes in short intervals.",
+      "zh": "他发展多维筛法以检测短区间中的多个素数。",
+      "ja": "短い区間に複数の素数を見つける多次元の篩法を開発した。"
+    }
+  },
+  {
+    "source": "cartan",
+    "target": "de-rham",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1931,
+    "description": {
+      "en": "Reading Cartan’s work on Betti numbers led de Rham to investigate how closed forms encode topology.",
+      "zh": "嘉当关于贝蒂数的工作启发德拉姆研究闭形式如何反映拓扑性质。",
+      "ja": "カルタンのベッチ数の研究を読み、ド・ラームは閉形式が位相的性質をどう表すかを調べ始めた。"
+    }
+  },
+  {
+    "source": "gauss",
+    "target": "bonnet",
+    "type": "HISTORICAL_INFLUENCE",
+    "year": 1848,
+    "description": {
+      "en": "Bonnet extended Gauss’s work on geodesic triangles to regions with curved boundary.",
+      "zh": "博内将高斯对测地三角形的工作推广到带曲线边界的区域。",
+      "ja": "ボネは測地三角形に関するガウスの研究を曲線で囲まれた領域へ広げた。"
+    }
+  }
+]

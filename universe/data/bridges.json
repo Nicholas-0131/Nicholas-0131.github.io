@@ -1,0 +1,1403 @@
+[
+  {
+    "source": "hahn-banach",
+    "target": "banach-space",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Norm-preserving extension constructs continuous linear functionals separating two distinct points of a Banach space.",
+      "zh": "保范延拓可构造区分巴拿赫空间中两个不同点的连续线性泛函。",
+      "ja": "ノルムを保つ延長からバナッハ空間の相異なる二点を分ける連続線形汎関数を作れる。"
+    }
+  },
+  {
+    "source": "sobolev-space",
+    "target": "sobolev-embedding",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The source space controls weak derivatives. The embedding turns that control into higher integrability.",
+      "zh": "定义域的索伯列夫范数控制弱导数，嵌入将这种控制转化为更高的可积性。",
+      "ja": "もとのソボレフノルムは弱微分を抑え、埋め込みはそれをより高い可積分性に結び付ける。"
+    }
+  },
+  {
+    "source": "sobolev-embedding",
+    "target": "lp-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The critical exponent np/(n−p) specifies the target Lebesgue space.",
+      "zh": "临界指数 np/(n−p) 决定嵌入的目标勒贝格空间。",
+      "ja": "臨界指数 np/(n−p) が埋め込み先のルベーグ空間を定める。"
+    }
+  },
+  {
+    "source": "measure",
+    "target": "radon-nikodym",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Absolute continuity means every null set for the reference measure is null for the second measure.",
+      "zh": "绝对连续要求参照测度的零测集也是另一测度的零测集。",
+      "ja": "絶対連続性とは基準測度の零集合がもう一方の測度でも零集合になることをいう。"
+    }
+  },
+  {
+    "source": "brunn-minkowski",
+    "target": "minkowski-sum",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The inequality bounds the volume of the set of all pairwise sums from below using the two individual volumes.",
+      "zh": "该不等式由两集合各自的体积给出所有逐点和组成的集合的体积下界。",
+      "ja": "二つの集合の体積を使い、各集合から一点ずつ取って加えた和の集合の体積を下から評価する。"
+    }
+  },
+  {
+    "source": "brouwer-theorem",
+    "target": "fixed-point",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Continuity on the closed ball guarantees a point mapped to itself, without requiring a contraction.",
+      "zh": "闭球连续自映射必有一点映到自身，无需压缩性。",
+      "ja": "閉球の連続な自己写像では、縮小性を仮定せずに自身に移る点が存在する。"
+    }
+  },
+  {
+    "source": "calabi-yau",
+    "target": "ricci-curvature",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In the vanishing first Chern class case the metric sought has zero Ricci tensor.",
+      "zh": "实第一陈类为零时，所求度量的里奇张量为零。",
+      "ja": "実第一チャーン類が消える場合、求める計量のリッチテンソルは零である。"
+    }
+  },
+  {
+    "source": "calabi-yau",
+    "target": "characteristic-class",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The first Chern class of the holomorphic tangent bundle constrains the cohomology class of the Ricci form.",
+      "zh": "全纯切丛的第一陈类制约里奇形式的上同调类。",
+      "ja": "正則接束の第一チャーン類がリッチ形式のコホモロジー類を決める。"
+    }
+  },
+  {
+    "source": "elliptic-curve",
+    "target": "fermat-last",
+    "type": "APPLIED_TO",
+    "year": 1986,
+    "description": {
+      "en": "A hypothetical counterexample for prime exponent at least five would yield a Frey elliptic curve in the modularity argument.",
+      "zh": "对至少为五的素数指数，假想反例会在模性论证中给出弗赖椭圆曲线。",
+      "ja": "5 以上の素数を指数とする仮想的な反例から、モジュラー性の議論でフライ楕円曲線が得られる。"
+    }
+  },
+  {
+    "source": "wilson-theorem",
+    "target": "prime",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The factorial congruence is a necessary and sufficient primality criterion.",
+      "zh": "阶乘同余式给出素性判定的充要条件。",
+      "ja": "階乗の合同式が素数であるための必要十分条件を与える。"
+    }
+  },
+  {
+    "source": "quadratic-reciprocity",
+    "target": "congruence",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The symbols test solvability of x² ≡ p mod q and x² ≡ q mod p for distinct odd primes.",
+      "zh": "两个符号分别判定不同奇素数对应的同余式 x² ≡ p mod q 与 x² ≡ q mod p 是否有解。",
+      "ja": "二つの記号で異なる奇素数に対する合同式 x² ≡ p mod q と x² ≡ q mod p の可解性を調べる。"
+    }
+  },
+  {
+    "source": "two-squares",
+    "target": "congruence",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Squares are zero or one modulo four. An odd sum of two squares must therefore be one modulo four.",
+      "zh": "平方数模四余零或一，故两平方之和若为奇数，模四必余一。",
+      "ja": "平方数は法 4 で 0 か 1 に合同なので、二平方和が奇数なら法 4 で 1 に合同である。"
+    }
+  },
+  {
+    "source": "four-squares",
+    "target": "generating-function",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The coefficient of xⁿ in the fourth power of the series summing x to each integer square counts ordered representations of n.",
+      "zh": "将遍历整数 k 的级数 ∑x^(k²) 取四次幂，xⁿ 的系数就是 n 的有序四平方表示数。",
+      "ja": "整数 k にわたる級数 ∑x^(k²) の四乗の xⁿ の係数は n の順序付き四平方表示の個数を与える。"
+    }
+  },
+  {
+    "source": "cayley-group",
+    "target": "permutation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Left multiplication by each group element is a bijection of the underlying set.",
+      "zh": "每个群元素的左乘作用都是群底集上的置换。",
+      "ja": "各群要素による左乗法は群の台集合の置換になる。"
+    }
+  },
+  {
+    "source": "hilbert-basis",
+    "target": "ideal",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In the polynomial ring over a field every ideal has finitely many generators.",
+      "zh": "域上的有限变元多项式环中，每个理想都有有限个生成元。",
+      "ja": "体上の有限変数多項式環の各イデアルは有限個の元で生成される。"
+    }
+  },
+  {
+    "source": "nullstellensatz",
+    "target": "variety",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Over an algebraically closed field, polynomial zero sets in affine space correspond to radical ideals.",
+      "zh": "代数闭域上，仿射空间中的多项式零点集与根理想对应。",
+      "ja": "代数閉体上でアフィン空間の多項式零点集合と根基イデアルが対応する。"
+    }
+  },
+  {
+    "source": "cayley-hamilton",
+    "target": "matrix",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The characteristic relation reduces high powers of an n by n matrix to combinations of the first n powers starting at the identity.",
+      "zh": "特征多项式关系将 n 阶方阵的高次幂化为从单位阵开始的前 n 个幂的线性组合。",
+      "ja": "特性多項式の関係式により n 次正方行列の高次のべきを単位行列から始まる最初の n 個のべきの一次結合に直せる。"
+    }
+  },
+  {
+    "source": "continuity",
+    "target": "intermediate-value",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A jump can skip an intermediate value. Continuity excludes such jumps on the interval.",
+      "zh": "跳跃可能遗漏中间值，区间上的连续性排除了这种跳跃。",
+      "ja": "跳躍があると中間の値を飛び越し得るが、区間上の連続性はそのような跳躍を許さない。"
+    }
+  },
+  {
+    "source": "bolzano-weierstrass",
+    "target": "limit",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A bounded sequence need not have a limit, but some subsequence converges in Euclidean space.",
+      "zh": "在欧氏空间，有界序列未必有极限，却总有某个子列收敛。",
+      "ja": "ユークリッド空間の有界列そのものには極限がなくても収束する部分列がある。"
+    }
+  },
+  {
+    "source": "heine-borel",
+    "target": "compactness",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In finite-dimensional Euclidean space a closed bounded set admits a finite subcover from every open cover.",
+      "zh": "有限维欧氏空间中，有界闭集的任意开覆盖均可选出有限子覆盖。",
+      "ja": "有限次元ユークリッド空間の有界閉集合では、各開被覆から有限部分被覆を選べる。"
+    }
+  },
+  {
+    "source": "compactness",
+    "target": "uniform-continuity",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A finite subcover converts local continuity estimates into one distance bound valid everywhere.",
+      "zh": "有限子覆盖把局部连续性估计转成处处适用的统一距离界。",
+      "ja": "有限部分被覆を用いて局所的な連続性の評価を全点で共通の距離の評価に変える。"
+    }
+  },
+  {
+    "source": "arzela-ascoli",
+    "target": "compactness",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On a compact metric domain, equicontinuity and uniform bounds give relative compactness in the uniform norm.",
+      "zh": "在紧度量空间上，等度连续和一致有界保证函数族在一致范数下相对紧。",
+      "ja": "コンパクト距離空間上で同程度連続性と一様有界性から一様ノルムでの相対コンパクト性を得る。"
+    }
+  },
+  {
+    "source": "fejer",
+    "target": "fourier-series",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Taking arithmetic means of Fourier partial sums smooths the frequency cutoff and gives uniform approximation for continuous periodic functions.",
+      "zh": "将傅里叶部分和作算术平均可缓和频率截断，对连续周期函数给出一致逼近。",
+      "ja": "フーリエ部分和の算術平均が周波数の打ち切りを緩やかにし、連続周期関数の一様近似を与える。"
+    }
+  },
+  {
+    "source": "dalembert-wave",
+    "target": "wave-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The two translated copies of the initial displacement travel along the two characteristic directions of the one-dimensional equation.",
+      "zh": "初位移的两个平移副本沿一维波动方程的两条特征方向传播。",
+      "ja": "初期変位を平行移動した二つの波が一次元方程式の二つの特性方向に沿って進む。"
+    }
+  },
+  {
+    "source": "birkhoff",
+    "target": "expectation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For an ergodic probability-preserving map the time average converges almost surely to the expectation of the observable.",
+      "zh": "保持概率测度的遍历映射下，时间平均几乎必然趋于观测量的期望。",
+      "ja": "確率測度を保つエルゴード写像では時間平均が観測量の期待値にほとんど確実に収束する。"
+    }
+  },
+  {
+    "source": "cartan-hadamard",
+    "target": "curvature",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Nonpositive sectional curvature prevents conjugate points along geodesics.",
+      "zh": "非正截面曲率排除了沿测地线的共轭点。",
+      "ja": "非正の断面曲率の下では測地線に沿って共役点が生じない。"
+    }
+  },
+  {
+    "source": "hurewicz",
+    "target": "homotopy",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The Hurewicz map sends the homotopy class of a sphere map to the image of the sphere’s fundamental class.",
+      "zh": "胡列维茨映射把球面映射的同伦类送到球面基本类的像。",
+      "ja": "フレヴィッツ写像は球面からの写像のホモトピー類を球面の基本類の像に送る。"
+    }
+  },
+  {
+    "source": "hurewicz",
+    "target": "homology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For (n−1)-connected CW complexes with n ≥ 2 the nth integral homology is recovered from the nth homotopy group.",
+      "zh": "对 n ≥ 2 的 n−1 连通 CW 复形，第 n 个同伦群确定第 n 个整系数同调群。",
+      "ja": "n ≥ 2 のとき n−1 連結 CW 複体の第 n 整係数ホモロジーは第 n ホモトピー群から得られる。"
+    }
+  },
+  {
+    "source": "continuity",
+    "target": "borsuk-ulam",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A continuous assignment of n real measurements on an n-sphere gives identical readings at some antipodal pair.",
+      "zh": "在 n 维球面上连续测量 n 个实数值，总有一对对径点的全部读数相同。",
+      "ja": "n 次元球面上で n 個の実数値を連続に測定すると、ある対蹠点の組ですべての値が一致する。"
+    }
+  },
+  {
+    "source": "jordan-curve",
+    "target": "planar-graph",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A simple cycle in a plane embedding separates the plane into an inside and an outside.",
+      "zh": "平面嵌入的简单圈把平面分为内部和外部。",
+      "ja": "平面に埋め込まれた単純閉路は平面を内側と外側に分ける。"
+    }
+  },
+  {
+    "source": "bayes-theorem",
+    "target": "probability-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The conditioning event must have positive probability in the elementary ratio formula.",
+      "zh": "初等条件概率比值公式要求作为条件的事件具有正概率。",
+      "ja": "初等的な条件付き確率の比の公式では、条件となる事象の確率が正でなければならない。"
+    }
+  },
+  {
+    "source": "jensen",
+    "target": "expectation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For the square function Jensen compares the second moment with the square of the mean.",
+      "zh": "对平方函数应用詹森不等式，就是比较二阶矩与均值的平方。",
+      "ja": "二乗関数にイェンセンの不等式を使うと二次モーメントと平均の二乗を比較できる。"
+    }
+  },
+  {
+    "source": "borel-cantelli",
+    "target": "probability-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The event of infinitely many occurrences is the intersection of the unions of successive tails.",
+      "zh": "无穷多次发生的事件是各尾部事件并集的交。",
+      "ja": "無限回起こる事象は、各末尾部分での和事象の共通部分になる。"
+    }
+  },
+  {
+    "source": "optional-stopping",
+    "target": "martingale",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For bounded stopping times the stopped martingale has the same mean as at time zero.",
+      "zh": "有界停时处的鞅与其初值具有相同期望。",
+      "ja": "有界な停止時刻でのマルチンゲールの期待値は初期値の期待値と一致する。"
+    }
+  },
+  {
+    "source": "neyman-pearson",
+    "target": "maximum-likelihood",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The test compares likelihoods at two fixed hypotheses. Maximum likelihood estimation optimizes the same function over parameter values.",
+      "zh": "检验比较两个固定假设下的似然，极大似然估计则在参数范围内对同一函数求最大值。",
+      "ja": "検定では二つの固定仮説で尤度を比べ、最尤推定では同じ関数をパラメータについて最大化する。"
+    }
+  },
+  {
+    "source": "rao-blackwell",
+    "target": "variance",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Conditioning on the sufficient statistic removes the expected conditional variance from the original estimator’s variance.",
+      "zh": "对充分统计量取条件期望，使方差较原估计量减少了条件方差的期望。",
+      "ja": "十分統計量で条件付き期待値を取ると、元の推定量の分散から条件付き分散の期待値が差し引かれる。"
+    }
+  },
+  {
+    "source": "cantor-theorem",
+    "target": "cardinality",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The power set operation always increases cardinality, even starting from an infinite set.",
+      "zh": "即使从无限集出发，取幂集也会使基数严格增加。",
+      "ja": "無限集合から出発してもべき集合を取ると濃度は真に増す。"
+    }
+  },
+  {
+    "source": "cantor-bernstein",
+    "target": "cardinality",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Injections each way give opposite cardinal inequalities, which force equal cardinalities.",
+      "zh": "双向单射给出方向相反的基数不等式，推出基数相等。",
+      "ja": "両方向の単射から向きの逆の濃度の不等式が得られ、濃度が等しいことが従う。"
+    }
+  },
+  {
+    "source": "halting",
+    "target": "turing-machine",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A machine deciding halting for every coded machine and input would contradict the diagonal construction.",
+      "zh": "假如一台机器能判定每个编码机器和输入的停机性，就会与对角构造矛盾。",
+      "ja": "符号化した全機械と入力の停止性を判定する機械があれば対角構成と矛盾する。"
+    }
+  },
+  {
+    "source": "cook-levin",
+    "target": "p-vs-np",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Because SAT is NP-complete, a deterministic polynomial-time algorithm for SAT would imply P = NP.",
+      "zh": "由于 SAT 是 NP 完全的，若它有确定性多项式时间算法，则 P = NP。",
+      "ja": "SAT は NP 完全なので、SAT に決定性多項式時間アルゴリズムがあれば P = NP が従う。"
+    }
+  },
+  {
+    "source": "binomial",
+    "target": "generating-function",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The polynomial (1+x)ⁿ records counts of subsets of an n-element set by size.",
+      "zh": "多项式 (1+x)ⁿ 的各项系数按大小记录 n 元集的子集个数。",
+      "ja": "多項式 (1+x)ⁿ の各係数は n 元集合の部分集合の個数を大きさ別に表す。"
+    }
+  },
+  {
+    "source": "inclusion-exclusion",
+    "target": "set",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "An element in several sets is counted once overall by alternating signs over intersections.",
+      "zh": "对交集交替加减后，同时属于多个集合的元素恰好计一次。",
+      "ja": "共通部分を交互に加減すると、複数の集合に属する元も全体で一度だけ数えられる。"
+    }
+  },
+  {
+    "source": "euler-circuit",
+    "target": "graph",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In a closed traversal every arrival pairs with a departure, explaining the even-degree condition.",
+      "zh": "闭迹中每次进入都对应一次离开，这解释了顶点度数的偶性要求。",
+      "ja": "閉じた道では入る辺と出る辺が対になり、次数が偶数である必要が分かる。"
+    }
+  },
+  {
+    "source": "handshake",
+    "target": "graph",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Counting incidences first by vertices and then by edges shows the number of odd-degree vertices is even.",
+      "zh": "按顶点和按边分别计数关联次数，可知奇度顶点数为偶数。",
+      "ja": "接続関係を頂点からも辺からも数えると、奇数次数の頂点の個数は偶数になる。"
+    }
+  },
+  {
+    "source": "hall-theorem",
+    "target": "graph",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A subset with too few neighbors obstructs a matching covering the left part. Hall’s theorem shows this obstruction is exhaustive.",
+      "zh": "若某个子集的邻点太少，就无法匹配整个左部。霍尔定理说明这是唯一障碍。",
+      "ja": "近傍が小さすぎる部分集合は左側を覆うマッチングを妨げる。ホールの定理はこれが唯一の障害だと示す。"
+    }
+  },
+  {
+    "source": "cayley-tree",
+    "target": "tree",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A Prüfer code identifies each labeled tree on n vertices with a sequence of n−2 vertex labels.",
+      "zh": "普吕弗编码将 n 个顶点的标号树与长度为 n−2 的顶点标号序列一一对应。",
+      "ja": "プリューファー符号が n 頂点のラベル付き木を長さ n−2 の頂点ラベル列に一対一に対応させる。"
+    }
+  },
+  {
+    "source": "four-color",
+    "target": "planar-graph",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Use a vertex for each region and an edge for each shared boundary arc to turn a map into a coloring problem.",
+      "zh": "以区域为顶点，用边表示共用边界弧，就把地图着色化为图着色问题。",
+      "ja": "各領域を頂点にし、境界の弧の共有を辺で表すと地図の彩色をグラフ彩色に変換できる。"
+    }
+  },
+  {
+    "source": "interpolation",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Two polynomials of degree at most n agreeing at n+1 points have a difference with too many roots unless it vanishes identically.",
+      "zh": "两个至多 n 次多项式若在 n+1 个不同点相等，差多项式只能恒为零。",
+      "ja": "次数 n 以下の二つの多項式が相異なる n+1 点で一致すれば、差の多項式は恒等的に零になる。"
+    }
+  },
+  {
+    "source": "banach-fixed",
+    "target": "fixed-point",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Successive iterates converge to the unique point left unchanged by the contraction.",
+      "zh": "逐次迭代趋于压缩映射下唯一保持不变的点。",
+      "ja": "反復列は縮小写像で不変な唯一の点に収束する。"
+    }
+  },
+  {
+    "source": "metric-space",
+    "target": "banach-fixed",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Distances shrink geometrically, and completeness puts the limit of the resulting Cauchy sequence in the space.",
+      "zh": "距离按几何级数衰减，完备性保证所构造柯西列的极限仍在空间中。",
+      "ja": "距離が等比的に縮み、完備性により得られたコーシー列の極限は空間内にある。"
+    }
+  },
+  {
+    "source": "spectral",
+    "target": "eigenvalue",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For a normal matrix the diagonal in an orthonormal eigenbasis lists the eigenvalues with multiplicity.",
+      "zh": "正规矩阵在标准正交特征基下的对角元按重数列出特征值。",
+      "ja": "正規行列を正規直交固有基底で表した対角成分は重複度を含む固有値の列になる。"
+    }
+  },
+  {
+    "source": "rank-nullity",
+    "target": "linear-map",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The dimensions of the image and kernel record the independent directions preserved and lost by a linear map.",
+      "zh": "像与核的维数分别记录线性映射保留和消去的独立方向数。",
+      "ja": "像と核の次元が線形写像で保たれる独立な方向と消える方向の数を表す。"
+    }
+  },
+  {
+    "source": "svd",
+    "target": "matrix",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The decomposition describes the action of a rectangular matrix through rotations or reflections and scaling in the real case.",
+      "zh": "对实矩形矩阵，分解用正交变换和逐轴伸缩描述其作用。",
+      "ja": "実長方行列の作用を直交変換と各軸方向の拡大縮小で表す。"
+    }
+  },
+  {
+    "source": "fundamental-algebra",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Successively factoring out complex roots leaves only the leading coefficient.",
+      "zh": "逐次提出复根对应的一次因式，最终只剩首项系数。",
+      "ja": "複素根に対応する一次因子を順に取り出すと最高次係数だけが残る。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "galois-theorem",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The intermediate fields of a finite normal separable extension correspond to subgroups of its automorphism group over the base.",
+      "zh": "有限正规可分扩张的中间域对应固定基域的自同构群的子群。",
+      "ja": "有限正規分離拡大の中間体が基礎体を固定する自己同型群の部分群に対応する。"
+    }
+  },
+  {
+    "source": "radicals-theorem",
+    "target": "radicals",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The criterion detects whether the roots can be obtained in a tower formed by adjoining successive radicals.",
+      "zh": "判据检验能否在逐步添加根式所得的域塔中求得全部根。",
+      "ja": "べき根を順に添加して作る体の塔の中ですべての根を得られるかを判定する。"
+    }
+  },
+  {
+    "source": "lagrange-group",
+    "target": "group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Cosets of a subgroup partition the finite group into equal-sized pieces.",
+      "zh": "子群的陪集将有限群分为大小相等的部分。",
+      "ja": "部分群の剰余類が有限群を同じ大きさの部分に分ける。"
+    }
+  },
+  {
+    "source": "crt",
+    "target": "congruence",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A system of congruences with pairwise coprime moduli reduces to one congruence modulo their product.",
+      "zh": "模数两两互素的同余方程组可合并为以模数乘积为模的一条同余式。",
+      "ja": "法が互いに素な合同式の組はその積を法とする一つの合同式にまとめられる。"
+    }
+  },
+  {
+    "source": "fundamental-arithmetic",
+    "target": "prime",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The exponent of a prime in the factorization is the largest power index for which that prime power divides the integer.",
+      "zh": "分解中某个素数的指数，就是它的幂仍整除原数时的最大指数。",
+      "ja": "素因数分解での各素数の指数はそのべきが整数を割り切る最大の指数である。"
+    }
+  },
+  {
+    "source": "euler-product",
+    "target": "zeta",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For real s greater than one the zeta function splits into local factors indexed by primes.",
+      "zh": "实数 s 大于一时，泽塔函数分解为按素数编号的局部因子之积。",
+      "ja": "実数 s が 1 より大きいときゼータ関数は素数ごとの局所因子の積になる。"
+    }
+  },
+  {
+    "source": "basel",
+    "target": "zeta",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The Basel series is the zeta series evaluated at s = 2.",
+      "zh": "巴塞尔级数就是泽塔级数在 s = 2 的取值。",
+      "ja": "バーゼル級数はゼータ級数に s = 2 を代入したものである。"
+    }
+  },
+  {
+    "source": "prime-number",
+    "target": "riemann-hypothesis",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The prime number theorem gives the leading term. The Riemann hypothesis would sharpen control of the error relative to the logarithmic integral.",
+      "zh": "素数定理给出主项，黎曼猜想若成立则可更精确地控制相对于对数积分的误差。",
+      "ja": "素数定理が主項を与え、リーマン予想が成り立てば対数積分に対する誤差をより精密に評価できる。"
+    }
+  },
+  {
+    "source": "derivative",
+    "target": "mean-value",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The derivative gives the tangent slope compared with the average slope over the interval.",
+      "zh": "导数给出与区间平均斜率相比较的切线斜率。",
+      "ja": "導関数が区間の平均の傾きと比べる接線の傾きを与える。"
+    }
+  },
+  {
+    "source": "trapezoid-error",
+    "target": "riemann-integral",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Averaging the left and right endpoint Riemann sums on a uniform partition gives the composite trapezoidal rule.",
+      "zh": "等分区间上左右端点黎曼和的平均即复合梯形公式。",
+      "ja": "等分割の左端と右端のリーマン和の平均が複合台形則になる。"
+    }
+  },
+  {
+    "source": "dominated-convergence",
+    "target": "lebesgue-integral",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A common integrable bound allows a pointwise limit almost everywhere to pass through the Lebesgue integral.",
+      "zh": "共同可积上界允许把几乎处处逐点极限移入勒贝格积分。",
+      "ja": "共通の可積分な上界により、ほとんど至る所の各点極限とルベーグ積分を交換できる。"
+    }
+  },
+  {
+    "source": "riesz-representation",
+    "target": "hilbert-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The inner product identifies a real Hilbert space isometrically with its continuous dual.",
+      "zh": "内积给出实希尔伯特空间与其连续对偶之间的等距同构。",
+      "ja": "内積が実ヒルベルト空間とその連続双対の等長同型を与える。"
+    }
+  },
+  {
+    "source": "cauchy-integral",
+    "target": "holomorphic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The formula determines the values of a holomorphic function inside a disk from its boundary values.",
+      "zh": "该公式由圆周边界值确定全纯函数在圆盘内部的值。",
+      "ja": "円板の境界値から内部の正則関数の値が決まる。"
+    }
+  },
+  {
+    "source": "residue",
+    "target": "residue-theorem",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The coefficient of the inverse first power in the Laurent expansion gives the contribution of each pole after dividing by 2πi.",
+      "zh": "积分除以 2πi 后，每个极点的贡献就是洛朗展开中的负一次项系数。",
+      "ja": "積分を 2πi で割ると各極の寄与はローラン展開の負一次の項の係数になる。"
+    }
+  },
+  {
+    "source": "plancherel",
+    "target": "fourier-transform",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The extension preserves the square-integral norm even when the usual Fourier integral is not absolutely convergent.",
+      "zh": "即使通常的傅里叶积分不绝对收敛，延拓后的变换仍保持平方积分范数。",
+      "ja": "通常のフーリエ積分が絶対収束しない場合も、拡張された変換は二乗積分ノルムを保つ。"
+    }
+  },
+  {
+    "source": "parseval",
+    "target": "fourier-series",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The squared magnitudes of the Fourier coefficients distribute the mean-square energy across discrete frequencies.",
+      "zh": "傅里叶系数的模平方给出均方能量在各离散频率上的分布。",
+      "ja": "フーリエ係数の絶対値の二乗が離散周波数ごとの平均二乗エネルギーを表す。"
+    }
+  },
+  {
+    "source": "heat-kernel",
+    "target": "convolution",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "At positive time the temperature is the convolution of the initial profile with a Gaussian kernel.",
+      "zh": "正时间的温度是初始温度分布与高斯核的卷积。",
+      "ja": "正の時刻の温度は初期分布とガウス核の畳み込みになる。"
+    }
+  },
+  {
+    "source": "heat-kernel",
+    "target": "heat-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The Gaussian kernel evolves by the heat equation and concentrates at the origin as time decreases to zero.",
+      "zh": "高斯核按热方程演化，时间向零递减时在原点附近集中。",
+      "ja": "ガウス核は熱方程式に従って変化し、時刻を零に近づけると原点に集中する。"
+    }
+  },
+  {
+    "source": "mean-harmonic",
+    "target": "harmonic-function",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A vanishing Laplacian forces the ball average to equal the center value at every admissible radius.",
+      "zh": "拉普拉斯算子作用为零使每个允许半径的球平均等于球心值。",
+      "ja": "ラプラシアンが零なら許される各半径で球平均が中心の値に等しい。"
+    }
+  },
+  {
+    "source": "maximum-harmonic",
+    "target": "poisson-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Two classical solutions with the same forcing and Dirichlet data differ by a harmonic function with zero boundary values on a bounded domain, giving uniqueness.",
+      "zh": "在有界区域上，具有相同源项与狄利克雷边值的两个经典解之差为零边值调和函数，由此得唯一性。",
+      "ja": "有界領域で右辺とディリクレ境界値が同じ二つの古典解の差は境界値零の調和関数なので一意性が従う。"
+    }
+  },
+  {
+    "source": "liouville-flow",
+    "target": "phase-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A Hamiltonian flow may distort the shape of a phase-space region while preserving its symplectic volume.",
+      "zh": "哈密顿流可以改变相空间中区域的形状，同时保持其辛体积。",
+      "ja": "ハミルトン流は相空間の領域の形を変えてもシンプレクティック体積を保つ。"
+    }
+  },
+  {
+    "source": "euler-lagrange",
+    "target": "newtonian-mechanics",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For kinetic energy minus a position-dependent potential, the equations reduce to Newton’s force law in Cartesian coordinates with constant masses.",
+      "zh": "取动能减去位置势能为拉格朗日量，在质量恒定的笛卡尔坐标模型中得到牛顿第二定律。",
+      "ja": "質量一定の直交座標で運動エネルギーから位置のポテンシャルを引くと、運動方程式はニュートンの第二法則になる。"
+    }
+  },
+  {
+    "source": "hopf-rinow",
+    "target": "geodesic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In the complete connected case a geodesic realizes the distance between any two points.",
+      "zh": "在完备连通情形，总有一条测地线实现两点间的距离。",
+      "ja": "完備かつ連結の場合には任意の二点間の距離を実現する測地線がある。"
+    }
+  },
+  {
+    "source": "egregium",
+    "target": "riemannian-metric",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The metric and its derivatives determine the Gaussian curvature without choosing a surface normal.",
+      "zh": "度量及其导数决定高斯曲率，无需选取曲面法向。",
+      "ja": "計量とその微分から曲面の法線を選ばずにガウス曲率が決まる。"
+    }
+  },
+  {
+    "source": "euler-polyhedron",
+    "target": "euler-characteristic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The value two is the Euler characteristic of the sphere underlying the polyhedral boundary.",
+      "zh": "公式中的二是凸多面体边界所对应球面的欧拉示性数。",
+      "ja": "式の 2 は凸多面体の境界に対応する球面のオイラー標数である。"
+    }
+  },
+  {
+    "source": "van-kampen",
+    "target": "fundamental-group",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Loops in the overlap impose identifications on the fundamental groups of the pieces.",
+      "zh": "交集中的环路给各部分的基本群施加粘合关系。",
+      "ja": "重なりの中のループが各部分の基本群を貼り合わせる関係を与える。"
+    }
+  },
+  {
+    "source": "caratheodory-theorem",
+    "target": "convex-hull",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "In the plane every point of the convex hull lies in a triangle, segment or singleton spanned by original points.",
+      "zh": "平面凸包中每一点都落在原集合点张成的三角形、线段或单点中。",
+      "ja": "平面の凸包の各点は元の点から作る三角形、線分、一点のいずれかに含まれる。"
+    }
+  },
+  {
+    "source": "support-reconstruction",
+    "target": "support-function",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Each directional support value specifies one bounding half-space through a linear inequality.",
+      "zh": "每个方向的支撑函数值通过一个线性不等式确定一个支撑半空间。",
+      "ja": "各方向の支持関数の値が一次不等式で一つの半空間を指定する。"
+    }
+  },
+  {
+    "source": "chebyshev-inequality",
+    "target": "variance",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The second central moment bounds the chance of a large deviation from the mean.",
+      "zh": "二阶中心矩控制偏离均值较远的概率。",
+      "ja": "二次中心モーメントで平均から大きく離れる確率を抑える。"
+    }
+  },
+  {
+    "source": "lln",
+    "target": "sample-mean",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Averaging independent copies reduces variance by the sample size when the variance is finite.",
+      "zh": "方差有限时，对独立同分布样本取平均使方差缩小为原来的样本量分之一。",
+      "ja": "有限分散の独立同分布標本を平均すると分散は元の分散を標本数で割った値になる。"
+    }
+  },
+  {
+    "source": "gauss-markov",
+    "target": "least-squares",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The theorem specifies when the least-squares coefficients have minimum covariance among linear unbiased estimators.",
+      "zh": "定理说明何时最小二乘系数估计在线性无偏估计量中具有最小协方差矩阵。",
+      "ja": "最小二乗係数推定量が線形不偏推定量の中で共分散行列を最小にする条件を与える。"
+    }
+  },
+  {
+    "source": "godel-completeness",
+    "target": "first-order-logic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Truth in every model of the premises guarantees a formal first-order derivation.",
+      "zh": "若在前提的所有模型中均为真，就存在一阶形式推导。",
+      "ja": "前提のすべてのモデルで真なら、一階論理の形式的な導出がある。"
+    }
+  },
+  {
+    "source": "newton-convergence",
+    "target": "newton-method",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Near a simple zero the tangent-line update cancels the linear part of the error.",
+      "zh": "单根附近的切线迭代抵消了误差的一阶项。",
+      "ja": "単根の近くで接線を使う反復が誤差の一次の項を打ち消す。"
+    }
+  },
+  {
+    "source": "euclid-lemma",
+    "target": "prime",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The divisibility property fails for composite moduli, as 6 divides 2·3 but divides neither factor.",
+      "zh": "合数不满足这一整除性质。例如六整除二乘三，却不整除其中任一因数。",
+      "ja": "合成数ではこの性質は一般に成立しない。6 は 2 と 3 の積を割るが個々の因数を割らない。"
+    }
+  },
+  {
+    "source": "euler-totient",
+    "target": "congruence",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Euler’s theorem reduces exponents modulo φ(n) when the base is coprime to n.",
+      "zh": "底数与 n 互素时，欧拉定理允许把指数按模 φ(n) 化简。",
+      "ja": "底と n が互いに素なら、オイラーの定理で指数を法 φ(n) で簡約できる。"
+    }
+  },
+  {
+    "source": "dirichlet-primes",
+    "target": "prime",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Even after restricting to one invertible residue class infinitely many primes remain.",
+      "zh": "即使只考虑一个可逆剩余类，其中仍有无穷多个素数。",
+      "ja": "一つの可逆な剰余類に限定しても素数は無限に残る。"
+    }
+  },
+  {
+    "source": "fermat-little",
+    "target": "congruence",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The prime modulus also gives aᵖ ≡ a for every integer a, including multiples of p.",
+      "zh": "模数为素数 p 时，对包括 p 的倍数在内的全部整数 a 都有 aᵖ ≡ a。",
+      "ja": "素数 p を法とすると、p の倍数も含めた全整数 a で aᵖ ≡ a となる。"
+    }
+  },
+  {
+    "source": "cauchy-group",
+    "target": "group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "An element of order p generates a cyclic subgroup of prime order p.",
+      "zh": "阶为素数 p 的元素生成一个 p 阶循环子群。",
+      "ja": "素数 p を位数とする元は位数 p の巡回部分群を生成する。"
+    }
+  },
+  {
+    "source": "sylow",
+    "target": "group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A Sylow p-subgroup isolates the full power of p dividing the finite group order.",
+      "zh": "西罗 p 子群的阶正是整除有限群阶的最大 p 幂。",
+      "ja": "シロー p 部分群の位数は有限群の位数を割り切る最大の p べきである。"
+    }
+  },
+  {
+    "source": "first-isomorphism",
+    "target": "group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Two elements have the same image exactly when they belong to the same coset of the kernel.",
+      "zh": "两个元素的像相同，当且仅当它们属于核的同一陪集。",
+      "ja": "二元の像が等しいことと核の同じ剰余類に属することは同値である。"
+    }
+  },
+  {
+    "source": "abel-ruffini",
+    "target": "permutation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The generic quintic has all permutations of its five roots as Galois symmetries.",
+      "zh": "一般五次方程的五个根的全部置换都对应伽罗瓦对称性。",
+      "ja": "一般五次方程式では五つの根のすべての置換がガロア対称性に対応する。"
+    }
+  },
+  {
+    "source": "cayley-hamilton",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The minimal polynomial of a matrix divides its characteristic polynomial.",
+      "zh": "矩阵的最小多项式整除其特征多项式。",
+      "ja": "行列の最小多項式はその特性多項式を割り切る。"
+    }
+  },
+  {
+    "source": "hilbert-basis",
+    "target": "ring",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Induction on the number of variables preserves the Noetherian property at each polynomial extension.",
+      "zh": "按变元个数归纳，每添加一个多项式变元仍保持诺特性。",
+      "ja": "変数の個数で帰納すると、一変数ずつ多項式環を作るたびにネーター性が保たれる。"
+    }
+  },
+  {
+    "source": "qr-decomposition",
+    "target": "least-squares",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Orthogonal projection reduces full-rank least squares to the triangular system Rβ = Qᵀy.",
+      "zh": "正交投影将列满秩最小二乘问题化为三角方程组 Rβ = Qᵀy。",
+      "ja": "直交射影により列フルランクの最小二乗問題が三角連立方程式 Rβ = Qᵀy になる。"
+    }
+  },
+  {
+    "source": "eckart-young",
+    "target": "matrix",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The first discarded singular value measures the best possible spectral-norm error of a rank-constrained approximation.",
+      "zh": "第一个舍弃的奇异值给出秩约束下最优矩阵逼近的谱范数误差。",
+      "ja": "最初に捨てる特異値が階数を制限した行列近似で達成可能な最小のスペクトルノルム誤差を与える。"
+    }
+  },
+  {
+    "source": "taylor-theorem",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The degree-at-most-n approximant matches all derivatives through order n at the expansion point.",
+      "zh": "至多 n 次的逼近多项式在展开点与原函数直至 n 阶的各阶导数相同。",
+      "ja": "次数 n 以下の近似多項式は展開点で元の関数と n 階までの導関数が一致する。"
+    }
+  },
+  {
+    "source": "compactness",
+    "target": "extreme-value",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Compactness of the domain keeps the image compact, so its supremum and infimum belong to it.",
+      "zh": "定义域紧致时，连续实函数的像也紧致，故包含自身的上确界与下确界。",
+      "ja": "定義域がコンパクトなら連続実関数の像もコンパクトで、その上限も下限も含む。"
+    }
+  },
+  {
+    "source": "rolle-theorem",
+    "target": "derivative",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "At a differentiable interior extremum the derivative must vanish.",
+      "zh": "可导函数在内点取得极值时导数必为零。",
+      "ja": "微分可能な関数が内点で極値を取れば、そこで導関数は零になる。"
+    }
+  },
+  {
+    "source": "inverse-function",
+    "target": "linear-map",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Invertibility of the derivative, a linear map, ensures local invertibility of the original C¹ map.",
+      "zh": "作为线性映射的导数可逆，保证原连续可微映射局部可逆。",
+      "ja": "線形写像である微分の可逆性が元の C¹ 級写像の局所可逆性を保証する。"
+    }
+  },
+  {
+    "source": "implicit-function",
+    "target": "manifold",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Near a regular point the level set is a graph in suitable coordinates, giving a local chart.",
+      "zh": "正则点附近的水平集在适当坐标下是函数图像，从而得到局部坐标图。",
+      "ja": "正則点の近傍で等位集合は適切な座標を選ぶと関数のグラフになり、局所座標が得られる。"
+    }
+  },
+  {
+    "source": "weierstrass-approx",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The approximation uses one polynomial across the entire interval at each prescribed accuracy.",
+      "zh": "每指定一种误差精度，就能找到一个多项式在整段区间上满足该精度。",
+      "ja": "指定された精度ごとに区間全体でその精度を達成する一つの多項式が取れる。"
+    }
+  },
+  {
+    "source": "cauchy-schwarz",
+    "target": "hilbert-space",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Fixing one vector makes the inner product a continuous functional in the linear argument.",
+      "zh": "固定一个向量，内积对线性一侧的变量给出连续泛函。",
+      "ja": "一方のベクトルを固定すると、内積は線形側の変数に関して連続汎関数を与える。"
+    }
+  },
+  {
+    "source": "holder-inequality",
+    "target": "lp-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Conjugate exponents give a bounded integral pairing between the two Lebesgue spaces.",
+      "zh": "共轭指数使两个勒贝格空间之间的积分配对有界。",
+      "ja": "共役指数を取ると二つのルベーグ空間の間の積分による対が有界になる。"
+    }
+  },
+  {
+    "source": "minkowski-inequality",
+    "target": "lp-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The triangle inequality is the key norm axiom for the integral p-norm.",
+      "zh": "三角不等式是积分 p 范数所需的关键范数公理。",
+      "ja": "三角不等式は積分で定めた p ノルムの重要なノルム公理である。"
+    }
+  },
+  {
+    "source": "baire-category",
+    "target": "metric-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Completeness supplies a common point in nested closed balls with radii decreasing to zero.",
+      "zh": "完备性保证半径趋零的嵌套闭球列有公共点。",
+      "ja": "完備性から、半径が零に近づく入れ子の閉球列に共通点が得られる。"
+    }
+  },
+  {
+    "source": "fourier-inversion",
+    "target": "fourier-transform",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The inverse transform uses the complex conjugate phase under the same 2π normalization.",
+      "zh": "在同一 2π 归一化约定下，逆变换使用共轭的指数核。",
+      "ja": "同じ 2π の規格化で逆変換は複素共役の指数核を使う。"
+    }
+  },
+  {
+    "source": "continuity",
+    "target": "brouwer-theorem",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A discontinuous self-map can avoid every fixed point even on a closed interval.",
+      "zh": "不连续的自映射即使在闭区间上也可能没有不动点。",
+      "ja": "閉区間でも不連続な自己写像は不動点を持たないことがある。"
+    }
+  },
+  {
+    "source": "poincare-lemma",
+    "target": "forms",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On a star-shaped domain a closed one-form is the differential of a potential function.",
+      "zh": "星形区域上的闭一次形式是某个势函数的微分。",
+      "ja": "星形領域の閉一次形式はあるポテンシャル関数の微分になる。"
+    }
+  },
+  {
+    "source": "mayer-vietoris",
+    "target": "homology",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A circle covered by two open arcs has two overlap components, accounting for its first homology generator.",
+      "zh": "用两段真开弧覆盖圆周时，交集的两个分支给出圆周一维同调的生成元。",
+      "ja": "円周を二つの真の開弧で覆うと、その重なりの二成分が一次ホモロジーの生成元を説明する。"
+    }
+  },
+  {
+    "source": "poincare-duality",
+    "target": "cohomology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Cup products in complementary degrees on a closed oriented manifold give a nondegenerate pairing over a field.",
+      "zh": "闭定向流形上互补次数的上同调杯积在域系数下给出非退化配对。",
+      "ja": "閉じた向き付けられた多様体では体を係数とする相補次数のコホモロジーのカップ積から非退化な対が得られる。"
+    }
+  },
+  {
+    "source": "atiyah-singer",
+    "target": "vector-bundle",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The principal symbol acts between fibers of the pulled-back bundles over the cotangent bundle.",
+      "zh": "主符号作用于余切丛上两个拉回向量丛的纤维之间。",
+      "ja": "主表象は余接束上に引き戻した二つのベクトル束のファイバーの間に作用する。"
+    }
+  },
+  {
+    "source": "bonnet-myers",
+    "target": "ricci-curvature",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A uniformly positive Ricci lower bound limits how far a minimizing geodesic can extend.",
+      "zh": "一致正的里奇曲率下界限制测地线保持最短性的长度。",
+      "ja": "リッチ曲率の一様に正の下界が測地線の最短性を保てる長さを制限する。"
+    }
+  },
+  {
+    "source": "noether-theorem",
+    "target": "lie-group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A differentiable one-parameter symmetry group supplies the infinitesimal generator in the conservation law.",
+      "zh": "可微单参数对称群给出守恒律中的无穷小生成元。",
+      "ja": "微分可能な一径数対称群が保存則の無限小生成元を与える。"
+    }
+  },
+  {
+    "source": "picard-lindelof",
+    "target": "fixed-point",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A solution of the differential equation with its initial value is a fixed point of the Picard integral operator.",
+      "zh": "满足初值的微分方程解是皮卡积分算子的不动点。",
+      "ja": "初期値を満たす微分方程式の解はピカール積分作用素の不動点になる。"
+    }
+  },
+  {
+    "source": "markov-inequality",
+    "target": "expectation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On the event X ≥ a the variable contributes at least a times that event’s probability to its expectation.",
+      "zh": "在 X ≥ a 事件上，随机变量对期望的贡献至少为 a 乘该事件的概率。",
+      "ja": "X ≥ a の事象から期待値への寄与は a とその事象の確率の積以上である。"
+    }
+  },
+  {
+    "source": "strong-law",
+    "target": "sample-mean",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "With probability one, the sequence of sample means converges along the observed sample path.",
+      "zh": "样本均值序列以概率一沿观测样本路径收敛。",
+      "ja": "観測された標本経路に沿って標本平均の列は確率 1 で収束する。"
+    }
+  },
+  {
+    "source": "fisher-information-bound",
+    "target": "variance",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For unbiased estimation the information bound rules out variance below the reciprocal Fisher information under regularity conditions.",
+      "zh": "在正则条件下，无偏估计的方差不能小于费舍尔信息的倒数。",
+      "ja": "正則条件の下で不偏推定量の分散はフィッシャー情報量の逆数を下回れない。"
+    }
+  },
+  {
+    "source": "cantor-theorem",
+    "target": "continuum-hypothesis",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Cantor gives a strict increase from the natural numbers to their power set. The continuum hypothesis asks whether there is a cardinal in between.",
+      "zh": "康托尔定理保证自然数集到其幂集的基数严格增加，连续统假设讨论二者之间是否还有基数。",
+      "ja": "カントールの定理で自然数の集合からそのべき集合へ濃度が真に増す。連続体仮説は間に別の濃度があるかを問う。"
+    }
+  },
+  {
+    "source": "compactness-logic",
+    "target": "first-order-logic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "First-order satisfiability reduces to satisfiability of every finite subcollection of sentences.",
+      "zh": "一阶语句集的可满足性由全部有限子集的可满足性决定。",
+      "ja": "一階の文の集合の充足可能性はその全有限部分集合の充足可能性で決まる。"
+    }
+  },
+  {
+    "source": "ramsey-theorem",
+    "target": "graph",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A clique is an independent set in the complement, so complementing swaps the two Ramsey parameters.",
+      "zh": "团在补图中是独立集，取补图会交换两个拉姆齐参数。",
+      "ja": "クリークは補グラフの独立集合なので、補グラフを取ると二つのラムゼーパラメータが入れ替わる。"
+    }
+  },
+  {
+    "source": "pigeonhole",
+    "target": "cardinality",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "An injection between finite sets forces the domain to have no more elements than the codomain.",
+      "zh": "有限集间存在单射意味着定义域元素个数不超过陪域。",
+      "ja": "有限集合間に単射があれば定義域の要素数は終域の要素数を超えない。"
+    }
+  },
+  {
+    "source": "hamiltonian",
+    "target": "liouville-flow",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The Hamiltonian generates the flow that preserves phase volume in canonical coordinates.",
+      "zh": "哈密顿量生成的流在正则坐标中保持相体积。",
+      "ja": "ハミルトニアンが生成する流れは正準座標で相体積を保つ。"
+    }
+  },
+  {
+    "source": "hamiltonian",
+    "target": "euler-lagrange",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "An invertible Legendre transform in velocities converts the Euler–Lagrange equations into Hamilton’s canonical equations.",
+      "zh": "速度变量上的可逆勒让德变换将欧拉–拉格朗日方程转为哈密顿正则方程。",
+      "ja": "速度に関する可逆なルジャンドル変換でオイラー・ラグランジュ方程式をハミルトンの正準方程式に移せる。"
+    }
+  },
+  {
+    "source": "implicit-function",
+    "target": "bifurcation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For a smooth parameterized equilibrium equation, an invertible state derivative guarantees a locally unique branch. Creation of a pair of nearby equilibria requires loss of invertibility.",
+      "zh": "对于依赖参数的光滑平衡方程，状态导数可逆保证局部唯一分支。附近成对平衡点的产生需要导数失去可逆性。",
+      "ja": "パラメータ付きの滑らかな平衡方程式で状態変数の微分が可逆なら、局所的に一意な枝がある。近くで平衡点が対になって生じるには可逆性が失われる必要がある。"
+    }
+  },
+  {
+    "source": "field",
+    "target": "interpolation",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Over any field, distinct interpolation nodes have invertible pairwise differences, making the Lagrange formula meaningful.",
+      "zh": "任意域中互异插值节点的两两差均可逆，因而拉格朗日公式有定义。",
+      "ja": "任意の体で異なる補間点の差が逆元を持つのでラグランジュ補間公式が定義できる。"
+    }
+  },
+  {
+    "source": "field",
+    "target": "fundamental-algebra",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The theorem says that the complex field is algebraically closed.",
+      "zh": "该定理说明复数域是代数闭域。",
+      "ja": "この定理は複素数体が代数的閉体であることを示す。"
+    }
+  },
+  {
+    "source": "vector-space",
+    "target": "rank-nullity",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Extending a basis of the kernel to a basis of the whole domain provides the dimension count.",
+      "zh": "把核的一组基扩充为整个定义域的一组基，即可得到维数关系。",
+      "ja": "核の基底を定義域全体の基底に延長すると次元の関係が得られる。"
+    }
+  },
+  {
+    "source": "vector-space",
+    "target": "spectral",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The orthogonal eigenbasis decomposes the complex inner product space into mutually orthogonal eigenspaces.",
+      "zh": "正交特征基将复内积空间分解为相互正交的特征子空间之和。",
+      "ja": "直交固有基底によって複素内積空間が互いに直交する固有空間の和に分解される。"
+    }
+  },
+  {
+    "source": "tensor",
+    "target": "egregium",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The metric tensor and its first and second derivatives determine the intrinsic curvature of a surface.",
+      "zh": "度量张量及其一、二阶导数决定曲面的内蕴曲率。",
+      "ja": "計量テンソルとその一階、二階の微分が曲面の内在曲率を決める。"
+    }
+  },
+  {
+    "source": "covering-space",
+    "target": "uniformization",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The universal cover of a connected Riemann surface inherits a complex structure and is one of the three simply connected models.",
+      "zh": "连通黎曼曲面的万有覆盖继承复结构，属于三种单连通模型之一。",
+      "ja": "連結リーマン面の普遍被覆には複素構造が誘導され、三つの単連結なモデルのいずれかになる。"
+    }
+  },
+  {
+    "source": "heat-kernel",
+    "target": "distribution",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "As time tends to zero, the centered heat kernel tends to the Dirac mass at the origin in the sense of distributions.",
+      "zh": "时间趋于零时，中心热核在分布意义下趋于原点处的狄拉克质量。",
+      "ja": "時刻を零に近づけると原点を中心とする熱核は超関数の意味で原点のディラック測度に収束する。"
+    }
+  },
+  {
+    "source": "cauchy-integral",
+    "target": "residue",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For holomorphic f the residue of f(w)/(w−z) at w=z is f(z), including zero at a removable singularity.",
+      "zh": "对全纯函数 f，f(w)/(w−z) 在 w=z 的留数为 f(z)，若奇点可去则为零。",
+      "ja": "正則関数 f では f(w)/(w−z) の w=z での留数は f(z) となり、可除特異点なら零になる。"
+    }
+  },
+  {
+    "source": "noether-theorem",
+    "target": "phase-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A continuous symmetry gives a conserved quantity whose level sets constrain trajectories in phase space.",
+      "zh": "连续对称性给出守恒量，其水平集限制相空间中的轨道。",
+      "ja": "連続対称性から保存量が得られ、その等位集合が相空間の軌道を制約する。"
+    }
+  },
+  {
+    "source": "crt",
+    "target": "ring",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The residue-class correspondence preserves addition and multiplication, giving an isomorphism of rings.",
+      "zh": "剩余类之间的对应保持加法与乘法，从而给出环同构。",
+      "ja": "剰余類の対応が加法と乗法を保ち、環の同型を与える。"
+    }
+  },
+  {
+    "source": "svd",
+    "target": "eigenvalue",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The largest singular value of A is the square root of the largest eigenvalue of A* A.",
+      "zh": "A 的最大奇异值是 A* A 最大特征值的平方根。",
+      "ja": "A の最大特異値は A* A の最大固有値の平方根である。"
+    }
+  },
+  {
+    "source": "nullstellensatz",
+    "target": "scheme",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For an affine scheme of finite type over an algebraically closed field, closed points correspond to rational points over the field.",
+      "zh": "在代数闭域上的有限型仿射概形中，闭点对应该域上的有理点。",
+      "ja": "代数閉体上の有限型アフィンスキームでは閉点がその体上の有理点に対応する。"
+    }
+  }
+]

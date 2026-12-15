@@ -1,0 +1,1058 @@
+[
+  {
+    "source": "daniel-bernoulli",
+    "target": "fluid-equations",
+    "type": "RELATED_TO",
+    "year": 1755,
+    "description": {
+      "en": "His relation between fluid speed and pressure is a precursor to the steady-flow energy equation.",
+      "zh": "他对流速与压强关系的研究是定常流能量方程的先声。",
+      "ja": "流速と圧力の関係の研究は定常流のエネルギー方程式に先立つ仕事だった。"
+    }
+  },
+  {
+    "source": "jacobi",
+    "target": "derivative",
+    "type": "CONTRIBUTED_TO",
+    "year": 1841,
+    "description": {
+      "en": "He studied determinants formed from first partial derivatives, now called Jacobian determinants.",
+      "zh": "他研究由一阶偏导数组成的行列式，即今天所说的雅可比行列式。",
+      "ja": "一階偏導関数からできる行列式を研究した。今日のヤコビ行列式である。"
+    }
+  },
+  {
+    "source": "boole",
+    "target": "set",
+    "type": "RELATED_TO",
+    "year": 1874,
+    "description": {
+      "en": "Boole’s algebra of classes interprets multiplication as intersection.",
+      "zh": "布尔的类代数把乘法解释为求交集。",
+      "ja": "ブールの類の代数では積を共通部分と解釈できる。"
+    }
+  },
+  {
+    "source": "von-neumann",
+    "target": "hilbert-space",
+    "type": "CONTRIBUTED_TO",
+    "year": 1929,
+    "description": {
+      "en": "He studied algebras of bounded operators on a Hilbert space closed in the weak operator topology.",
+      "zh": "他研究希尔伯特空间上关于弱算子拓扑闭的有界算子代数。",
+      "ja": "ヒルベルト空間上で弱作用素位相について閉じた有界作用素の代数を研究した。"
+    }
+  },
+  {
+    "source": "weil",
+    "target": "variety",
+    "type": "CONTRIBUTED_TO",
+    "year": 1949,
+    "description": {
+      "en": "His conjectures relate counts of points of algebraic varieties over finite fields to their zeta functions.",
+      "zh": "他的猜想将有限域上代数簇的点数与相应的 ζ 函数联系起来。",
+      "ja": "有限体上の代数多様体の点の個数とゼータ関数を結ぶ予想を提起した。"
+    }
+  },
+  {
+    "source": "wu",
+    "target": "characteristic-class",
+    "type": "CONTRIBUTED_TO",
+    "year": 1950,
+    "description": {
+      "en": "His work relates characteristic classes to cohomology operations on manifolds.",
+      "zh": "他的工作把示性类与流形上的上同调运算联系起来。",
+      "ja": "特性類と多様体上のコホモロジー作用素を結び付けた。"
+    }
+  },
+  {
+    "source": "eratosthenes",
+    "target": "prime",
+    "type": "CONTRIBUTED_TO",
+    "year": -240,
+    "description": {
+      "en": "His sieve identifies primes by successively discarding multiples of smaller primes.",
+      "zh": "他的筛法依次去掉较小素数的倍数来找出素数。",
+      "ja": "小さい素数の倍数を順に除く篩で素数を見いだす。"
+    }
+  },
+  {
+    "source": "diophantus",
+    "target": "polynomial",
+    "type": "RELATED_TO",
+    "year": 250,
+    "description": {
+      "en": "The Arithmetica seeks rational solutions to systems of polynomial equations.",
+      "zh": "《算术》研究多项式方程组的有理解。",
+      "ja": "『算術』では連立多項式方程式の有理数解を探る。"
+    }
+  },
+  {
+    "source": "al-khwarizmi",
+    "target": "algorithm",
+    "type": "RELATED_TO",
+    "year": 825,
+    "description": {
+      "en": "The word algorithm derives from the Latinized form of his name through medieval arithmetic texts.",
+      "zh": "英文 algorithm 一词经中世纪算术文献由他姓名的拉丁化形式演变而来。",
+      "ja": "algorithm の語源は中世の算術書を通じて伝わった彼の名前のラテン語形にある。"
+    }
+  },
+  {
+    "source": "qin-jiushao",
+    "target": "crt",
+    "type": "CONTRIBUTED_TO",
+    "year": 1247,
+    "description": {
+      "en": "The Dayan procedure in his treatise computes solutions of simultaneous congruences.",
+      "zh": "《数书九章》中的大衍求一术用于求解同余方程组。",
+      "ja": "『数書九章』の大衍求一術は連立合同式を解くのに用いられる。"
+    }
+  },
+  {
+    "source": "yang-hui",
+    "target": "binomial",
+    "type": "CONTRIBUTED_TO",
+    "year": 1261,
+    "description": {
+      "en": "The triangular array he recorded gives coefficients of binomial powers.",
+      "zh": "他记载的三角形数表给出二项式幂的展开系数。",
+      "ja": "彼が記録した三角形の数表は二項式の冪の展開係数を与える。"
+    }
+  },
+  {
+    "source": "kepler-conjecture",
+    "target": "kepler",
+    "type": "INTRODUCED_BY",
+    "year": 1611,
+    "description": {
+      "en": "In a study of snowflakes Kepler discussed the densest arrangement of equal spheres.",
+      "zh": "开普勒在探讨雪花的著作中提出等球最密堆积问题。",
+      "ja": "ケプラーは雪の結晶を論じた著作で、同じ大きさの球の最密充填を考察した。"
+    }
+  },
+  {
+    "source": "fermat-last",
+    "target": "fermat",
+    "type": "INTRODUCED_BY",
+    "year": 1637,
+    "description": {
+      "en": "His marginal note asserted the impossibility of positive integer solutions for exponents above two.",
+      "zh": "他在页边批注中断言指数大于二时不存在正整数解。",
+      "ja": "余白の書き込みで、指数が二より大きければ正の整数解はないと主張した。"
+    }
+  },
+  {
+    "source": "fermat-little",
+    "target": "fermat",
+    "type": "INTRODUCED_BY",
+    "year": 1640,
+    "description": {
+      "en": "He stated the prime modulus congruence in a letter to Frénicle de Bessy.",
+      "zh": "他在致弗雷尼克尔的信中陈述了这一素数模的同余关系。",
+      "ja": "フレニクルに宛てた手紙で素数を法とするこの合同式を述べた。"
+    }
+  },
+  {
+    "source": "pascal",
+    "target": "binomial",
+    "type": "CONTRIBUTED_TO",
+    "year": 1654,
+    "description": {
+      "en": "Pascal’s arithmetic triangle recovers each interior coefficient by adding its two neighbors above.",
+      "zh": "帕斯卡算术三角形中的每个内部系数等于其上方相邻两数之和。",
+      "ja": "パスカルの三角形では内側の係数は一段上の隣り合う二数の和になる。"
+    }
+  },
+  {
+    "source": "huygens",
+    "target": "expectation",
+    "type": "CONTRIBUTED_TO",
+    "year": 1657,
+    "description": {
+      "en": "He valued a gamble by reasoning about fair exchanges between equally likely outcomes.",
+      "zh": "他从等可能结果间的公平交换出发计算赌局价值。",
+      "ja": "同様に確からしい結果の間の公平な交換から、賭けの価値を評価した。"
+    }
+  },
+  {
+    "source": "leibniz",
+    "target": "derivative",
+    "type": "CONTRIBUTED_TO",
+    "year": 1684,
+    "description": {
+      "en": "The notation dy/dx grew out of his differential calculus.",
+      "zh": "导数记号 dy/dx 源于他的微分法。",
+      "ja": "導関数の記号 dy/dx は彼の微分法に由来する。"
+    }
+  },
+  {
+    "source": "leibniz",
+    "target": "ftc",
+    "type": "CONTRIBUTED_TO",
+    "year": 1686,
+    "description": {
+      "en": "His calculus treated differentiation and integration as inverse operations.",
+      "zh": "他的微积分把微分与积分联系为互逆运算。",
+      "ja": "彼の微積分法では微分と積分を互いに逆の演算として扱う。"
+    }
+  },
+  {
+    "source": "bernoulli",
+    "target": "lln",
+    "type": "CONTRIBUTED_TO",
+    "year": 1713,
+    "description": {
+      "en": "His posthumous Ars Conjectandi proves the Bernoulli-trial case of the weak law.",
+      "zh": "他身后出版的《猜度术》证明了伯努利试验情形的弱大数定律。",
+      "ja": "没後刊行の『推測術』でベルヌーイ試行に対する大数の弱法則を証明した。"
+    }
+  },
+  {
+    "source": "taylor",
+    "target": "taylor-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1715,
+    "description": {
+      "en": "Taylor’s work on increments gave the derivative expansion. The displayed form of the remainder came later.",
+      "zh": "泰勒从增量研究中得到导数展开，所示形式的余项出现于后来。",
+      "ja": "テイラーは増分の研究から導関数による展開を得た。ここに示す剰余項の形は後に現れた。"
+    }
+  },
+  {
+    "source": "taylor",
+    "target": "finite-difference",
+    "type": "CONTRIBUTED_TO",
+    "year": 1715,
+    "description": {
+      "en": "He investigated differences between function values at successive arguments.",
+      "zh": "他研究自变量逐次增加时相邻函数值之差。",
+      "ja": "引数を順に増やしたときの隣り合う関数値の差を研究した。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "basel",
+    "type": "CONTRIBUTED_TO",
+    "year": 1736,
+    "description": {
+      "en": "He identified the sum of reciprocal squares as π²/6 by comparing coefficients in an expansion of sine.",
+      "zh": "他比较正弦函数展开的系数，得到平方倒数和为 π²/6。",
+      "ja": "正弦関数の展開係数を比較して平方数の逆数和が π²/6 であると見いだした。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "graph",
+    "type": "CONTRIBUTED_TO",
+    "year": 1736,
+    "description": {
+      "en": "The Königsberg bridges problem reduced a walk to incidences between land masses and bridges.",
+      "zh": "研究柯尼斯堡七桥问题时，他将路线化为陆地与桥的连接关系。",
+      "ja": "ケーニヒスベルクの橋の問題で、経路を陸地と橋の接続関係に置き換えた。"
+    }
+  },
+  {
+    "source": "euler-product",
+    "target": "euler",
+    "type": "PROVED_BY",
+    "year": 1737,
+    "description": {
+      "en": "He factored the series into geometric sums indexed by primes, using unique factorization.",
+      "zh": "他利用素因子分解的唯一性将级数分解为以素数为指标的几何级数之积。",
+      "ja": "素因数分解の一意性を使い、級数を各素数に対応する等比級数の積に分解した。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "goldbach",
+    "type": "RELATED_TO",
+    "year": 1742,
+    "description": {
+      "en": "Goldbach and Euler discussed additive representations by primes in their correspondence.",
+      "zh": "哥德巴赫与欧拉在通信中讨论用素数之和表示整数的问题。",
+      "ja": "ゴールドバッハとオイラーは書簡で整数を素数の和として表す問題を論じた。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "euler-characteristic",
+    "type": "CONTRIBUTED_TO",
+    "year": 1750,
+    "description": {
+      "en": "He observed the alternating count of vertices, edges and faces for polyhedra.",
+      "zh": "他考察多面体顶点、棱与面的交错计数。",
+      "ja": "多面体の頂点、辺、面の個数の交代和に着目した。"
+    }
+  },
+  {
+    "source": "euler",
+    "target": "fluid-equations",
+    "type": "CONTRIBUTED_TO",
+    "year": 1755,
+    "description": {
+      "en": "His equations describe inviscid flow through velocity, density and pressure.",
+      "zh": "他的方程用速度、密度与压强描述无黏流动。",
+      "ja": "速度、密度、圧力で非粘性流体の運動を記述した。"
+    }
+  },
+  {
+    "source": "lagrange",
+    "target": "euler-lagrange",
+    "type": "CONTRIBUTED_TO",
+    "year": 1755,
+    "description": {
+      "en": "His variation method expresses stationarity through a differential equation for the path.",
+      "zh": "他的变分法用路径的微分方程表示驻值条件。",
+      "ja": "変分法によって停留条件を経路の微分方程式で表した。"
+    }
+  },
+  {
+    "source": "bayes",
+    "target": "bayes-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1763,
+    "description": {
+      "en": "His posthumous essay treated an inverse probability problem for repeated trials under a uniform prior.",
+      "zh": "他身后发表的论文在均匀先验下研究重复试验中的逆概率问题。",
+      "ja": "死後に発表された論文では一様な事前分布のもとで反復試行の逆確率を調べた。"
+    }
+  },
+  {
+    "source": "four-squares",
+    "target": "lagrange",
+    "type": "PROVED_BY",
+    "year": 1770,
+    "description": {
+      "en": "Lagrange proved that four integer squares suffice for every nonnegative integer.",
+      "zh": "拉格朗日证明每个非负整数用四个整数的平方即可相加表示。",
+      "ja": "ラグランジュはどの非負整数も四つの整数の平方の和で表せることを証明した。"
+    }
+  },
+  {
+    "source": "wilson-theorem",
+    "target": "lagrange",
+    "type": "PROVED_BY",
+    "year": 1771,
+    "description": {
+      "en": "Lagrange gave a proof of the factorial congruence for a prime modulus.",
+      "zh": "拉格朗日给出这一素数模下阶乘同余式的证明。",
+      "ja": "ラグランジュは素数を法とする階乗の合同式に証明を与えた。"
+    }
+  },
+  {
+    "source": "laplace",
+    "target": "harmonic-function",
+    "type": "CONTRIBUTED_TO",
+    "year": 1785,
+    "description": {
+      "en": "The potential outside the sources in his theory satisfies Laplace’s equation.",
+      "zh": "势理论中源外的势函数满足拉普拉斯方程。",
+      "ja": "彼のポテンシャル論では源の外側でポテンシャルはラプラス方程式を満たす。"
+    }
+  },
+  {
+    "source": "quadratic-reciprocity",
+    "target": "gauss",
+    "type": "PROVED_BY",
+    "year": 1801,
+    "description": {
+      "en": "The Disquisitiones Arithmeticae contains Gauss’s proof of the reciprocity law.",
+      "zh": "高斯在《算术研究》中给出二次互反律的证明。",
+      "ja": "ガウスは『算術研究』に平方剰余の相互法則の証明を収めた。"
+    }
+  },
+  {
+    "source": "gauss",
+    "target": "fundamental-arithmetic",
+    "type": "CONTRIBUTED_TO",
+    "year": 1801,
+    "description": {
+      "en": "Gauss explicitly formulated uniqueness of prime factorization in the Disquisitiones Arithmeticae.",
+      "zh": "高斯在《算术研究》中明确表述了素因子分解的唯一性。",
+      "ja": "ガウスは『算術研究』で素因数分解の一意性を明示した。"
+    }
+  },
+  {
+    "source": "gauss",
+    "target": "congruence",
+    "type": "CONTRIBUTED_TO",
+    "year": 1801,
+    "description": {
+      "en": "He organized divisibility questions around the notation for congruence modulo an integer.",
+      "zh": "他用模整数的同余记号系统研究整除问题。",
+      "ja": "整数を法とする合同の記号を使って整除の問題を体系化した。"
+    }
+  },
+  {
+    "source": "gauss",
+    "target": "fundamental-algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 1799,
+    "description": {
+      "en": "His dissertation proposed a geometric proof for real coefficients. He later gave several other proofs.",
+      "zh": "他的博士论文对实系数情形提出几何证明的思路，后来又给出其他证明。",
+      "ja": "博士論文で実係数の場合の幾何学的証明を試み、後に別の証明も与えた。"
+    }
+  },
+  {
+    "source": "legendre",
+    "target": "least-squares",
+    "type": "CONTRIBUTED_TO",
+    "year": 1805,
+    "description": {
+      "en": "Legendre published the method while studying how to determine cometary orbits.",
+      "zh": "勒让德在研究如何确定彗星轨道时发表了最小二乘法。",
+      "ja": "ルジャンドルは彗星の軌道を決める研究で最小二乗法を公表した。"
+    }
+  },
+  {
+    "source": "laplace",
+    "target": "clt",
+    "type": "CONTRIBUTED_TO",
+    "year": 1810,
+    "description": {
+      "en": "He developed early normal approximations for sums of independent observations.",
+      "zh": "他研究了独立观测量之和的早期正态近似。",
+      "ja": "独立な観測値の和を正規分布で近似する初期の理論を発展させた。"
+    }
+  },
+  {
+    "source": "poisson",
+    "target": "poisson-equation",
+    "type": "CONTRIBUTED_TO",
+    "year": 1813,
+    "description": {
+      "en": "He related the Laplacian of the gravitational potential to the local mass density.",
+      "zh": "他将引力势的拉普拉斯量与局部质量密度联系起来。",
+      "ja": "重力ポテンシャルのラプラシアンと局所的な質量密度を結び付けた。"
+    }
+  },
+  {
+    "source": "cauchy",
+    "target": "limit",
+    "type": "CONTRIBUTED_TO",
+    "year": 1821,
+    "description": {
+      "en": "His Cours d’analyse used limits to express convergence and continuity.",
+      "zh": "他在《分析教程》中用极限阐述收敛与连续。",
+      "ja": "『解析教程』で極限を使って収束と連続性を説明した。"
+    }
+  },
+  {
+    "source": "abel-ruffini",
+    "target": "abel",
+    "type": "PROVED_BY",
+    "year": 1824,
+    "description": {
+      "en": "Abel proved impossibility of a general radical formula for quintic equations.",
+      "zh": "阿贝尔证明一般五次方程不存在通用根式公式。",
+      "ja": "アーベルは一般の五次方程式に冪根による公式が存在しないことを証明した。"
+    }
+  },
+  {
+    "source": "cauchy",
+    "target": "cauchy-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1825,
+    "description": {
+      "en": "His early integral theorem for complex functions used stronger smoothness assumptions than the modern form.",
+      "zh": "他早期的复积分定理采用了比现代形式更强的光滑性假设。",
+      "ja": "初期の複素積分定理では現代の形より強い滑らかさを仮定した。"
+    }
+  },
+  {
+    "source": "egregium",
+    "target": "gauss",
+    "type": "PROVED_BY",
+    "year": 1827,
+    "description": {
+      "en": "Gauss showed that the metric alone determines Gaussian curvature.",
+      "zh": "高斯证明曲面的度量本身就确定了高斯曲率。",
+      "ja": "ガウスは計量だけでガウス曲率が決まることを証明した。"
+    }
+  },
+  {
+    "source": "green",
+    "target": "green-theorem",
+    "type": "RELATED_TO",
+    "year": 1828,
+    "description": {
+      "en": "The planar formula bears Green’s name. His work on potentials included related volume and boundary identities.",
+      "zh": "平面公式以格林命名。他关于势的研究包含相关的体积分与边界积分恒等式。",
+      "ja": "平面の公式はグリーンの名を冠する。ポテンシャルの研究で関連する体積積分と境界積分の恒等式を扱った。"
+    }
+  },
+  {
+    "source": "galois",
+    "target": "galois-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 1831,
+    "description": {
+      "en": "His study of the permutations preserving algebraic relations among roots initiated the theory.",
+      "zh": "他研究保持根之间代数关系的置换，奠定了这一理论的基础。",
+      "ja": "根の間の代数関係を保つ置換の研究が理論の出発点となった。"
+    }
+  },
+  {
+    "source": "galois",
+    "target": "radicals-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1832,
+    "description": {
+      "en": "His work linked a radical solution to successive reductions of the equation’s group.",
+      "zh": "他的研究把根式解与方程群的逐步约化联系起来。",
+      "ja": "冪根による解を方程式の群の段階的な簡約に結び付けた。"
+    }
+  },
+  {
+    "source": "dirichlet-primes",
+    "target": "dirichlet",
+    "type": "PROVED_BY",
+    "year": 1837,
+    "description": {
+      "en": "He used characters and L-series to isolate residue classes containing infinitely many primes.",
+      "zh": "他利用特征与 L 级数分离出含无穷多个素数的剩余类。",
+      "ja": "指標と L 級数を用い、無限に多くの素数を含む剰余類を取り出した。"
+    }
+  },
+  {
+    "source": "bonnet",
+    "target": "gauss-bonnet",
+    "type": "CONTRIBUTED_TO",
+    "year": 1848,
+    "description": {
+      "en": "Bonnet’s formula included geodesic curvature of a curved boundary.",
+      "zh": "博内的公式计入曲线边界的测地曲率。",
+      "ja": "ボネの公式は境界曲線の測地曲率を含む。"
+    }
+  },
+  {
+    "source": "george-stokes",
+    "target": "classical-stokes",
+    "type": "RELATED_TO",
+    "year": 1854,
+    "description": {
+      "en": "Stokes set the surface circulation formula as an examination problem at Cambridge.",
+      "zh": "斯托克斯在剑桥考试中把曲面环流公式列为试题。",
+      "ja": "ストークスはケンブリッジ大学の試験で曲面の循環公式を出題した。"
+    }
+  },
+  {
+    "source": "maxwell",
+    "target": "kinetic-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 1860,
+    "description": {
+      "en": "His gas model describes molecular velocities by a probability distribution.",
+      "zh": "他的气体模型用概率分布描述分子速度。",
+      "ja": "分子の速度を確率分布で記述した。"
+    }
+  },
+  {
+    "source": "chebyshev",
+    "target": "chebyshev-inequality",
+    "type": "CONTRIBUTED_TO",
+    "year": 1867,
+    "description": {
+      "en": "He used a variance bound to control deviations in a proof of the law of large numbers.",
+      "zh": "他证明大数定律时用方差界控制偏差。",
+      "ja": "大数の法則の証明で分散によって偏差を抑えた。"
+    }
+  },
+  {
+    "source": "lie",
+    "target": "lie-group",
+    "type": "CONTRIBUTED_TO",
+    "year": 1870,
+    "description": {
+      "en": "He studied differential equations by the continuous groups of transformations preserving them.",
+      "zh": "他用保持微分方程的连续变换群研究方程。",
+      "ja": "微分方程式を保つ連続変換群を研究した。"
+    }
+  },
+  {
+    "source": "dedekind",
+    "target": "ideal",
+    "type": "CONTRIBUTED_TO",
+    "year": 1871,
+    "description": {
+      "en": "Ideal arithmetic restored unique factorization at the level of ideals in rings of integers of number fields.",
+      "zh": "理想的运算使数域整数环在理想层面恢复唯一分解。",
+      "ja": "数体の整数環でイデアルの積に関する一意分解を実現した。"
+    }
+  },
+  {
+    "source": "boltzmann-equation",
+    "target": "boltzmann",
+    "type": "INTRODUCED_BY",
+    "year": 1872,
+    "description": {
+      "en": "He introduced the collision term describing the redistribution of velocities in binary collisions.",
+      "zh": "他引入碰撞项，描述二体碰撞导致的速度重新分配。",
+      "ja": "二体衝突による速度の再分配を記述する衝突項を導入した。"
+    }
+  },
+  {
+    "source": "cantor",
+    "target": "cardinality",
+    "type": "CONTRIBUTED_TO",
+    "year": 1874,
+    "description": {
+      "en": "He showed that real numbers and natural numbers cannot be put in bijection.",
+      "zh": "他证明实数与自然数之间不存在双射。",
+      "ja": "実数全体と自然数全体の間に全単射がないことを示した。"
+    }
+  },
+  {
+    "source": "continuum-hypothesis",
+    "target": "cantor",
+    "type": "INTRODUCED_BY",
+    "year": 1878,
+    "description": {
+      "en": "Cantor raised the question of intermediate sizes of infinite sets.",
+      "zh": "康托尔提出了无穷集合能否具有中间基数的问题。",
+      "ja": "カントールは無限集合の中間的な濃度の有無を問うた。"
+    }
+  },
+  {
+    "source": "weierstrass-approx",
+    "target": "weierstrass",
+    "type": "PROVED_BY",
+    "year": 1885,
+    "description": {
+      "en": "He proved uniform approximation on compact intervals by polynomials.",
+      "zh": "他证明了紧区间上连续函数的多项式一致逼近定理。",
+      "ja": "閉区間上の連続関数が多項式で一様近似できることを証明した。"
+    }
+  },
+  {
+    "source": "hilbert",
+    "target": "hilbert-basis",
+    "type": "CONTRIBUTED_TO",
+    "year": 1890,
+    "description": {
+      "en": "His finiteness theorem supplied a precursor to the formulation using Noetherian rings.",
+      "zh": "他的有限性定理是后来用诺特环表述的定理的先驱。",
+      "ja": "彼の有限性定理は後のネーター環による定式化に先立つ結果だった。"
+    }
+  },
+  {
+    "source": "cantor-theorem",
+    "target": "cantor",
+    "type": "PROVED_BY",
+    "year": 1891,
+    "description": {
+      "en": "His diagonal argument rules out a surjection onto the power set.",
+      "zh": "他的对角线论证排除了到幂集的满射。",
+      "ja": "対角線論法で冪集合への全射が存在しないことを示した。"
+    }
+  },
+  {
+    "source": "cartan",
+    "target": "lie-algebra",
+    "type": "CONTRIBUTED_TO",
+    "year": 1894,
+    "description": {
+      "en": "Cartan completed the classification of complex simple Lie algebras.",
+      "zh": "嘉当完成了复单李代数的分类。",
+      "ja": "カルタンは複素単純リー代数の分類を完成させた。"
+    }
+  },
+  {
+    "source": "minkowski",
+    "target": "convex-body",
+    "type": "CONTRIBUTED_TO",
+    "year": 1896,
+    "description": {
+      "en": "He linked volume bounds on centrally symmetric convex bodies to lattice points.",
+      "zh": "他将中心对称凸体的体积界与格点联系起来。",
+      "ja": "中心対称な凸体の体積の評価と格子点の存在を結び付けた。"
+    }
+  },
+  {
+    "source": "hilbert-tenth",
+    "target": "hilbert",
+    "type": "INTRODUCED_BY",
+    "year": 1900,
+    "description": {
+      "en": "His tenth problem asks for a decision procedure for integer polynomial equations.",
+      "zh": "他的第十问题要求寻找判定整系数多项式方程是否有整数解的算法。",
+      "ja": "第十問題で整数係数の多項式方程式の整数解の有無を判定する手続きを求めた。"
+    }
+  },
+  {
+    "source": "lebesgue-integral",
+    "target": "lebesgue",
+    "type": "INTRODUCED_BY",
+    "year": 1902,
+    "description": {
+      "en": "His thesis developed integration by grouping points according to the values attained by a function.",
+      "zh": "他的论文按函数所取的值对点分组来建立积分理论。",
+      "ja": "学位論文で関数の値に応じて点をまとめる積分論を展開した。"
+    }
+  },
+  {
+    "source": "hilbert",
+    "target": "hilbert-space",
+    "type": "CONTRIBUTED_TO",
+    "year": 1906,
+    "description": {
+      "en": "His study of integral equations used spaces of square-summable sequences.",
+      "zh": "他在积分方程研究中使用平方可和序列空间。",
+      "ja": "積分方程式の研究で二乗総和可能な数列の空間を用いた。"
+    }
+  },
+  {
+    "source": "markov-chain",
+    "target": "markov",
+    "type": "INTRODUCED_BY",
+    "year": 1906,
+    "description": {
+      "en": "He studied sequences whose transition probabilities depend only on the current state.",
+      "zh": "他研究下一步转移概率仅依赖当前状态的随机序列。",
+      "ja": "次の推移確率が現在の状態だけで決まる確率過程を研究した。"
+    }
+  },
+  {
+    "source": "fubini",
+    "target": "fubini-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1907,
+    "description": {
+      "en": "He established the reduction to repeated integration in the Lebesgue setting.",
+      "zh": "他在勒贝格积分框架下研究化重积分为累次积分。",
+      "ja": "ルベーグ積分で重積分を反復積分に帰着した。"
+    }
+  },
+  {
+    "source": "brouwer-theorem",
+    "target": "brouwer",
+    "type": "PROVED_BY",
+    "year": 1911,
+    "description": {
+      "en": "Brouwer proved the fixed point result in arbitrary finite dimension.",
+      "zh": "布劳威尔证明任意有限维数下的这一不动点结论。",
+      "ja": "ブラウワーは任意の有限次元でこの不動点定理を証明した。"
+    }
+  },
+  {
+    "source": "caratheodory",
+    "target": "caratheodory-theorem",
+    "type": "CONTRIBUTED_TO",
+    "year": 1911,
+    "description": {
+      "en": "His work on convexity gave the dimension-dependent bound on the number of points needed.",
+      "zh": "他在凸性研究中给出随维数变化的所需点数上界。",
+      "ja": "凸性の研究から必要な点の個数の次元に依存する上界を与えた。"
+    }
+  },
+  {
+    "source": "noether-theorem",
+    "target": "noether",
+    "type": "PROVED_BY",
+    "year": 1918,
+    "description": {
+      "en": "Her 1918 paper derives conservation laws from continuous symmetries of variational problems.",
+      "zh": "她在 1918 年的论文中从变分问题的连续对称性导出守恒律。",
+      "ja": "1918年の論文で変分問題の連続対称性から保存則を導いた。"
+    }
+  },
+  {
+    "source": "hausdorff-dimension",
+    "target": "hausdorff",
+    "type": "INTRODUCED_BY",
+    "year": 1918,
+    "description": {
+      "en": "He developed a covering-based dimension using arbitrarily small sets.",
+      "zh": "他用直径任意小的集合的覆盖定义维数。",
+      "ja": "直径がいくらでも小さい集合による被覆で次元を定めた。"
+    }
+  },
+  {
+    "source": "radon-convex",
+    "target": "radon",
+    "type": "PROVED_BY",
+    "year": 1921,
+    "description": {
+      "en": "He used this intersecting-hulls partition to prove Helly’s theorem.",
+      "zh": "他使用凸包相交的这种划分证明海利定理。",
+      "ja": "凸包の交わるこの分割を使ってヘリーの定理を証明した。"
+    }
+  },
+  {
+    "source": "noether",
+    "target": "ideal",
+    "type": "CONTRIBUTED_TO",
+    "year": 1921,
+    "description": {
+      "en": "She studied ideals by means of the ascending chain condition.",
+      "zh": "她利用升链条件研究理想。",
+      "ja": "昇鎖条件を通じてイデアルを研究した。"
+    }
+  },
+  {
+    "source": "banach-fixed",
+    "target": "banach",
+    "type": "PROVED_BY",
+    "year": 1922,
+    "description": {
+      "en": "He used successive approximation to obtain a unique fixed point for a contraction.",
+      "zh": "他用逐次逼近法得到压缩映射的唯一不动点。",
+      "ja": "逐次近似によって縮小写像の一意な不動点を得た。"
+    }
+  },
+  {
+    "source": "banach",
+    "target": "banach-space",
+    "type": "CONTRIBUTED_TO",
+    "year": 1922,
+    "description": {
+      "en": "He investigated spaces in which every norm-Cauchy sequence converges.",
+      "zh": "他研究每个范数柯西列都收敛的空间。",
+      "ja": "ノルムに関するすべてのコーシー列が収束する空間を調べた。"
+    }
+  },
+  {
+    "source": "hahn",
+    "target": "hahn-banach",
+    "type": "CONTRIBUTED_TO",
+    "year": 1929,
+    "description": {
+      "en": "Hahn and Banach independently developed linear extension results.",
+      "zh": "哈恩与巴拿赫独立发展了线性泛函延拓结果。",
+      "ja": "ハーンとバナッハは独立に線形汎関数の延長を研究した。"
+    }
+  },
+  {
+    "source": "banach",
+    "target": "hahn-banach",
+    "type": "CONTRIBUTED_TO",
+    "year": 1929,
+    "description": {
+      "en": "Banach’s extension result uses domination by a sublinear functional.",
+      "zh": "巴拿赫的延拓结果利用次线性泛函的控制。",
+      "ja": "バナッハの延長定理では劣線形汎関数による上からの評価を用いる。"
+    }
+  },
+  {
+    "source": "nikodym",
+    "target": "radon-nikodym",
+    "type": "CONTRIBUTED_TO",
+    "year": 1930,
+    "description": {
+      "en": "Nikodym extended the density representation to abstract measures.",
+      "zh": "尼科迪姆将密度表示推广到抽象测度。",
+      "ja": "ニコディムは密度による表現を抽象的な測度に拡張した。"
+    }
+  },
+  {
+    "source": "godel-completeness",
+    "target": "godel",
+    "type": "PROVED_BY",
+    "year": 1930,
+    "description": {
+      "en": "He proved that first-order logical validity entails formal provability.",
+      "zh": "他证明一阶逻辑的有效性蕴含形式可证性。",
+      "ja": "一階論理で妥当性から形式的な証明可能性が従うことを証明した。"
+    }
+  },
+  {
+    "source": "godel",
+    "target": "godel-incompleteness",
+    "type": "CONTRIBUTED_TO",
+    "year": 1931,
+    "description": {
+      "en": "Gödel established incompleteness under stronger assumptions than Rosser’s later version.",
+      "zh": "哥德尔最初证明不完备性时采用的假设比罗瑟后来的版本更强。",
+      "ja": "ゲーデルの初期の証明は後のロッサー版より強い仮定を用いた。"
+    }
+  },
+  {
+    "source": "de-rham-theorem",
+    "target": "de-rham",
+    "type": "PROVED_BY",
+    "year": 1931,
+    "description": {
+      "en": "His thesis established the correspondence using periods of differential forms.",
+      "zh": "他的博士论文利用微分形式的周期建立这一对应。",
+      "ja": "学位論文で微分形式の周期を用いてこの対応を示した。"
+    }
+  },
+  {
+    "source": "kolmogorov",
+    "target": "probability-space",
+    "type": "CONTRIBUTED_TO",
+    "year": 1933,
+    "description": {
+      "en": "His axioms describe events and probability through measure theory.",
+      "zh": "他的公理用测度论描述事件及其概率。",
+      "ja": "測度論で事象と確率を記述する公理を定めた。"
+    }
+  },
+  {
+    "source": "turing-machine",
+    "target": "turing",
+    "type": "INTRODUCED_BY",
+    "year": 1936,
+    "description": {
+      "en": "He modeled elementary computation steps with a machine acting on symbols on a tape.",
+      "zh": "他用机器在纸带上操作符号来刻画基本计算步骤。",
+      "ja": "テープ上の記号を操作する機械で計算の基本手順をモデル化した。"
+    }
+  },
+  {
+    "source": "sobolev",
+    "target": "sobolev-space",
+    "type": "CONTRIBUTED_TO",
+    "year": 1936,
+    "description": {
+      "en": "He introduced function spaces controlled by generalized derivatives.",
+      "zh": "他引入由广义导数控制的函数空间。",
+      "ja": "広義導関数で制御される関数空間を導入した。"
+    }
+  },
+  {
+    "source": "stone",
+    "target": "stone-weierstrass",
+    "type": "CONTRIBUTED_TO",
+    "year": 1937,
+    "description": {
+      "en": "He replaced polynomials with algebras that separate points.",
+      "zh": "他把多项式逼近推广到能分离点的函数代数。",
+      "ja": "多項式による近似を点を分離する関数代数に広げた。"
+    }
+  },
+  {
+    "source": "hodge",
+    "target": "hodge-theory",
+    "type": "CONTRIBUTED_TO",
+    "year": 1941,
+    "description": {
+      "en": "His theory studies cohomology through harmonic differential forms.",
+      "zh": "他通过调和微分形式研究上同调。",
+      "ja": "調和微分形式でコホモロジーを研究した。"
+    }
+  },
+  {
+    "source": "chern",
+    "target": "characteristic-class",
+    "type": "CONTRIBUTED_TO",
+    "year": 1946,
+    "description": {
+      "en": "Chern classes characterize aspects of the topology of complex vector bundles.",
+      "zh": "陈类刻画复向量丛的部分拓扑性质。",
+      "ja": "チャーン類は複素ベクトル束の位相的性質を記述する。"
+    }
+  },
+  {
+    "source": "hodge-conjecture",
+    "target": "hodge",
+    "type": "INTRODUCED_BY",
+    "year": 1950,
+    "description": {
+      "en": "He proposed an algebraic origin for rational Hodge classes.",
+      "zh": "他猜想有理霍奇类来自代数循环。",
+      "ja": "有理ホッジ類が代数的サイクルに由来すると予想した。"
+    }
+  },
+  {
+    "source": "lax-milgram",
+    "target": "lax",
+    "type": "PROVED_BY",
+    "year": 1954,
+    "description": {
+      "en": "Lax and Milgram jointly established the existence and uniqueness result for coercive forms.",
+      "zh": "拉克斯与米尔格拉姆共同证明强制型所对应问题的存在唯一性。",
+      "ja": "ラックスとミルグラムは強圧的な形式に対する解の存在と一意性を共同で証明した。"
+    }
+  },
+  {
+    "source": "grothendieck",
+    "target": "scheme",
+    "type": "CONTRIBUTED_TO",
+    "year": 1960,
+    "description": {
+      "en": "He developed schemes by gluing spaces built from commutative rings.",
+      "zh": "他通过粘合由交换环构造的空间发展概形理论。",
+      "ja": "可換環から作った空間を貼り合わせるスキームの理論を発展させた。"
+    }
+  },
+  {
+    "source": "atiyah-singer",
+    "target": "atiyah",
+    "type": "PROVED_BY",
+    "year": 1963,
+    "description": {
+      "en": "Atiyah and Singer jointly established the equality of analytic and topological indices.",
+      "zh": "阿蒂亚和辛格共同证明解析指标与拓扑指标相等。",
+      "ja": "アティヤとシンガーは解析的指数と位相的指数の一致を共同で証明した。"
+    }
+  },
+  {
+    "source": "atiyah-singer",
+    "target": "singer",
+    "type": "PROVED_BY",
+    "year": 1963,
+    "description": {
+      "en": "Singer’s work with Atiyah connects elliptic operators with the topology of their symbols.",
+      "zh": "辛格与阿蒂亚把椭圆算子的指标同其符号的拓扑性质联系起来。",
+      "ja": "シンガーはアティヤとともに楕円型作用素の指数とそのシンボルの位相的性質を結び付けた。"
+    }
+  },
+  {
+    "source": "chen",
+    "target": "goldbach",
+    "type": "CONTRIBUTED_TO",
+    "year": 1973,
+    "description": {
+      "en": "Chen proved a variant allowing one summand to have up to two prime factors, counted with multiplicity, for sufficiently large even numbers.",
+      "zh": "陈景润证明充分大的偶数满足一个较弱版本，允许一个加数至多含两个素因子并计重数。",
+      "ja": "陳景潤は十分大きな偶数について、片方の項に重複を込めて二つまでの素因数を許す形を証明した。"
+    }
+  },
+  {
+    "source": "calabi-yau",
+    "target": "yau",
+    "type": "PROVED_BY",
+    "year": 1978,
+    "description": {
+      "en": "Yau’s solution of the Calabi conjecture yields the Ricci-flat case shown here.",
+      "zh": "丘成桐对卡拉比猜想的证明给出这里的里奇平坦情形。",
+      "ja": "丘成桐によるカラビ予想の解決から、ここに示したリッチ平坦な場合が得られる。"
+    }
+  },
+  {
+    "source": "mirzakhani",
+    "target": "geodesic",
+    "type": "CONTRIBUTED_TO",
+    "year": 2008,
+    "description": {
+      "en": "She gave asymptotic counts of simple closed geodesics bounded in length on hyperbolic surfaces.",
+      "zh": "她给出双曲曲面上长度不超过给定上限的简单闭测地线条数的渐近公式。",
+      "ja": "双曲曲面で長さに上限を課した単純閉測地線の本数の漸近公式を与えた。"
+    }
+  },
+  {
+    "source": "maynard",
+    "target": "twin-primes",
+    "type": "RELATED_TO",
+    "year": 2013,
+    "description": {
+      "en": "His sieve controls bounded gaps between primes. A gap of exactly two remains a separate question.",
+      "zh": "他的筛法能控制素数间的有界间距，间距恰为二仍需另行证明。",
+      "ja": "彼の篩法は素数の間隔の有界性を扱う。差がちょうど二の場合は別の問題として残る。"
+    }
+  },
+  {
+    "source": "deng",
+    "target": "boltzmann-equation",
+    "type": "CONTRIBUTED_TO",
+    "year": 2024,
+    "description": {
+      "en": "Deng, Hani and Ma obtained a hard-sphere derivation for long times under hypotheses ensuring existence of the kinetic solution.",
+      "zh": "邓煜、Hani 与马骁在保证动理学解存在等假设下，从硬球动力学给出长时间推导。",
+      "ja": "鄧煜、Hani、馬驍は運動論的解が存在するなどの仮定のもとで、剛体球の力学から長時間にわたる導出を示した。"
+    }
+  }
+]

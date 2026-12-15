@@ -1,0 +1,4106 @@
+[
+  {
+    "id": "pythagorean",
+    "type": "theorem",
+    "name": {
+      "en": "Pythagorean Theorem",
+      "zh": "毕达哥拉斯定理",
+      "ja": "三平方の定理"
+    },
+    "description": {
+      "en": "In a Euclidean right triangle, the squares on the legs have the same total area as the square on the hypotenuse c. Euclid gives a proof in Elements I.47.",
+      "zh": "欧氏直角三角形两直角边上的正方形面积之和等于斜边 c 上的正方形面积。《几何原本》第一卷命题 47 给出一种证明。",
+      "ja": "ユークリッド平面の直角三角形で、直角を挟む二辺上の正方形の面積の和は斜辺 c 上の正方形の面積に等しい。『原論』第1巻命題47に証明がある。"
+    },
+    "aliases": [
+      "勾股定理",
+      "商高定理",
+      "ピタゴラスの定理"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": -300,
+    "approximate": true,
+    "importance": 10,
+    "formula": "a^2+b^2=c^2",
+    "sources": [
+      "Euclid, Elements, Book I"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fundamental-arithmetic",
+    "type": "theorem",
+    "name": {
+      "en": "Fundamental Theorem of Arithmetic",
+      "zh": "算术基本定理",
+      "ja": "算術の基本定理"
+    },
+    "description": {
+      "en": "Every integer greater than one is a product of primes, unique up to order.",
+      "zh": "每个大于一的整数均可分解为素数的乘积，除顺序外分解唯一。",
+      "ja": "2 以上の整数は素数の積に分解でき、順序を除いて一意である。"
+    },
+    "aliases": [
+      "唯一分解定理"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1801,
+    "approximate": true,
+    "importance": 9,
+    "formula": "n=\\prod_{p\\mid n}p^{v_p(n)}",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fundamental-algebra",
+    "type": "theorem",
+    "name": {
+      "en": "Fundamental Theorem of Algebra",
+      "zh": "代数基本定理",
+      "ja": "代数学の基本定理"
+    },
+    "description": {
+      "en": "Every nonconstant complex polynomial splits into linear factors over the complex numbers. Repeated roots count with multiplicity.",
+      "zh": "每个非常数复系数多项式都能在复数域上分解为一次因式的乘积，重根按重数计。",
+      "ja": "複素係数の定数でない多項式は複素数上で一次式の積に分解できる。重根は重複度だけ数える。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "analysis"
+    ],
+    "year": 1799,
+    "approximate": true,
+    "importance": 9,
+    "formula": "P(z)=a_n\\prod_{j=1}^n(z-z_j)",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "ftc",
+    "type": "theorem",
+    "name": {
+      "en": "Fundamental Theorem of Calculus",
+      "zh": "微积分基本定理",
+      "ja": "微積分学の基本定理"
+    },
+    "description": {
+      "en": "For a continuous integrand on a closed interval, accumulation from a fixed endpoint is an antiderivative. Any antiderivative F gives the integral by endpoint subtraction. Newton used this link to compute areas in a 1666 manuscript.",
+      "zh": "闭区间上连续函数从固定端点起的累积积分是它的一个原函数。任取原函数 F，两端函数值之差即为定积分。牛顿在 1666 年的手稿中用这一联系计算面积。",
+      "ja": "閉区間上の連続関数を一定の端点から積分すると原始関数になる。任意の原始関数 F の両端での値の差が定積分である。ニュートンは 1666 年の手稿でこの関係を面積計算に使った。"
+    },
+    "aliases": [
+      "Newton–Leibniz formula",
+      "牛顿莱布尼茨公式",
+      "FTC"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1666,
+    "approximate": true,
+    "importance": 10,
+    "formula": "\\int_a^b F'(x)\\,dx=F(b)-F(a)",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/The_rise_of_calculus/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "taylor-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Taylor’s Theorem",
+      "zh": "泰勒定理",
+      "ja": "テイラーの定理"
+    },
+    "description": {
+      "en": "For n+1 continuous derivatives on the interval, the remainder is the next Taylor term with its derivative evaluated at some point between a and x.",
+      "zh": "若函数在区间上有 n+1 阶连续导数，余项等于展开式下一项将导数改在 a 与 x 之间某点取值的结果。",
+      "ja": "区間上で n+1 回連続微分可能なら、剰余項は次の項の導関数を a と x の間のある点で評価したものになる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1715,
+    "approximate": true,
+    "importance": 8,
+    "formula": "f(x)=\\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x-a)^k+R_n",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "green-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Green’s Theorem",
+      "zh": "格林定理",
+      "ja": "グリーンの定理"
+    },
+    "description": {
+      "en": "For a bounded planar region with positively oriented piecewise smooth boundary and C¹ coefficients on a neighborhood of its closure, circulation equals the integral of scalar curl.",
+      "zh": "有界平面区域边界分段光滑且取正向，P、Q 在闭包邻域内连续可微，则环流等于标量旋度的面积分。",
+      "ja": "有界平面領域の区分的に滑らかな境界を正に向き付ける。閉包の近傍で P、Q が C¹ 級なら、循環は回転の面積分に等しい。"
+    },
+    "aliases": [
+      "Green 定理"
+    ],
+    "fields": [
+      "analysis",
+      "geometry"
+    ],
+    "year": 1828,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\oint_{\\partial D}P\\,dx+Q\\,dy=\\iint_D(Q_x-P_y)\\,dA",
+    "sources": [
+      "OpenStax, Calculus, Volume 3",
+      "https://sites.ualberta.ca/~vbouchar/MATH215/section_generalized_stokes.html"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "classical-stokes",
+    "type": "theorem",
+    "name": {
+      "en": "Classical Stokes’ Theorem",
+      "zh": "经典斯托克斯定理",
+      "ja": "古典的ストークスの定理"
+    },
+    "description": {
+      "en": "Let a vector field be C¹ on a neighborhood of a compact oriented smooth surface in three-space. The flux of its curl equals its circulation along the boundary with the induced orientation.",
+      "zh": "设向量场在三维空间中紧致定向光滑曲面的邻域内连续可微，则其旋度通过曲面的通量等于该场沿诱导定向边界的环流。",
+      "ja": "三次元空間で向き付けられたコンパクトな滑らかな曲面の近傍に C¹ 級ベクトル場を取る。その回転の流束は誘導された向きの境界に沿う循環に等しい。"
+    },
+    "aliases": [
+      "Kelvin–Stokes theorem",
+      "经典 Stokes 定理"
+    ],
+    "fields": [
+      "analysis",
+      "differential-geometry",
+      "physics"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\oint_{\\partial S} F\\cdot dr=\\int_S(\\nabla\\times F)\\cdot n\\,dS",
+    "sources": [
+      "OpenStax, Calculus, Volume 3",
+      "https://sites.ualberta.ca/~vbouchar/MATH215/section_generalized_stokes.html"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "divergence",
+    "type": "theorem",
+    "name": {
+      "en": "Gauss Divergence Theorem",
+      "zh": "高斯散度定理",
+      "ja": "ガウスの発散定理"
+    },
+    "description": {
+      "en": "For a bounded region in three-space with smooth boundary and a C¹ field near the closure, the integral of divergence equals outward flux.",
+      "zh": "在三维有界光滑区域闭包的邻域内，连续可微向量场的散度在区域上的体积分等于边界外向通量。",
+      "ja": "三次元の滑らかな有界領域で、閉包の近傍で C¹ 級の場の発散の体積積分は境界の外向き流束に等しい。"
+    },
+    "aliases": [
+      "Gauss–Ostrogradsky theorem",
+      "散度定理"
+    ],
+    "fields": [
+      "analysis",
+      "physics"
+    ],
+    "year": 1813,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\int_V\\nabla\\!\\cdot F\\,dV=\\oint_{\\partial V} F\\cdot n\\,dS",
+    "sources": [
+      "OpenStax, Calculus, Volume 3",
+      "https://sites.ualberta.ca/~vbouchar/MATH215/section_generalized_stokes.html"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "stokes",
+    "type": "theorem",
+    "name": {
+      "en": "Generalized Stokes’ Theorem",
+      "zh": "广义斯托克斯定理",
+      "ja": "一般化されたストークスの定理"
+    },
+    "description": {
+      "en": "Let M be a compact oriented smooth n-manifold with boundary and ω a smooth (n−1)-form. Integrating its exterior derivative over M gives the integral of ω on the boundary with its induced orientation. In 1917 Édouard Goursat expressed the generalization in this compact form.",
+      "zh": "设 M 为紧致定向的光滑带边界 n 维流形，ω 为光滑的 n−1 次微分形式。其外微分在 M 上的积分等于 ω 沿边界的积分，边界取诱导定向。1917 年，爱德华·古尔萨用这一简洁形式表述了推广结果。",
+      "ja": "M をコンパクトで向き付けられた滑らかな境界付き n 次元多様体、ω を滑らかな n−1 次形式とする。外微分の M 上の積分は、誘導された向きを持つ境界での ω の積分に等しい。1917 年、エドゥアール・グルサがこの簡潔な形で一般化を述べた。"
+    },
+    "aliases": [
+      "Stokes' theorem",
+      "General Stokes theorem",
+      "广义 Stokes 定理",
+      "斯托克斯公式"
+    ],
+    "fields": [
+      "differential-geometry",
+      "analysis",
+      "topology"
+    ],
+    "year": 1917,
+    "approximate": true,
+    "importance": 10,
+    "formula": "\\int_M d\\omega=\\int_{\\partial M}\\omega",
+    "sources": [
+      "J. M. Lee, Introduction to Smooth Manifolds",
+      "https://sites.ualberta.ca/~vbouchar/MATH215/section_generalized_stokes.html",
+      "V. J. Katz, A History of Mathematics: An Introduction",
+      "https://legacy-www.math.harvard.edu/archive/21a_fall_11/exhibits/katz/katz.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "gauss-bonnet",
+    "type": "theorem",
+    "name": {
+      "en": "Gauss–Bonnet Theorem",
+      "zh": "高斯–博内定理",
+      "ja": "ガウス・ボンネの定理"
+    },
+    "description": {
+      "en": "On a compact oriented Riemannian surface with smooth boundary, total Gaussian curvature plus total signed geodesic curvature of the oriented boundary equals 2π times the Euler characteristic.",
+      "zh": "紧致定向黎曼曲面的边界若光滑，总高斯曲率加上正向边界的有符号测地曲率积分，等于欧拉示性数的 2π 倍。",
+      "ja": "滑らかな境界を持つコンパクトな向き付けられたリーマン曲面で、全ガウス曲率と正向きの境界の符号付き測地曲率の積分の和は、オイラー標数の 2π 倍になる。"
+    },
+    "aliases": [
+      "高斯博内",
+      "Gauss Bonnet"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1848,
+    "approximate": true,
+    "importance": 10,
+    "formula": "\\int_M K\\,dA+\\int_{\\partial M}k_g\\,ds=2\\pi\\chi(M)",
+    "sources": [
+      "M. P. do Carmo, Differential Geometry of Curves and Surfaces"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "egregium",
+    "type": "theorem",
+    "name": {
+      "en": "Theorema Egregium",
+      "zh": "高斯绝妙定理",
+      "ja": "ガウスの驚異の定理"
+    },
+    "description": {
+      "en": "The Gaussian curvature of a smooth surface in Euclidean three-space is determined by its metric alone. Local isometries preserve it.",
+      "zh": "欧氏三维空间中光滑曲面的高斯曲率只由其度量决定，局部等距映射保持高斯曲率。",
+      "ja": "ユークリッド三次元空間内の滑らかな曲面のガウス曲率は計量だけで決まり、局所等長写像で保たれる。"
+    },
+    "aliases": [
+      "绝妙定理"
+    ],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1827,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\phi^*g_2=g_1\\implies K_1=K_2\\circ\\phi",
+    "sources": [
+      "M. P. do Carmo, Differential Geometry of Curves and Surfaces"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "poincare-lemma",
+    "type": "theorem",
+    "name": {
+      "en": "Poincaré Lemma",
+      "zh": "庞加莱引理",
+      "ja": "ポアンカレの補題"
+    },
+    "description": {
+      "en": "Every smooth closed k-form of positive degree on a star-shaped open subset of Euclidean space is exact.",
+      "zh": "欧氏空间星形开集上的每个正次数光滑闭形式都是恰当形式。",
+      "ja": "ユークリッド空間の星形開集合上では、正次数の滑らかな閉形式はすべて完全形式である。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 8,
+    "formula": "d\\omega=0\\implies\\omega=d\\eta\\quad(k>0)",
+    "sources": [
+      "R. Bott & L. W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "de-rham-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "de Rham’s Theorem",
+      "zh": "德拉姆定理",
+      "ja": "ド・ラームの定理"
+    },
+    "description": {
+      "en": "On a smooth manifold, integration over smooth singular chains identifies de Rham cohomology with singular cohomology over the reals.",
+      "zh": "在光滑流形上，对光滑奇异链积分诱导德拉姆上同调与实系数奇异上同调之间的同构。",
+      "ja": "滑らかな多様体上で、滑らかな特異鎖に沿う積分がド・ラームコホモロジーと実係数特異コホモロジーの同型を与える。"
+    },
+    "aliases": [
+      "de Rham 定理"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 9,
+    "formula": "H^k_{\\mathrm{dR}}(M)\\cong H^k(M;\\mathbb R)",
+    "sources": [
+      "R. Bott & L. W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hodge-decomposition",
+    "type": "theorem",
+    "name": {
+      "en": "Hodge Decomposition Theorem",
+      "zh": "霍奇分解定理",
+      "ja": "ホッジ分解定理"
+    },
+    "description": {
+      "en": "On a closed oriented Riemannian manifold each smooth form splits uniquely into mutually orthogonal harmonic, exact and coexact parts.",
+      "zh": "在闭定向黎曼流形上，每个光滑微分形式唯一分解为两两正交的调和、恰当与余恰当部分。",
+      "ja": "閉じた向き付けられたリーマン多様体上で、滑らかな微分形式は互いに直交する調和、完全、余完全の三成分に一意に分解される。"
+    },
+    "aliases": [
+      "Hodge 分解"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology",
+      "pde"
+    ],
+    "year": 1941,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\Omega^k=\\mathcal H^k\\oplus d\\Omega^{k-1}\\oplus d^*\\Omega^{k+1}",
+    "sources": [
+      "F. W. Warner, Foundations of Differentiable Manifolds and Lie Groups"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "mayer-vietoris",
+    "type": "theorem",
+    "name": {
+      "en": "Mayer–Vietoris Sequence",
+      "zh": "迈尔–菲托里斯正合列",
+      "ja": "マイヤー・ヴィートリス完全系列"
+    },
+    "description": {
+      "en": "An open cover of X by U and V gives a long exact sequence linking singular homology of the pieces, their intersection and the union.",
+      "zh": "若开集 U、V 覆盖 X，则两开集、它们的交与并的奇异同调群由一个长正合列联系起来。",
+      "ja": "X の開被覆 U、V に対し、各部分とその共通部分、和集合の特異ホモロジー群を結ぶ長完全系列が得られる。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1927,
+    "approximate": true,
+    "importance": 8,
+    "formula": "H_k(U\\cap V)\\to H_k(U)\\oplus H_k(V)\\to H_k(X)\\to H_{k-1}(U\\cap V)",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "riemann-mapping",
+    "type": "theorem",
+    "name": {
+      "en": "Riemann Mapping Theorem",
+      "zh": "黎曼映射定理",
+      "ja": "リーマンの写像定理"
+    },
+    "description": {
+      "en": "Every nonempty simply connected proper domain of the complex plane is biholomorphic to the open unit disk.",
+      "zh": "复平面中每个非空单连通真区域都与开单位圆盘双全纯等价。",
+      "ja": "複素平面全体とは異なる空でない単連結領域は単位開円板と双正則同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "differential-geometry"
+    ],
+    "year": 1851,
+    "approximate": true,
+    "importance": 9,
+    "formula": "f:U\\xrightarrow{\\sim}\\mathbb D",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "riemann-roch",
+    "type": "theorem",
+    "name": {
+      "en": "Riemann–Roch Theorem",
+      "zh": "黎曼–罗赫定理",
+      "ja": "リーマン・ロッホの定理"
+    },
+    "description": {
+      "en": "For a divisor D on a compact connected Riemann surface of genus g, dimensions of sections for D and K−D differ by its degree plus 1−g. K is canonical.",
+      "zh": "设 D 是亏格为 g 的紧致连通黎曼曲面上的除子，K 是典范除子。D 与 K−D 的截面空间维数之差等于 D 的次数加 1−g。",
+      "ja": "種数 g のコンパクト連結リーマン面上で、因子 D と K−D の切断空間の次元の差は D の次数に 1−g を加えた値となる。K は標準因子。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebraic-geometry",
+      "differential-geometry"
+    ],
+    "year": 1865,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\ell(D)-\\ell(K-D)=\\deg D+1-g",
+    "sources": [
+      "O. Forster, Lectures on Riemann Surfaces"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hahn-banach",
+    "type": "theorem",
+    "name": {
+      "en": "Hahn–Banach Theorem",
+      "zh": "哈恩–巴拿赫定理",
+      "ja": "ハーン・バナッハの定理"
+    },
+    "description": {
+      "en": "A bounded linear functional on a subspace Y of a normed space extends to the whole space without increasing its norm.",
+      "zh": "赋范空间子空间 Y 上的有界线性泛函可保范延拓至全空间。",
+      "ja": "ノルム空間の部分空間 Y 上の有界線形汎関数はノルムを保って全空間へ延長できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1929,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\tilde f\\vert_Y=f,\\quad\\Vert \\tilde f\\Vert =\\Vert f\\Vert",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "banach-fixed",
+    "type": "theorem",
+    "name": {
+      "en": "Banach Fixed-Point Theorem",
+      "zh": "巴拿赫不动点定理",
+      "ja": "バナッハの不動点定理"
+    },
+    "description": {
+      "en": "A contraction with constant less than one on a nonempty complete metric space has a unique fixed point. Iteration from any start converges to it.",
+      "zh": "非空完备度量空间上的压缩自映射有唯一不动点，从任一点开始迭代都收敛到它。",
+      "ja": "空でない完備距離空間の縮小写像には唯一の不動点があり、どの初期点から反復してもそこに収束する。"
+    },
+    "aliases": [
+      "压缩映射原理",
+      "contraction mapping"
+    ],
+    "fields": [
+      "analysis",
+      "dynamics"
+    ],
+    "year": 1922,
+    "approximate": true,
+    "importance": 9,
+    "formula": "T^nx\\longrightarrow p,\\quad Tp=p",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "spectral",
+    "type": "theorem",
+    "name": {
+      "en": "Spectral Theorem",
+      "zh": "谱定理",
+      "ja": "スペクトル定理"
+    },
+    "description": {
+      "en": "A normal complex matrix has an orthonormal eigenbasis. Here U is unitary and Λ is diagonal.",
+      "zh": "复正规矩阵有一组标准正交特征基，U 为酉矩阵，Λ 为对角矩阵。",
+      "ja": "複素正規行列は固有ベクトルからなる正規直交基底を持つ。U はユニタリ行列、Λ は対角行列である。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "analysis"
+    ],
+    "year": 1870,
+    "approximate": true,
+    "importance": 8,
+    "formula": "A=U\\Lambda U^*",
+    "sources": [
+      "S. Axler, Linear Algebra Done Right"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "stone-weierstrass",
+    "type": "theorem",
+    "name": {
+      "en": "Stone–Weierstrass Theorem",
+      "zh": "斯通–魏尔斯特拉斯定理",
+      "ja": "ストーン・ワイエルシュトラスの定理"
+    },
+    "description": {
+      "en": "A real subalgebra of continuous functions on a compact Hausdorff space is uniformly dense if it contains constants and separates points.",
+      "zh": "紧豪斯多夫空间上若实连续函数的实子代数包含常数且能分离点，则它关于一致范数稠密。",
+      "ja": "コンパクトハウスドルフ空間上の実連続関数の実部分代数が定数を含み点を分離すれば、一様ノルムで稠密である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1937,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\overline A^{\\Vert \\cdot\\Vert _\\infty}=C(K,\\mathbb R)",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "lax-milgram",
+    "type": "theorem",
+    "name": {
+      "en": "Lax–Milgram Theorem",
+      "zh": "拉克斯–米尔格拉姆定理",
+      "ja": "ラックス・ミルグラムの定理"
+    },
+    "description": {
+      "en": "For a bounded coercive bilinear form a on a real Hilbert space and a bounded linear functional f, the variational equation has a unique solution.",
+      "zh": "实希尔伯特空间中，若双线性型 a 有界且强制，线性泛函 f 有界，则相应变分方程有唯一解。",
+      "ja": "実ヒルベルト空間上で双線形形式 a が有界かつ強圧的で、線形汎関数 f が有界なら、変分方程式は一意解を持つ。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "analysis"
+    ],
+    "year": 1954,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\exists!\\,u\\in H\\quad a(u,v)=f(v)\\quad\\forall v\\in H",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "sobolev-embedding",
+    "type": "theorem",
+    "name": {
+      "en": "Sobolev Embedding Theorem",
+      "zh": "索伯列夫嵌入定理",
+      "ja": "ソボレフ埋め込み定理"
+    },
+    "description": {
+      "en": "For smooth compactly supported functions on Euclidean n-space and 1 ≤ p < n, the gradient controls the critical Lebesgue norm.",
+      "zh": "在 n 维欧氏空间上，对紧支撑光滑函数和 1 ≤ p < n，梯度的 p 范数控制函数的临界勒贝格范数。",
+      "ja": "n 次元ユークリッド空間上でコンパクトな台を持つ滑らかな関数と 1 ≤ p < n に対して、勾配の p ノルムが臨界指数のルベーグノルムを抑える。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "analysis"
+    ],
+    "year": 1938,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\Vert u\\Vert _{L^{np/(n-p)}}\\le C(n,p)\\Vert \\nabla u\\Vert _{L^p}",
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "dominated-convergence",
+    "type": "theorem",
+    "name": {
+      "en": "Dominated Convergence Theorem",
+      "zh": "控制收敛定理",
+      "ja": "優収束定理"
+    },
+    "description": {
+      "en": "If measurable functions converge almost everywhere and their absolute values are bounded by one integrable function, limit and integral commute.",
+      "zh": "若可测函数列几乎处处收敛，其绝对值由同一可积函数控制，则可交换极限和积分。",
+      "ja": "可測関数列がほとんど至る所で収束し、その絶対値が共通の可積分関数で抑えられるなら、極限と積分を交換できる。"
+    },
+    "aliases": [
+      "支配收敛定理",
+      "Lebesgue dominated convergence"
+    ],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1902,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\lim_n\\int f_n\\,d\\mu=\\int\\lim_n f_n\\,d\\mu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fubini-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Fubini’s Theorem",
+      "zh": "富比尼定理",
+      "ja": "フビニの定理"
+    },
+    "description": {
+      "en": "An integrable function on the product of two σ-finite measure spaces may be integrated in either order, with equal results.",
+      "zh": "两个 σ 有限测度空间的乘积空间上的可积函数可按任一顺序作累次积分，结果相同。",
+      "ja": "二つの σ 有限測度空間の積上で可積分な関数は、どちらの順に累次積分しても同じ値を与える。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1907,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\int_X\\!\\int_Y f\\,d\\nu\\,d\\mu=\\int_Y\\!\\int_X f\\,d\\mu\\,d\\nu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "clt",
+    "type": "theorem",
+    "name": {
+      "en": "Central Limit Theorem",
+      "zh": "中心极限定理",
+      "ja": "中心極限定理"
+    },
+    "description": {
+      "en": "For independent identically distributed observations with mean μ and finite positive variance σ², the standardized sample mean converges in distribution to the standard normal law.",
+      "zh": "独立同分布的观测若均值为 μ，方差 σ² 有限且为正，则标准化样本均值依分布收敛到标准正态分布。",
+      "ja": "平均 μ、有限で正の分散 σ² を持つ独立同分布の観測では、標準化した標本平均が標準正規分布に分布収束する。"
+    },
+    "aliases": [
+      "CLT"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1810,
+    "approximate": true,
+    "importance": 10,
+    "formula": "\\frac{\\sqrt n(\\bar X_n-\\mu)}{\\sigma}\\xrightarrow{d}\\mathcal N(0,1)",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "lln",
+    "type": "theorem",
+    "name": {
+      "en": "Law of Large Numbers",
+      "zh": "大数定律",
+      "ja": "大数の法則"
+    },
+    "description": {
+      "en": "Weak law for independent identically distributed trials with finite variance. The sample mean converges in probability to the population mean.",
+      "zh": "弱大数定律的一种情形。独立同分布且方差有限时，样本均值依概率收敛到总体均值。",
+      "ja": "弱法則の一例。独立同分布で分散が有限なら、標本平均は母平均に確率収束する。"
+    },
+    "aliases": [
+      "LLN",
+      "弱大数定律"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1713,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\bar X_n\\xrightarrow{P}\\mathbb E X_1",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "radon-nikodym",
+    "type": "theorem",
+    "name": {
+      "en": "Radon–Nikodym Theorem",
+      "zh": "拉东–尼科迪姆定理",
+      "ja": "ラドン・ニコディムの定理"
+    },
+    "description": {
+      "en": "For σ-finite positive measures, absolute continuity of ν with respect to μ yields a nonnegative density unique up to μ-null sets.",
+      "zh": "对 σ 有限正测度，若 ν 关于 μ 绝对连续，则存在 μ 几乎处处唯一的非负密度。",
+      "ja": "σ 有限な正測度で ν が μ に関して絶対連続なら、μ に関してほとんど至る所一意な非負密度が存在する。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\nu(A)=\\int_A\\frac{d\\nu}{d\\mu}\\,d\\mu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "brunn-minkowski",
+    "type": "theorem",
+    "name": {
+      "en": "Brunn–Minkowski Inequality",
+      "zh": "布伦–闵可夫斯基不等式",
+      "ja": "ブルン・ミンコフスキーの不等式"
+    },
+    "description": {
+      "en": "For convex bodies in Euclidean n-space the nth root of volume is superadditive under Minkowski addition.",
+      "zh": "欧氏 n 维空间中，凸体体积的 n 次方根对闵可夫斯基加法具有超可加性。",
+      "ja": "n 次元ユークリッド空間の凸体では、体積の n 乗根はミンコフスキー和に関して超加法的である。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry",
+      "analysis"
+    ],
+    "year": 1887,
+    "approximate": true,
+    "importance": 8,
+    "formula": "V(A+B)^{1/n}\\ge V(A)^{1/n}+V(B)^{1/n}",
+    "sources": [
+      "R. Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "caratheodory-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Carathéodory’s Theorem",
+      "zh": "卡拉泰奥多里定理",
+      "ja": "カラテオドリの定理"
+    },
+    "description": {
+      "en": "Every point of the convex hull of a set in d-space is a convex combination of at most d+1 points of the set.",
+      "zh": "在 d 维欧氏空间中，集合凸包中的每一点都是原集合至多 d+1 个点的凸组合。",
+      "ja": "d 次元空間の集合の凸包の各点は、元の集合の高々 d+1 点の凸結合で表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1911,
+    "approximate": true,
+    "importance": 7,
+    "formula": "x=\\sum_{i=1}^{d+1}\\lambda_i x_i,\\quad\\lambda_i\\ge0,\\ \\sum_i\\lambda_i=1",
+    "sources": [
+      "J. Matoušek, Lectures on Discrete Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "helly-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Helly’s Theorem",
+      "zh": "赫利定理",
+      "ja": "ヘリーの定理"
+    },
+    "description": {
+      "en": "For a finite family of convex sets in d-space, if every subfamily of at most d+1 sets has a common point, the whole family does.",
+      "zh": "在 d 维空间中，有限个凸集若任取至多 d+1 个都有公共点，则全部有公共点。",
+      "ja": "d 次元空間の有限個の凸集合について、高々 d+1 個のどの部分族も共通点を持てば、全体にも共通点がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry",
+      "combinatorics"
+    ],
+    "year": 1913,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\bigcap_{i=1}^m C_i\\ne\\varnothing",
+    "sources": [
+      "J. Matoušek, Lectures on Discrete Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "brouwer-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Brouwer Fixed-Point Theorem",
+      "zh": "布劳威尔不动点定理",
+      "ja": "ブラウワーの不動点定理"
+    },
+    "description": {
+      "en": "Every continuous self-map of a closed Euclidean ball in finite dimension has a fixed point.",
+      "zh": "有限维欧氏空间的闭球上的每个连续自映射都有不动点。",
+      "ja": "有限次元ユークリッド空間の閉球から自身への連続写像は必ず不動点を持つ。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "convex-geometry"
+    ],
+    "year": 1911,
+    "approximate": true,
+    "importance": 8,
+    "formula": "f\\in C(\\overline B^n,\\overline B^n)\\implies\\exists x,\\ f(x)=x",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "atiyah-singer",
+    "type": "theorem",
+    "name": {
+      "en": "Atiyah–Singer Index Theorem",
+      "zh": "阿蒂亚–辛格指标定理",
+      "ja": "アティヤ・シンガーの指数定理"
+    },
+    "description": {
+      "en": "For an elliptic differential operator between complex vector bundles over a closed smooth manifold, its analytic index equals the topological index of its principal symbol.",
+      "zh": "闭光滑流形上复向量丛间椭圆微分算子的解析指标，等于其主符号的拓扑指标。",
+      "ja": "閉滑らかな多様体上の複素ベクトル束間の楕円型微分作用素の解析的指数は、主表象の位相的指数と一致する。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "differential-geometry",
+      "pde"
+    ],
+    "year": 1963,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\dim\\ker D-\\dim\\ker D^*=\\operatorname{ind}_{\\rm top}(\\sigma(D))",
+    "sources": [
+      "M. F. Atiyah & I. M. Singer, The Index of Elliptic Operators I (1968)"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "calabi-yau",
+    "type": "theorem",
+    "name": {
+      "en": "Calabi–Yau Theorem",
+      "zh": "卡拉比–丘定理",
+      "ja": "カラビ・ヤウの定理"
+    },
+    "description": {
+      "en": "Ricci-flat case of Yau’s theorem. On a compact Kähler manifold with vanishing real first Chern class, each Kähler class contains a unique Ricci-flat Kähler metric.",
+      "zh": "丘成桐定理的里奇平坦情形。若紧致凯勒流形的实第一陈类为零，则每个凯勒类中存在唯一的里奇平坦凯勒度量。",
+      "ja": "ヤウの定理のリッチ平坦な場合。実係数の第一チャーン類が消えるコンパクトケーラー多様体では、各ケーラー類にリッチ平坦なケーラー計量がただ一つ存在する。"
+    },
+    "aliases": [
+      "Calabi conjecture",
+      "卡拉比猜想"
+    ],
+    "fields": [
+      "differential-geometry",
+      "pde",
+      "algebraic-geometry"
+    ],
+    "year": 1978,
+    "approximate": true,
+    "importance": 9,
+    "formula": "c_1(M)_{\\mathbb R}=0\\implies\\exists!\\,\\omega\\in[\\omega_0]:\\operatorname{Ric}(\\omega)=0",
+    "sources": [
+      "https://www-fourier.univ-grenoble-alpes.fr/~demailly/source_files/bourbaki_190316/PNAS-1977-Yau-1798-9.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "poincare-conjecture",
+    "type": "theorem",
+    "name": {
+      "en": "Poincaré Conjecture",
+      "zh": "庞加莱猜想",
+      "ja": "ポアンカレ予想"
+    },
+    "description": {
+      "en": "Every closed, connected, simply connected three-manifold is homeomorphic to the three-sphere.",
+      "zh": "每个闭、连通且单连通的三维流形都与三维球面同胚。",
+      "ja": "閉じた連結な三次元多様体が単連結なら、三次元球面と同相である。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1904,
+    "approximate": true,
+    "importance": 10,
+    "formula": "\\pi_1(M^3)=0\\implies M^3\\cong S^3",
+    "sources": [
+      "https://www.claymath.org/millennium/poincare-conjecture/"
+    ],
+    "status": "solved",
+    "solvedYear": 2003
+  },
+  {
+    "id": "fermat-last",
+    "type": "theorem",
+    "name": {
+      "en": "Fermat’s Last Theorem",
+      "zh": "费马大定理",
+      "ja": "フェルマーの最終定理"
+    },
+    "description": {
+      "en": "For every integer exponent greater than two, no three positive integers x, y, z satisfy the corresponding power-sum equation.",
+      "zh": "对任意大于二的整数指数，两个正整数的该次幂之和都不等于另一个正整数的同次幂。",
+      "ja": "2 より大きい整数を指数とすると、二つの正整数のそのべきの和は、他の正整数の同じべきにはならない。"
+    },
+    "aliases": [
+      "Fermat conjecture",
+      "FLT"
+    ],
+    "fields": [
+      "number-theory",
+      "algebraic-geometry"
+    ],
+    "year": 1637,
+    "approximate": true,
+    "importance": 10,
+    "formula": "x^n+y^n\\ne z^n\\qquad(n>2)",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat%27s_last_theorem/"
+    ],
+    "status": "solved",
+    "solvedYear": 1995
+  },
+  {
+    "id": "euclid-primes",
+    "type": "theorem",
+    "name": {
+      "en": "Euclid’s Theorem on Primes",
+      "zh": "欧几里得素数定理",
+      "ja": "素数に関するユークリッドの定理"
+    },
+    "description": {
+      "en": "The prime-counting function π is unbounded. A prime divisor of one plus the product of any finite list of primes lies outside the list.",
+      "zh": "素数计数函数 π 无界，故素数有无穷多个。任取有限个素数，其乘积加一的素因子必在原列表之外。",
+      "ja": "素数計数関数 π は有界でない。有限個の素数の積に 1 を加えた数の素因数は元のリストにない。"
+    },
+    "aliases": [
+      "素数无穷"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": -300,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\lim_{x\\to\\infty}\\pi(x)=\\infty",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euclid-lemma",
+    "type": "theorem",
+    "name": {
+      "en": "Euclid’s Lemma",
+      "zh": "欧几里得引理",
+      "ja": "ユークリッドの補題"
+    },
+    "description": {
+      "en": "A prime dividing a product of integers divides at least one factor.",
+      "zh": "素数若整除两个整数的乘积，则整除其中至少一个。",
+      "ja": "整数の積を割り切る素数は、少なくとも一方の因数を割り切る。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": -300,
+    "approximate": true,
+    "importance": 6,
+    "formula": "p\\mid ab\\implies p\\mid a\\ \\lor\\ p\\mid b",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "bezout-identity",
+    "type": "theorem",
+    "name": {
+      "en": "Bézout’s Identity",
+      "zh": "裴蜀等式",
+      "ja": "ベズーの等式"
+    },
+    "description": {
+      "en": "The greatest common divisor of two nonzero integers is an integer linear combination of them.",
+      "zh": "两个非零整数的最大公约数可表示为它们的整数线性组合。",
+      "ja": "二つの零でない整数の最大公約数は、それらの整数係数の一次結合で表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 1624,
+    "approximate": true,
+    "importance": 6,
+    "formula": "ax+by=\\gcd(a,b)",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers",
+      "https://mathshistory.st-andrews.ac.uk/Strick/bachet.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "crt",
+    "type": "theorem",
+    "name": {
+      "en": "Chinese Remainder Theorem",
+      "zh": "中国剩余定理",
+      "ja": "中国剰余定理"
+    },
+    "description": {
+      "en": "Residues modulo pairwise coprime positive integers determine a unique residue modulo their product.",
+      "zh": "给定两两互素正整数作为模数，各模数下的余数唯一确定模其乘积的剩余类。",
+      "ja": "互いに素な正整数を法とする剰余の組は、その積を法とする剰余類を一意に定める。"
+    },
+    "aliases": [
+      "孙子定理",
+      "大衍求一术"
+    ],
+    "fields": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 1247,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\mathbb Z/(\\prod_i m_i)\\mathbb Z\\cong\\prod_i\\mathbb Z/m_i\\mathbb Z",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers",
+      "https://math.mit.edu/~roed/courses/magic/CRT.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fermat-little",
+    "type": "theorem",
+    "name": {
+      "en": "Fermat’s Little Theorem",
+      "zh": "费马小定理",
+      "ja": "フェルマーの小定理"
+    },
+    "description": {
+      "en": "If p is prime and does not divide the integer a, raising a to power p−1 gives residue one modulo p.",
+      "zh": "若素数 p 不整除整数 a，则 a 的 p−1 次幂模 p 余一。",
+      "ja": "素数 p が整数 a を割り切らないとき、a の p−1 乗を p で割った余りは 1 である。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1640,
+    "approximate": true,
+    "importance": 8,
+    "formula": "a^{p-1}\\equiv1\\pmod p",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-totient",
+    "type": "theorem",
+    "name": {
+      "en": "Euler’s Totient Theorem",
+      "zh": "欧拉定理",
+      "ja": "オイラーの定理"
+    },
+    "description": {
+      "en": "For coprime positive a and n, exponentiation by the number of units modulo n gives one modulo n.",
+      "zh": "正整数 a、n 互素时，以模 n 的可逆元个数为指数，a 的相应幂模 n 同余于一。",
+      "ja": "正整数 a と n が互いに素なら、a を法 n の単元の個数だけ累乗した値は法 n で 1 に合同である。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1763,
+    "approximate": true,
+    "importance": 6,
+    "formula": "a^{\\varphi(n)}\\equiv1\\pmod n",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "wilson-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Wilson’s Theorem",
+      "zh": "威尔逊定理",
+      "ja": "ウィルソンの定理"
+    },
+    "description": {
+      "en": "An integer n greater than one is prime exactly when this factorial congruence holds.",
+      "zh": "大于一的整数 n 是素数，当且仅当 n−1 的阶乘模 n 同余于负一。",
+      "ja": "2 以上の整数 n が素数であることと、n−1 の階乗が法 n で −1 に合同なことは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1771,
+    "approximate": true,
+    "importance": 6,
+    "formula": "(n-1)!\\equiv-1\\pmod n",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "quadratic-reciprocity",
+    "type": "theorem",
+    "name": {
+      "en": "Quadratic Reciprocity",
+      "zh": "二次互反律",
+      "ja": "平方剰余の相互法則"
+    },
+    "description": {
+      "en": "For distinct odd primes, the two Legendre symbols agree unless both primes are three modulo four, when their signs differ.",
+      "zh": "两个不同奇素数互换位置所得的勒让德符号相同，唯有二者模四均余三时符号相反。",
+      "ja": "異なる奇素数を入れ替えたルジャンドル記号は、両方が 4 を法として 3 のときだけ符号が異なる。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1796,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\left(\\frac pq\\right)\\left(\\frac qp\\right)=(-1)^{(p-1)(q-1)/4}",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "two-squares",
+    "type": "theorem",
+    "name": {
+      "en": "Fermat’s Two-Square Theorem",
+      "zh": "费马两平方和定理",
+      "ja": "フェルマーの二平方和定理"
+    },
+    "description": {
+      "en": "An odd prime is a sum of two integer squares exactly when it is one modulo four.",
+      "zh": "奇素数能写成两个整数的平方和，当且仅当其模四余一。",
+      "ja": "奇素数が二つの整数の平方和になることと、4 で割った余りが 1 であることは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1749,
+    "approximate": true,
+    "importance": 6,
+    "formula": "p=x^2+y^2\\iff p\\equiv1\\pmod4",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "four-squares",
+    "type": "theorem",
+    "name": {
+      "en": "Lagrange’s Four-Square Theorem",
+      "zh": "拉格朗日四平方和定理",
+      "ja": "ラグランジュの四平方定理"
+    },
+    "description": {
+      "en": "Every nonnegative integer is a sum of four integer squares, allowing zero.",
+      "zh": "每个非负整数都可写成四个整数的平方和，允许取零。",
+      "ja": "すべての非負整数は、零を許した四つの整数の平方和で表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1770,
+    "approximate": true,
+    "importance": 6,
+    "formula": "n=a^2+b^2+c^2+d^2",
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "dirichlet-primes",
+    "type": "theorem",
+    "name": {
+      "en": "Dirichlet’s Theorem on Progressions",
+      "zh": "狄利克雷算术级数定理",
+      "ja": "ディリクレの算術級数定理"
+    },
+    "description": {
+      "en": "For any coprime positive a and m, infinitely many primes have residue a modulo m.",
+      "zh": "正整数 a、m 互素时，有无穷多个素数模 m 同余于 a。",
+      "ja": "互いに素な正整数 a、m に対し、法 m で a に合同な素数は無限にある。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1837,
+    "approximate": true,
+    "importance": 8,
+    "formula": "p\\equiv a\\pmod m",
+    "sources": [
+      "T. M. Apostol, Introduction to Analytic Number Theory",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "prime-number",
+    "type": "theorem",
+    "name": {
+      "en": "Prime Number Theorem",
+      "zh": "素数定理",
+      "ja": "素数定理"
+    },
+    "description": {
+      "en": "The number of primes up to x is asymptotic to x divided by its natural logarithm.",
+      "zh": "不超过 x 的素数个数与 x 除以其自然对数所得的商渐近等价。",
+      "ja": "x 以下の素数の個数と、x を自然対数で割った値との比は 1 に近づく。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1896,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\pi(x)\\sim\\frac{x}{\\log x}",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-product",
+    "type": "theorem",
+    "name": {
+      "en": "Euler Product for the Zeta Function",
+      "zh": "黎曼泽塔函数的欧拉乘积",
+      "ja": "ゼータ関数のオイラー積"
+    },
+    "description": {
+      "en": "For real s greater than one, the zeta series factors as a product over all primes.",
+      "zh": "实数 s 大于一时，泽塔级数可分解为遍及全部素数的无穷乘积。",
+      "ja": "実数 s が 1 より大きいとき、ゼータ級数はすべての素数にわたる無限積になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1737,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sum_{n=1}^\\infty n^{-s}=\\prod_p(1-p^{-s})^{-1}",
+    "sources": [
+      "T. M. Apostol, Introduction to Analytic Number Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "basel",
+    "type": "theorem",
+    "name": {
+      "en": "Basel Sum",
+      "zh": "巴塞尔问题的解",
+      "ja": "バーゼル問題の解"
+    },
+    "description": {
+      "en": "The reciprocals of positive integer squares sum to one sixth of π squared.",
+      "zh": "所有正整数平方的倒数之和等于 π 平方的六分之一。",
+      "ja": "正整数の平方の逆数の総和は π の二乗の 6 分の 1 になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1735,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sum_{k=1}^\\infty\\frac1{k^2}=\\frac{\\pi^2}{6}",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "lagrange-group",
+    "type": "theorem",
+    "name": {
+      "en": "Lagrange’s Group Theorem",
+      "zh": "拉格朗日群论定理",
+      "ja": "ラグランジュの定理"
+    },
+    "description": {
+      "en": "The order of a subgroup divides the order of a finite group. The quotient is the number of cosets.",
+      "zh": "有限群的子群阶整除群阶，商是陪集个数。",
+      "ja": "有限群の部分群の位数は群の位数を割り切り、その商は剰余類の個数になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1770,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\#G=[G:H]\\cdot\\#H",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cauchy-group",
+    "type": "theorem",
+    "name": {
+      "en": "Cauchy’s Group Theorem",
+      "zh": "柯西群论定理",
+      "ja": "コーシーの群論の定理"
+    },
+    "description": {
+      "en": "For each prime dividing the order of a finite group, there is an element of that prime order.",
+      "zh": "有限群的阶若被素数 p 整除，则群中有 p 阶元。",
+      "ja": "有限群の位数を割り切る各素数 p に対し、位数 p の元が存在する。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1845,
+    "approximate": true,
+    "importance": 6,
+    "formula": "p\\mid\\#G\\implies\\exists g\\in G,\\ \\operatorname{ord}(g)=p",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "sylow",
+    "type": "theorem",
+    "name": {
+      "en": "First Sylow Theorem",
+      "zh": "西罗第一定理",
+      "ja": "シローの第一定理"
+    },
+    "description": {
+      "en": "A finite group contains a subgroup whose order is the highest power of a chosen prime dividing the group order.",
+      "zh": "给定素数，有限群中存在子群，其阶等于整除群阶的该素数的最高幂。",
+      "ja": "有限群には、群の位数を割り切る指定した素数の最大べきを位数とする部分群がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1872,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\#G=p^a m,\\ p\\nmid m\\implies\\exists H\\le G,\\ \\#H=p^a",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cayley-group",
+    "type": "theorem",
+    "name": {
+      "en": "Cayley’s Theorem",
+      "zh": "凯莱定理",
+      "ja": "ケイリーの定理"
+    },
+    "description": {
+      "en": "Left multiplication embeds every group into the permutation group of its underlying set.",
+      "zh": "左乘将任意群嵌入其底集的置换群。",
+      "ja": "左乗法によって任意の群はその台集合の置換群に埋め込まれる。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 6,
+    "formula": "G\\hookrightarrow\\operatorname{Sym}(G)",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "first-isomorphism",
+    "type": "theorem",
+    "name": {
+      "en": "First Isomorphism Theorem",
+      "zh": "第一同构定理",
+      "ja": "準同型定理"
+    },
+    "description": {
+      "en": "For a group homomorphism, quotienting the domain by its kernel gives a group isomorphic to the image.",
+      "zh": "群同态的定义域对其核取商，所得群与像同构。",
+      "ja": "群準同型の定義域をその核で割った商群は像と同型になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "G/\\ker f\\cong\\operatorname{im}f",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "galois-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Fundamental Theorem of Galois Theory",
+      "zh": "伽罗瓦理论基本定理",
+      "ja": "ガロア理論の基本定理"
+    },
+    "description": {
+      "en": "In a finite Galois extension L/F the intermediate fields correspond bijectively to subgroups of the Galois group, reversing inclusion.",
+      "zh": "有限伽罗瓦扩张 L/F 的中间域与伽罗瓦群的子群一一对应，且包含关系反转。",
+      "ja": "有限ガロア拡大 L/F の中間体とガロア群の部分群は包含関係を逆にして一対一に対応する。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1832,
+    "approximate": true,
+    "importance": 9,
+    "formula": "K\\longleftrightarrow\\operatorname{Gal}(L/K)",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra",
+      "https://math.mit.edu/~dav/galois.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "radicals-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Galois Criterion for Radicals",
+      "zh": "根式可解的伽罗瓦判据",
+      "ja": "べき根による可解性の判定"
+    },
+    "description": {
+      "en": "Over a field of characteristic zero a polynomial is solvable by radicals exactly when its Galois group is solvable.",
+      "zh": "零特征域上多项式根式可解，当且仅当其伽罗瓦群可解。",
+      "ja": "標数零の体上の多項式がべき根で解けることとガロア群が可解なことは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1832,
+    "approximate": true,
+    "importance": 6,
+    "formula": "f\\text{ solvable by radicals}\\iff\\operatorname{Gal}(f)\\text{ solvable}",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra",
+      "https://math.mit.edu/~dav/galois.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "abel-ruffini",
+    "type": "theorem",
+    "name": {
+      "en": "Abel–Ruffini Theorem",
+      "zh": "阿贝尔–鲁菲尼定理",
+      "ja": "アーベル・ルフィニの定理"
+    },
+    "description": {
+      "en": "There is no formula using arithmetic and radicals for the general equation of degree five or higher. Special equations can still be solvable.",
+      "zh": "五次或以上的一般方程没有只用四则运算与开方的求根公式，特殊方程仍可能根式可解。",
+      "ja": "一般の五次以上の方程式には四則演算とべき根だけによる解の公式がない。個々の方程式は解けることもある。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1824,
+    "approximate": true,
+    "importance": 8,
+    "formula": "n\\ge5:\\quad S_n\\text{ is not solvable}",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hilbert-basis",
+    "type": "theorem",
+    "name": {
+      "en": "Hilbert Basis Theorem",
+      "zh": "希尔伯特基定理",
+      "ja": "ヒルベルトの基底定理"
+    },
+    "description": {
+      "en": "A polynomial ring in finitely many variables over a commutative Noetherian ring is Noetherian.",
+      "zh": "交换诺特环上的有限变元多项式环仍是诺特环。",
+      "ja": "可換ネーター環上の有限変数多項式環もネーター環である。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "algebraic-geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 6,
+    "formula": "R\\text{ Noetherian}\\implies R[x]\\text{ Noetherian}",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "nullstellensatz",
+    "type": "theorem",
+    "name": {
+      "en": "Hilbert’s Nullstellensatz",
+      "zh": "希尔伯特零点定理",
+      "ja": "ヒルベルトの零点定理"
+    },
+    "description": {
+      "en": "For an ideal J of a polynomial ring in finitely many variables over an algebraically closed field, the ideal of its zero set is its radical.",
+      "zh": "代数闭域上有限变元多项式环的理想 J 的零点集所对应的消失理想等于 J 的根理想。",
+      "ja": "代数閉体上の有限変数多項式環で、イデアル J の零点集合上で消える多項式の全体は J の根基に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebraic-geometry",
+      "algebra"
+    ],
+    "year": 1893,
+    "approximate": true,
+    "importance": 8,
+    "formula": "I(V(J))=\\sqrt J",
+    "sources": [
+      "R. Hartshorne, Algebraic Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cayley-hamilton",
+    "type": "theorem",
+    "name": {
+      "en": "Cayley–Hamilton Theorem",
+      "zh": "凯莱–哈密顿定理",
+      "ja": "ケイリー・ハミルトンの定理"
+    },
+    "description": {
+      "en": "Every square matrix over a field satisfies its own characteristic polynomial.",
+      "zh": "域上的方阵满足自身的特征多项式。",
+      "ja": "体上の正方行列は自身の特性多項式を満たす。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 1858,
+    "approximate": true,
+    "importance": 6,
+    "formula": "p_A(A)=0,\\quad p_A(t)=\\det(tI-A)",
+    "sources": [
+      "D. S. Dummit & R. M. Foote, Abstract Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "rank-nullity",
+    "type": "theorem",
+    "name": {
+      "en": "Rank–Nullity Theorem",
+      "zh": "秩–零度定理",
+      "ja": "次元定理"
+    },
+    "description": {
+      "en": "For a linear map from finite-dimensional V, kernel and image dimensions add up to the dimension of V.",
+      "zh": "从有限维空间 V 出发的线性映射，其核与像的维数之和等于 V 的维数。",
+      "ja": "有限次元空間 V からの線形写像では核と像の次元の和が V の次元に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1880,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\dim V=\\dim\\ker T+\\dim\\operatorname{im}T",
+    "sources": [
+      "S. Axler, Linear Algebra Done Right"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "svd",
+    "type": "theorem",
+    "name": {
+      "en": "Singular Value Decomposition",
+      "zh": "奇异值分解",
+      "ja": "特異値分解"
+    },
+    "description": {
+      "en": "Every complex rectangular matrix factors with unitary U and V and a rectangular diagonal matrix of nonnegative singular values.",
+      "zh": "任意复矩阵均可作此分解，U、V 为酉矩阵，矩形对角矩阵的对角元是非负奇异值。",
+      "ja": "任意の複素行列はユニタリ行列 U、V と非負の特異値を並べた長方対角行列を用いて分解できる。"
+    },
+    "aliases": [
+      "SVD"
+    ],
+    "fields": [
+      "computation",
+      "algebra"
+    ],
+    "year": 1873,
+    "approximate": true,
+    "importance": 8,
+    "formula": "A=U\\Sigma V^*",
+    "sources": [
+      "L. N. Trefethen & D. Bau III, Numerical Linear Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "intermediate-value",
+    "type": "theorem",
+    "name": {
+      "en": "Intermediate Value Theorem",
+      "zh": "介值定理",
+      "ja": "中間値の定理"
+    },
+    "description": {
+      "en": "A continuous real function on a closed interval takes every value between its endpoint values.",
+      "zh": "闭区间上的实连续函数取到两端函数值之间的一切数值。",
+      "ja": "閉区間上の実連続関数は両端の関数値の間のすべての値を取る。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1817,
+    "approximate": true,
+    "importance": 7,
+    "formula": "[f(a),f(b)]\\subset f([a,b])\\quad(f(a)\\le f(b))",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "extreme-value",
+    "type": "theorem",
+    "name": {
+      "en": "Extreme Value Theorem",
+      "zh": "最值定理",
+      "ja": "最大値・最小値の定理"
+    },
+    "description": {
+      "en": "A continuous real function on a nonempty compact space attains both its maximum and its minimum.",
+      "zh": "非空紧空间上的实连续函数必能取到最大值与最小值。",
+      "ja": "空でないコンパクト空間上の実連続関数は最大値と最小値を取る。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1860,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\exists x,y\\in K:\\ f(x)=\\inf_K f,\\ f(y)=\\sup_K f",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "rolle-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Rolle’s Theorem",
+      "zh": "罗尔定理",
+      "ja": "ロルの定理"
+    },
+    "description": {
+      "en": "If a real function is continuous on [a,b], differentiable inside and equal at the two endpoints, its derivative vanishes somewhere inside.",
+      "zh": "实函数在闭区间连续，内部可导且两端取值相等，则内部某点的导数为零。",
+      "ja": "閉区間で連続、内部で微分可能な実関数の両端の値が等しければ、内部のある点で導関数が零になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1691,
+    "approximate": true,
+    "importance": 6,
+    "formula": "f(a)=f(b)\\implies f'(c)=0,\\quad a<c<b",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "mean-value",
+    "type": "theorem",
+    "name": {
+      "en": "Mean Value Theorem",
+      "zh": "拉格朗日中值定理",
+      "ja": "平均値の定理"
+    },
+    "description": {
+      "en": "For a real function continuous on [a,b] and differentiable inside, some interior tangent has the slope of the secant through the endpoints.",
+      "zh": "实函数在闭区间连续且内部可导，则内部某点的切线与连接端点的割线斜率相等。",
+      "ja": "閉区間で連続、内部で微分可能な実関数には、両端を結ぶ割線と同じ傾きの接線を持つ内点がある。"
+    },
+    "aliases": [
+      "微分中值定理"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1797,
+    "approximate": true,
+    "importance": 8,
+    "formula": "f'(c)=\\frac{f(b)-f(a)}{b-a},\\quad a<c<b",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cauchy-mean",
+    "type": "theorem",
+    "name": {
+      "en": "Cauchy Mean Value Theorem",
+      "zh": "柯西中值定理",
+      "ja": "コーシーの平均値の定理"
+    },
+    "description": {
+      "en": "For two real functions continuous on [a,b] and differentiable inside, some interior c satisfies this identity.",
+      "zh": "两个实函数在闭区间连续且内部可导，则存在内点 c 使等式成立。",
+      "ja": "二つの実関数が閉区間で連続かつ内部で微分可能なら、この等式を満たす内点 c がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1821,
+    "approximate": true,
+    "importance": 6,
+    "formula": "[f(b)-f(a)]g'(c)=[g(b)-g(a)]f'(c)",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "bolzano-weierstrass",
+    "type": "theorem",
+    "name": {
+      "en": "Bolzano–Weierstrass Theorem",
+      "zh": "波尔查诺–魏尔斯特拉斯定理",
+      "ja": "ボルツァーノ・ワイエルシュトラスの定理"
+    },
+    "description": {
+      "en": "Every bounded sequence in a finite-dimensional Euclidean space has a convergent subsequence.",
+      "zh": "有限维欧氏空间中的有界序列必有收敛子列。",
+      "ja": "有限次元ユークリッド空間の有界な列は収束部分列を持つ。"
+    },
+    "aliases": [
+      "聚点定理"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1817,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sup_n\\Vert x_n\\Vert<\\infty\\implies\\exists x_{n_k}\\to x",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "heine-borel",
+    "type": "theorem",
+    "name": {
+      "en": "Heine–Borel Theorem",
+      "zh": "海涅–博雷尔定理",
+      "ja": "ハイネ・ボレルの定理"
+    },
+    "description": {
+      "en": "A Euclidean subset is compact exactly when it is closed and bounded.",
+      "zh": "欧氏空间的子集紧致当且仅当它有界且闭。",
+      "ja": "ユークリッド空間の部分集合がコンパクトであることと有界閉集合であることは同値である。"
+    },
+    "aliases": [
+      "有限覆盖定理"
+    ],
+    "fields": [
+      "analysis",
+      "topology"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 6,
+    "formula": "K\\subset\\mathbb R^n:\\ K\\text{ compact}\\iff K\\text{ closed and bounded}",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "uniform-continuity",
+    "type": "theorem",
+    "name": {
+      "en": "Heine–Cantor Theorem",
+      "zh": "海涅–康托尔定理",
+      "ja": "ハイネ・カントールの定理"
+    },
+    "description": {
+      "en": "A continuous map from a compact metric space to a metric space is uniformly continuous.",
+      "zh": "从紧度量空间到度量空间的连续映射必一致连续。",
+      "ja": "コンパクト距離空間から距離空間への連続写像は一様連続である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "topology"
+    ],
+    "year": 1872,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ d(x,y)<\\delta\\implies d(f(x),f(y))<\\varepsilon",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "inverse-function",
+    "type": "theorem",
+    "name": {
+      "en": "Inverse Function Theorem",
+      "zh": "反函数定理",
+      "ja": "逆関数定理"
+    },
+    "description": {
+      "en": "A C¹ map between open sets in Euclidean spaces of equal dimension with invertible derivative at a has a C¹ local inverse there.",
+      "zh": "同维欧氏空间开集间的连续可微映射若在 a 点导数可逆，则在该点附近有连续可微的局部逆。",
+      "ja": "同次元のユークリッド空間の開集合間の C¹ 級写像は、点 a で微分が可逆ならそこで C¹ 級の局所逆写像を持つ。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "differential-geometry"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 8,
+    "formula": "D(f^{-1})(f(a))=Df(a)^{-1}",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "implicit-function",
+    "type": "theorem",
+    "name": {
+      "en": "Implicit Function Theorem",
+      "zh": "隐函数定理",
+      "ja": "陰関数定理"
+    },
+    "description": {
+      "en": "Near a zero of a C¹ Euclidean map F(x,y), invertibility of the derivative in y gives a unique local C¹ solution y=g(x).",
+      "zh": "欧氏空间中连续可微映射 F(x,y) 的零点处，若对 y 的偏导映射可逆，则局部唯一地解出连续可微函数 y=g(x)。",
+      "ja": "ユークリッド空間の C¹ 級写像 F(x,y) の零点で y に関する微分が可逆なら、局所的に唯一の C¹ 級の解 y=g(x) がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "differential-geometry"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 8,
+    "formula": "F(x,g(x))=0,\\qquad Dg=-(D_yF)^{-1}D_xF",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "weierstrass-approx",
+    "type": "theorem",
+    "name": {
+      "en": "Weierstrass Approximation Theorem",
+      "zh": "魏尔斯特拉斯逼近定理",
+      "ja": "ワイエルシュトラスの近似定理"
+    },
+    "description": {
+      "en": "Every continuous real function on a compact interval is a uniform limit of polynomials.",
+      "zh": "紧区间上每个实连续函数都是某个多项式序列的一致极限。",
+      "ja": "コンパクト区間上の実連続関数は多項式列の一様極限として表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1885,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\lim_n\\Vert f-p_n\\Vert_\\infty=0",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "arzela-ascoli",
+    "type": "theorem",
+    "name": {
+      "en": "Arzelà–Ascoli Theorem",
+      "zh": "阿尔泽拉–阿斯科利定理",
+      "ja": "アスコリ・アルツェラの定理"
+    },
+    "description": {
+      "en": "On a compact metric space, an equicontinuous uniformly bounded sequence of real continuous functions has a uniformly convergent subsequence.",
+      "zh": "紧度量空间上一致有界且等度连续的实连续函数列存在一致收敛子列。",
+      "ja": "コンパクト距離空間上の一様有界で同程度連続な実連続関数列は、一様収束する部分列を持つ。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\exists f_{n_k}:\\quad\\Vert f_{n_k}-f\\Vert_\\infty\\to0",
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cauchy-schwarz",
+    "type": "theorem",
+    "name": {
+      "en": "Cauchy–Schwarz Inequality",
+      "zh": "柯西–施瓦茨不等式",
+      "ja": "コーシー・シュワルツの不等式"
+    },
+    "description": {
+      "en": "The absolute inner product of two vectors is bounded by the product of their norms. Equality means linear dependence.",
+      "zh": "两向量内积的绝对值不超过其范数之积，等号当且仅当两向量线性相关。",
+      "ja": "二つのベクトルの内積の絶対値はノルムの積以下で、一次従属のときに限り等号が成り立つ。"
+    },
+    "aliases": [
+      "柯西不等式"
+    ],
+    "fields": [
+      "analysis",
+      "algebra"
+    ],
+    "year": 1821,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\lvert\\langle x,y\\rangle\\rvert\\le\\Vert x\\Vert\\Vert y\\Vert",
+    "sources": [
+      "S. Axler, Linear Algebra Done Right"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "holder-inequality",
+    "type": "theorem",
+    "name": {
+      "en": "Hölder’s Inequality",
+      "zh": "赫尔德不等式",
+      "ja": "ヘルダーの不等式"
+    },
+    "description": {
+      "en": "For measurable functions with finite norms of conjugate orders p,q greater than one, the product is integrable with this bound.",
+      "zh": "若可测函数分别有有限的 p、q 范数，且 p、q 大于一并共轭，则乘积可积且满足此上界。",
+      "ja": "1 より大きい共役指数 p、q について、各ノルムが有限な可測関数の積は可積分でこの評価を満たす。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1889,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\Vert fg\\Vert_1\\le\\Vert f\\Vert_p\\Vert g\\Vert_q,\\quad p^{-1}+q^{-1}=1",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "minkowski-inequality",
+    "type": "theorem",
+    "name": {
+      "en": "Minkowski’s Inequality",
+      "zh": "闵可夫斯基不等式",
+      "ja": "ミンコフスキーの不等式"
+    },
+    "description": {
+      "en": "For p at least one, functions in the same Lebesgue space obey the triangle inequality for the p-norm.",
+      "zh": "当 p 不小于一时，同一勒贝格空间中函数的 p 范数满足三角不等式。",
+      "ja": "p が 1 以上なら、同じルベーグ空間の関数に対する p ノルムは三角不等式を満たす。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1896,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\Vert f+g\\Vert_p\\le\\Vert f\\Vert_p+\\Vert g\\Vert_p",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "monotone-convergence",
+    "type": "theorem",
+    "name": {
+      "en": "Monotone Convergence Theorem",
+      "zh": "单调收敛定理",
+      "ja": "単調収束定理"
+    },
+    "description": {
+      "en": "For a nondecreasing sequence of nonnegative measurable functions, integration preserves its increasing limit, possibly infinite.",
+      "zh": "非负可测函数列若单调递增，则其积分递增趋向极限函数的积分，允许无穷。",
+      "ja": "非負可測関数の単調増加列の積分は、無限大も許して極限関数の積分に単調に近づく。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "0\\le f_n\\uparrow f\\implies\\int f_n\\,d\\mu\\uparrow\\int f\\,d\\mu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fatou-lemma",
+    "type": "theorem",
+    "name": {
+      "en": "Fatou’s Lemma",
+      "zh": "法图引理",
+      "ja": "ファトゥの補題"
+    },
+    "description": {
+      "en": "For nonnegative measurable functions the integral of the lower limit is bounded above by the lower limit of the integrals.",
+      "zh": "非负可测函数列的下极限的积分不超过其积分的下极限。",
+      "ja": "非負可測関数列の下極限の積分は積分の下極限以下である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\int\\liminf_n f_n\\,d\\mu\\le\\liminf_n\\int f_n\\,d\\mu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "tonelli-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Tonelli’s Theorem",
+      "zh": "托内利定理",
+      "ja": "トネリの定理"
+    },
+    "description": {
+      "en": "For a nonnegative measurable function on a product of σ-finite measure spaces, either iterated integral gives the product integral, even if infinite.",
+      "zh": "σ 有限测度空间的乘积上的非负可测函数可按任一顺序累次积分，即使积分为无穷。",
+      "ja": "σ 有限測度空間の積上の非負可測関数では、積分が無限大でもどちらの順の累次積分も積測度による積分に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1909,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\int f\\,d(\\mu\\times\\nu)=\\int_X\\!\\int_Y f\\,d\\nu\\,d\\mu",
+    "sources": [
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "riesz-representation",
+    "type": "theorem",
+    "name": {
+      "en": "Riesz Representation in Hilbert Space",
+      "zh": "希尔伯特空间的里斯表示定理",
+      "ja": "ヒルベルト空間のリース表現定理"
+    },
+    "description": {
+      "en": "Every bounded linear functional on a real Hilbert space is the inner product with a unique vector.",
+      "zh": "实希尔伯特空间上每个有界线性泛函都可唯一表示为与某向量取内积。",
+      "ja": "実ヒルベルト空間の有界線形汎関数はただ一つのベクトルとの内積で表される。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1907,
+    "approximate": true,
+    "importance": 6,
+    "formula": "f(x)=\\langle x,y\\rangle,\\quad\\Vert f\\Vert=\\Vert y\\Vert",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "baire-category",
+    "type": "theorem",
+    "name": {
+      "en": "Baire Category Theorem",
+      "zh": "贝尔纲定理",
+      "ja": "ベールのカテゴリー定理"
+    },
+    "description": {
+      "en": "In a complete metric space a countable intersection of dense open sets remains dense.",
+      "zh": "完备度量空间中，可数个稠密开集的交仍然稠密。",
+      "ja": "完備距離空間では可算個の稠密な開集合の共通部分も稠密である。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "analysis"
+    ],
+    "year": 1899,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\overline{\\bigcap_{n\\ge1}U_n}=X",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "uniform-boundedness",
+    "type": "theorem",
+    "name": {
+      "en": "Uniform Boundedness Principle",
+      "zh": "一致有界原理",
+      "ja": "一様有界性原理"
+    },
+    "description": {
+      "en": "A pointwise bounded family of bounded linear maps from a Banach space to a normed space is uniformly bounded in operator norm.",
+      "zh": "从巴拿赫空间到赋范空间的有界线性映射族若逐点有界，则算子范数一致有界。",
+      "ja": "バナッハ空間からノルム空間への有界線形写像の族が各点で有界なら、作用素ノルムが一様に有界である。"
+    },
+    "aliases": [
+      "Banach–Steinhaus theorem"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1927,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\forall x,\\ \\sup_i\\Vert T_ix\\Vert<\\infty\\implies\\sup_i\\Vert T_i\\Vert<\\infty",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "open-mapping-linear",
+    "type": "theorem",
+    "name": {
+      "en": "Open Mapping Theorem for Banach Spaces",
+      "zh": "巴拿赫空间的开映射定理",
+      "ja": "バナッハ空間の開写像定理"
+    },
+    "description": {
+      "en": "A surjective bounded linear map between Banach spaces maps open sets to open sets.",
+      "zh": "巴拿赫空间之间的有界线性满射将开集映成开集。",
+      "ja": "バナッハ空間の間の全射有界線形写像は開集合を開集合に移す。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1929,
+    "approximate": true,
+    "importance": 6,
+    "formula": "U=\\operatorname{int}U\\implies T(U)=\\operatorname{int}T(U)",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "closed-graph",
+    "type": "theorem",
+    "name": {
+      "en": "Closed Graph Theorem",
+      "zh": "闭图像定理",
+      "ja": "閉グラフ定理"
+    },
+    "description": {
+      "en": "An everywhere defined linear map between Banach spaces with closed graph is bounded.",
+      "zh": "巴拿赫空间之间处处定义的线性映射若图像闭，则它有界。",
+      "ja": "バナッハ空間の間で全域に定義された線形写像のグラフが閉なら、その写像は有界である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1932,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\overline{\\Gamma(T)}=\\Gamma(T)\\implies\\Vert T\\Vert<\\infty",
+    "sources": [
+      "H. Brezis, Functional Analysis, Sobolev Spaces and Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cauchy-integral",
+    "type": "theorem",
+    "name": {
+      "en": "Cauchy Integral Formula",
+      "zh": "柯西积分公式",
+      "ja": "コーシーの積分公式"
+    },
+    "description": {
+      "en": "For f holomorphic near a closed disk and z inside, integration along the counterclockwise boundary recovers f(z).",
+      "zh": "若 f 在闭圆盘邻域内全纯，z 为内点，则沿圆周逆时针积分可恢复 f(z)。",
+      "ja": "閉円板の近傍で正則な関数の内点 z での値は、境界を反時計回りに積分して求められる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1831,
+    "approximate": true,
+    "importance": 9,
+    "formula": "f(z)=\\frac1{2\\pi i}\\oint_{\\partial D}\\frac{f(w)}{w-z}\\,dw",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cauchy-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Cauchy Integral Theorem",
+      "zh": "柯西积分定理",
+      "ja": "コーシーの積分定理"
+    },
+    "description": {
+      "en": "On a simply connected plane domain a holomorphic function integrates to zero along every piecewise smooth closed curve.",
+      "zh": "在单连通平面区域内，全纯函数沿任意分段光滑闭曲线的积分为零。",
+      "ja": "単連結な平面領域上の正則関数は、どの区分的に滑らかな閉曲線に沿って積分しても零になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1825,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\oint_\\gamma f(z)\\,dz=0",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "residue-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Residue Theorem",
+      "zh": "留数定理",
+      "ja": "留数定理"
+    },
+    "description": {
+      "en": "For a meromorphic function near a closed disk with no boundary poles, the positive boundary integral is 2πi times the sum of residues inside.",
+      "zh": "闭圆盘邻域的亚纯函数若边界上无极点，则沿正向边界的积分等于圆内留数和的 2πi 倍。",
+      "ja": "閉円板の近傍の有理型関数が境界上に極を持たなければ、正向きの境界積分は内部の留数の和の 2πi 倍になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1826,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\oint_{\\partial D} f(z)\\,dz=2\\pi i\\sum_{a\\in D}\\operatorname{Res}_a f",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "liouville-complex",
+    "type": "theorem",
+    "name": {
+      "en": "Liouville’s Theorem for Entire Functions",
+      "zh": "整函数的刘维尔定理",
+      "ja": "整関数に対するリウヴィルの定理"
+    },
+    "description": {
+      "en": "A holomorphic function bounded on the entire complex plane must be constant.",
+      "zh": "在整个复平面上有界且全纯的函数必为常数。",
+      "ja": "複素平面全体で有界な正則関数は定数である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1844,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sup_{z\\in\\mathbb C}\\lvert f(z)\\rvert<\\infty\\implies f'\\equiv0",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Complex Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "uniformization",
+    "type": "theorem",
+    "name": {
+      "en": "Uniformization Theorem",
+      "zh": "单值化定理",
+      "ja": "一意化定理"
+    },
+    "description": {
+      "en": "Every simply connected Riemann surface is biholomorphic to the disk, the complex plane or the Riemann sphere.",
+      "zh": "每个单连通黎曼曲面都与圆盘、复平面或黎曼球面之一双全纯等价。",
+      "ja": "単連結リーマン面は単位円板、複素平面、リーマン球面のいずれかと双正則同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "differential-geometry"
+    ],
+    "year": 1907,
+    "approximate": true,
+    "importance": 8,
+    "formula": "X\\cong Y,\\quad Y\\in\\{\\mathbb D,\\mathbb C,\\mathbb{CP}^1\\}",
+    "sources": [
+      "https://math.mit.edu/classes/18.786/2024/LectureNotes3.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fourier-inversion",
+    "type": "theorem",
+    "name": {
+      "en": "Fourier Inversion Theorem",
+      "zh": "傅里叶反演定理",
+      "ja": "フーリエ反転定理"
+    },
+    "description": {
+      "en": "With the 2π convention, integrating the transform of a Schwartz function against the opposite phase recovers the original function.",
+      "zh": "对实直线上的施瓦茨函数，取带 2π 的约定，反转傅里叶核指数的符号并对变换积分可恢复原函数。",
+      "ja": "実直線上のシュワルツ関数は、2π を使う規約で指数の符号を反転させた核を用いてフーリエ変換から復元できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1822,
+    "approximate": true,
+    "importance": 9,
+    "formula": "f(x)=\\int_{\\mathbb R}\\hat f(\\xi)e^{2\\pi ix\\xi}\\,d\\xi",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "parseval",
+    "type": "theorem",
+    "name": {
+      "en": "Parseval’s Identity",
+      "zh": "帕塞瓦尔等式",
+      "ja": "パーセバルの等式"
+    },
+    "description": {
+      "en": "For a square-integrable 2π-periodic function, mean squared magnitude equals the sum of squared magnitudes of complex Fourier coefficients.",
+      "zh": "平方可积的 2π 周期函数的模平方均值等于其复傅里叶系数的模平方之和。",
+      "ja": "二乗可積分な 2π 周期関数の絶対値の二乗平均は、複素フーリエ係数の絶対値の二乗和に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1799,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\frac1{2\\pi}\\int_{-\\pi}^{\\pi}\\lvert f(x)\\rvert^2\\,dx=\\sum_{k\\in\\mathbb Z}\\lvert c_k\\rvert^2",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "plancherel",
+    "type": "theorem",
+    "name": {
+      "en": "Plancherel Theorem",
+      "zh": "普朗歇尔定理",
+      "ja": "プランシュレルの定理"
+    },
+    "description": {
+      "en": "On the real line, the Fourier transform with the 2π convention extends to a unitary operator on square-integrable functions.",
+      "zh": "实直线上，采用 2π 约定的傅里叶变换可延拓为平方可积函数空间的酉算子。",
+      "ja": "実直線で 2π を使う規約のフーリエ変換は、二乗可積分関数空間上のユニタリ作用素に拡張される。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1910,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\Vert\\hat f\\Vert_2=\\Vert f\\Vert_2",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Fourier Analysis: An Introduction",
+      "G. B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fejer",
+    "type": "theorem",
+    "name": {
+      "en": "Fejér’s Theorem",
+      "zh": "费耶尔定理",
+      "ja": "フェイェールの定理"
+    },
+    "description": {
+      "en": "For a continuous periodic function, arithmetic means of Fourier partial sums converge uniformly to the function.",
+      "zh": "连续周期函数的傅里叶部分和的算术平均一致收敛到原函数。",
+      "ja": "連続な周期関数のフーリエ部分和の算術平均は元の関数に一様収束する。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\frac1N\\sum_{k=0}^{N-1}S_k f\\rightrightarrows f",
+    "sources": [
+      "E. M. Stein & R. Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "noether-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Noether’s Theorem",
+      "zh": "诺特定理",
+      "ja": "ネーターの定理"
+    },
+    "description": {
+      "en": "For a smooth Lagrangian invariant under a one-parameter group of configuration transformations with generator X, the associated momentum is conserved along Euler–Lagrange trajectories.",
+      "zh": "光滑拉格朗日量若在生成元为 X 的单参数位形变换群下不变，则相应动量沿欧拉–拉格朗日方程的解守恒。",
+      "ja": "滑らかなラグランジアンが生成元 X の一径数配位変換群で不変なら、対応する運動量はオイラー・ラグランジュ方程式の解に沿って保存される。"
+    },
+    "aliases": [],
+    "fields": [
+      "physics",
+      "dynamics"
+    ],
+    "year": 1918,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\frac d{dt}\\left(\\partial_{\\dot q}L\\cdot X(q)\\right)=0",
+    "sources": [
+      "V. I. Arnold, Mathematical Methods of Classical Mechanics",
+      "https://webhomes.maths.ed.ac.uk/~tadamo/files/CMMLect.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-lagrange",
+    "type": "theorem",
+    "name": {
+      "en": "Euler–Lagrange Equation",
+      "zh": "欧拉–拉格朗日方程",
+      "ja": "オイラー・ラグランジュ方程式"
+    },
+    "description": {
+      "en": "A smooth path stationary for the integral of a smooth Lagrangian under all fixed-endpoint variations satisfies this differential equation.",
+      "zh": "光滑路径若使光滑拉格朗日量的积分对所有固定端点变分取驻值，则满足此微分方程。",
+      "ja": "滑らかなラグランジアンの積分を端点固定の全変分に対して停留させる滑らかな経路はこの微分方程式を満たす。"
+    },
+    "aliases": [],
+    "fields": [
+      "physics",
+      "analysis"
+    ],
+    "year": 1755,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\frac d{dt}\\partial_{\\dot q}L=\\partial_qL",
+    "sources": [
+      "V. I. Arnold, Mathematical Methods of Classical Mechanics",
+      "https://webhomes.maths.ed.ac.uk/~tadamo/files/CMMLect.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "liouville-flow",
+    "type": "theorem",
+    "name": {
+      "en": "Liouville’s Theorem on Hamiltonian Flow",
+      "zh": "哈密顿流的刘维尔定理",
+      "ja": "ハミルトン流のリウヴィルの定理"
+    },
+    "description": {
+      "en": "The flow of a smooth Hamiltonian on a symplectic 2n-manifold preserves the symplectic volume form wherever defined.",
+      "zh": "在 2n 维辛流形上，光滑哈密顿量的流在定义处保持辛体积形式。",
+      "ja": "2n 次元シンプレクティック多様体で滑らかなハミルトニアンの流れは、定義される範囲でシンプレクティック体積を保つ。"
+    },
+    "aliases": [],
+    "fields": [
+      "physics",
+      "dynamics"
+    ],
+    "year": 1838,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\Phi_t^*(\\omega^n)=\\omega^n",
+    "sources": [
+      "V. I. Arnold, Mathematical Methods of Classical Mechanics"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "picard-lindelof",
+    "type": "theorem",
+    "name": {
+      "en": "Picard–Lindelöf Theorem",
+      "zh": "皮卡–林德勒夫定理",
+      "ja": "ピカール・リンデレフの定理"
+    },
+    "description": {
+      "en": "If f is continuous and locally Lipschitz in y uniformly near the initial data, the initial value problem has a unique local solution.",
+      "zh": "若 f 连续，且在初值附近对 y 满足一致的局部利普希茨条件，则初值问题有唯一局部解。",
+      "ja": "初期値の近傍で f が連続で y について一様な局所リプシッツ条件を満たせば、初期値問題の局所解は一意に存在する。"
+    },
+    "aliases": [
+      "Cauchy–Lipschitz theorem"
+    ],
+    "fields": [
+      "dynamics",
+      "pde"
+    ],
+    "year": 1894,
+    "approximate": true,
+    "importance": 8,
+    "formula": "y'=f(t,y),\\qquad y(t_0)=y_0",
+    "sources": [
+      "G. Teschl, Ordinary Differential Equations and Dynamical Systems"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "gronwall",
+    "type": "theorem",
+    "name": {
+      "en": "Grönwall’s Inequality",
+      "zh": "格朗沃尔不等式",
+      "ja": "グロンウォールの不等式"
+    },
+    "description": {
+      "en": "This integral bound holds for continuous nonnegative u on [0,T] and nonnegative constants a,b.",
+      "zh": "若 u 在 [0,T] 上连续非负，a、b 为非负常数，则左侧积分不等式蕴含右侧指数界。",
+      "ja": "区間 [0,T] で連続非負の u と非負定数 a、b に対し、積分不等式から右の指数評価が従う。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "dynamics"
+    ],
+    "year": 1919,
+    "approximate": true,
+    "importance": 6,
+    "formula": "u(t)\\le a+b\\int_0^t u(s)\\,ds\\implies u(t)\\le ae^{bt}",
+    "sources": [
+      "G. Teschl, Ordinary Differential Equations and Dynamical Systems"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "mean-harmonic",
+    "type": "theorem",
+    "name": {
+      "en": "Mean Value Property of Harmonic Functions",
+      "zh": "调和函数平均值定理",
+      "ja": "調和関数の平均値定理"
+    },
+    "description": {
+      "en": "For a harmonic function on an open set, its value at the center of each closed ball contained there equals its average over the ball.",
+      "zh": "开集上的调和函数在其中每个闭球球心的值等于它在该球上的平均值。",
+      "ja": "開集合の調和関数の値は、その中に含まれる各閉球の中心で球上の平均値に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "analysis"
+    ],
+    "year": 1810,
+    "approximate": true,
+    "importance": 8,
+    "formula": "u(x)=\\frac1{\\operatorname{vol}(B)}\\int_B u(y)\\,dy",
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "maximum-harmonic",
+    "type": "theorem",
+    "name": {
+      "en": "Maximum Principle for Harmonic Functions",
+      "zh": "调和函数极大值原理",
+      "ja": "調和関数の最大値原理"
+    },
+    "description": {
+      "en": "A harmonic function on a bounded domain continuous on the closure attains its maximum on the boundary. An interior maximum forces constancy.",
+      "zh": "有界区域上的调和函数若在闭包上连续，则在边界达到最大值。若在内点达到最大值，则恒为常数。",
+      "ja": "有界領域で調和かつ閉包で連続な関数は境界で最大値を取る。内点で最大値を取れば定数である。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "analysis"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\max_{\\overline\\Omega}u=\\max_{\\partial\\Omega}u",
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "heat-kernel",
+    "type": "theorem",
+    "name": {
+      "en": "Heat Kernel Representation",
+      "zh": "热核表示公式",
+      "ja": "熱核による表示公式"
+    },
+    "description": {
+      "en": "For bounded continuous initial data g on Euclidean n-space, this Gaussian convolution solves the heat equation with unit diffusivity for t positive and tends to g as t decreases to zero.",
+      "zh": "给定欧氏 n 维空间上有界连续初值 g，此高斯卷积在正时间满足扩散系数为一的热方程，时间趋于零时逐点趋于 g。",
+      "ja": "n 次元ユークリッド空間の有界連続な初期値 g に対し、このガウス畳み込みは正の時刻で拡散係数 1 の熱方程式を解き、時刻を零に近づけると g に各点収束する。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1822,
+    "approximate": true,
+    "importance": 8,
+    "formula": "u(x,t)=(4\\pi t)^{-n/2}\\int_{\\mathbb R^n}e^{-\\lVert x-y\\rVert^2/(4t)}g(y)\\,dy",
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "dalembert-wave",
+    "type": "theorem",
+    "name": {
+      "en": "d’Alembert’s Formula",
+      "zh": "达朗贝尔公式",
+      "ja": "ダランベールの公式"
+    },
+    "description": {
+      "en": "For the wave equation on the line with speed one and smooth initial displacement f and velocity g, the solution splits into waves traveling in opposite directions.",
+      "zh": "直线上的单位波速波动方程若初位移 f 与初速度 g 光滑，则解由沿相反方向传播的两列波叠加得到。",
+      "ja": "実直線上の速さ 1 の波動方程式で、初期変位 f と初速度 g が滑らかなら、解は逆方向に進む二つの波の和で表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1747,
+    "approximate": true,
+    "importance": 6,
+    "formula": "u(x,t)=\\frac{f(x+t)+f(x-t)}2+\\frac12\\int_{x-t}^{x+t}g(s)\\,ds",
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "poincare-recurrence",
+    "type": "theorem",
+    "name": {
+      "en": "Poincaré Recurrence Theorem",
+      "zh": "庞加莱回归定理",
+      "ja": "ポアンカレの回帰定理"
+    },
+    "description": {
+      "en": "For a measure-preserving transformation on a finite measure space, almost every point in a measurable set returns to it infinitely often.",
+      "zh": "有限测度空间的保测变换下，可测集合内几乎每一点都无穷多次返回该集合。",
+      "ja": "有限測度空間の測度保存変換では、可測集合内のほとんどすべての点がその集合に無限回戻る。"
+    },
+    "aliases": [],
+    "fields": [
+      "dynamics",
+      "physics"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\mu\\big(A\\setminus\\limsup_nT^{-n}A\\big)=0",
+    "sources": [
+      "M. Brin & G. Stuck, Introduction to Dynamical Systems"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "birkhoff",
+    "type": "theorem",
+    "name": {
+      "en": "Birkhoff Ergodic Theorem",
+      "zh": "伯克霍夫遍历定理",
+      "ja": "バーコフのエルゴード定理"
+    },
+    "description": {
+      "en": "For an ergodic probability-preserving transformation and an integrable function, time averages converge almost everywhere to the space average.",
+      "zh": "对保持概率测度的遍历变换和可积函数，时间平均几乎处处收敛到空间平均。",
+      "ja": "確率測度を保つエルゴード変換と可積分関数について、時間平均はほとんど至る所で空間平均に収束する。"
+    },
+    "aliases": [],
+    "fields": [
+      "dynamics",
+      "probability"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\frac1n\\sum_{j=0}^{n-1}f(T^jx)\\to\\int f\\,d\\mu\\quad\\text{a.e.}",
+    "sources": [
+      "M. Brin & G. Stuck, Introduction to Dynamical Systems"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hopf-rinow",
+    "type": "theorem",
+    "name": {
+      "en": "Hopf–Rinow Theorem",
+      "zh": "霍普夫–里诺定理",
+      "ja": "ホップ・リノウの定理"
+    },
+    "description": {
+      "en": "A connected Riemannian manifold without boundary is metrically complete exactly when geodesically complete. In that case every pair of points is joined by a minimizing geodesic.",
+      "zh": "无边界连通黎曼流形的度量完备性与测地完备性等价。完备时任意两点间有最短测地线。",
+      "ja": "境界のない連結リーマン多様体で距離の完備性と測地的完備性は同値である。完備なら任意の二点が最短測地線で結ばれる。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 8,
+    "formula": "d(p,q)=\\min_{\\gamma:p\\to q}\\operatorname{Length}(\\gamma)",
+    "sources": [
+      "M. P. do Carmo, Riemannian Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "bonnet-myers",
+    "type": "theorem",
+    "name": {
+      "en": "Bonnet–Myers Theorem",
+      "zh": "博内–迈耶斯定理",
+      "ja": "ボンネ・マイヤーズの定理"
+    },
+    "description": {
+      "en": "A complete connected Riemannian n-manifold without boundary, n ≥ 2, with this Ricci lower bound for k positive is compact and has bounded diameter.",
+      "zh": "维数至少为二的完备连通无边界黎曼流形，若里奇曲率满足所示正下界，则流形紧致且直径有界。",
+      "ja": "次元 2 以上の境界のない完備連結リーマン多様体でリッチ曲率がこの正の下界を満たせば、コンパクトで直径は有界である。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1941,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\operatorname{Ric}\\ge(n-1)k g\\implies\\operatorname{diam}M\\le\\pi/\\sqrt{k}",
+    "sources": [
+      "M. P. do Carmo, Riemannian Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cartan-hadamard",
+    "type": "theorem",
+    "name": {
+      "en": "Cartan–Hadamard Theorem",
+      "zh": "嘉当–阿达马定理",
+      "ja": "カルタン・アダマールの定理"
+    },
+    "description": {
+      "en": "On a complete simply connected Riemannian manifold without boundary of nonpositive sectional curvature, each exponential map is a diffeomorphism.",
+      "zh": "截面曲率非正的完备单连通无边界黎曼流形上，每点的指数映射都是微分同胚。",
+      "ja": "断面曲率が非正の境界のない完備単連結リーマン多様体では、各点の指数写像が微分同相である。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1928,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\exp_p:T_pM\\xrightarrow{\\sim}M",
+    "sources": [
+      "M. P. do Carmo, Riemannian Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-polyhedron",
+    "type": "theorem",
+    "name": {
+      "en": "Euler’s Polyhedron Formula",
+      "zh": "欧拉多面体公式",
+      "ja": "オイラーの多面体公式"
+    },
+    "description": {
+      "en": "For a convex three-dimensional polyhedron with nonempty bounded interior, vertices minus edges plus faces equals two.",
+      "zh": "有界三维凸多面体的顶点数减去边数再加面数等于二。",
+      "ja": "有界な三次元凸多面体の頂点数から辺数を引き面数を加えると 2 になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "geometry",
+      "topology"
+    ],
+    "year": 1750,
+    "approximate": true,
+    "importance": 8,
+    "formula": "V-E+F=2",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-poincare",
+    "type": "theorem",
+    "name": {
+      "en": "Euler–Poincaré Formula",
+      "zh": "欧拉–庞加莱公式",
+      "ja": "オイラー・ポアンカレの公式"
+    },
+    "description": {
+      "en": "For a finite CW complex the alternating sum of numbers of cells equals the alternating sum of Betti numbers.",
+      "zh": "有限 CW 复形各维胞腔个数的交错和等于贝蒂数的交错和。",
+      "ja": "有限 CW 複体で各次元の胞体数の交代和はベッチ数の交代和に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sum_i(-1)^ic_i=\\sum_i(-1)^i\\dim H_i(X;\\mathbb Q)",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "poincare-duality",
+    "type": "theorem",
+    "name": {
+      "en": "Poincaré Duality",
+      "zh": "庞加莱对偶定理",
+      "ja": "ポアンカレ双対定理"
+    },
+    "description": {
+      "en": "On a closed oriented n-manifold, cap product with the fundamental class identifies integral cohomology with homology in complementary degrees.",
+      "zh": "闭定向 n 维流形上，与基本类作帽积给出整系数上同调与互补次数同调的同构。",
+      "ja": "閉じた向き付けられた n 次元多様体では、基本類とのキャップ積が整数係数コホモロジーと相補次数のホモロジーの同型を与える。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 8,
+    "formula": "H^k(M;\\mathbb Z)\\cong H_{n-k}(M;\\mathbb Z)",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hurewicz",
+    "type": "theorem",
+    "name": {
+      "en": "Hurewicz Theorem",
+      "zh": "胡列维茨定理",
+      "ja": "フレヴィッツの定理"
+    },
+    "description": {
+      "en": "For n ≥ 2 and an (n−1)-connected CW complex, the Hurewicz map in degree n is an isomorphism.",
+      "zh": "若 n ≥ 2 且 CW 复形为 n−1 连通，则 n 次胡列维茨映射为同构。",
+      "ja": "n ≥ 2 で CW 複体が n−1 連結なら、n 次のフレヴィッツ写像は同型である。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1935,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\pi_n(X)\\cong H_n(X;\\mathbb Z)",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "van-kampen",
+    "type": "theorem",
+    "name": {
+      "en": "Seifert–van Kampen Theorem",
+      "zh": "塞弗特–范坎彭定理",
+      "ja": "ザイフェルト・ファンカンペンの定理"
+    },
+    "description": {
+      "en": "If path-connected open sets U and V have nonempty path-connected intersection, the fundamental group of their union is the pushout over the intersection, using a common basepoint.",
+      "zh": "若道路连通开集 U、V 的交非空且道路连通，在交中取公共基点，则并集的基本群是相应群图表的推出。",
+      "ja": "弧状連結な開集合 U、V の共通部分が空でなく弧状連結なら、そこで共通の基点を取ると和集合の基本群は対応する群の押し出しになる。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1933,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\pi_1(U\\cup V)\\cong\\pi_1(U)*_{\\pi_1(U\\cap V)}\\pi_1(V)",
+    "sources": [
+      "A. Hatcher, Algebraic Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "borsuk-ulam",
+    "type": "theorem",
+    "name": {
+      "en": "Borsuk–Ulam Theorem",
+      "zh": "博尔苏克–乌拉姆定理",
+      "ja": "ボルスク・ウラムの定理"
+    },
+    "description": {
+      "en": "A continuous map from the n-sphere to Euclidean n-space identifies at least one pair of antipodal points.",
+      "zh": "从 n 维球面到 n 维欧氏空间的连续映射必将至少一对对径点映到同一点。",
+      "ja": "n 次元球面から n 次元ユークリッド空間への連続写像は、少なくとも一組の対蹠点を同じ点に移す。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1933,
+    "approximate": true,
+    "importance": 6,
+    "formula": "f\\in C(S^n,\\mathbb R^n)\\implies\\exists x,\\ f(x)=f(-x)",
+    "sources": [
+      "https://math.mit.edu/~hrm/papers/notes-905.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "jordan-curve",
+    "type": "theorem",
+    "name": {
+      "en": "Jordan Curve Theorem",
+      "zh": "若尔当曲线定理",
+      "ja": "ジョルダン曲線定理"
+    },
+    "description": {
+      "en": "A simple closed plane curve separates its complement into one bounded and one unbounded connected component. Both have that curve as boundary.",
+      "zh": "平面简单闭曲线的补集有两个连通分支，一个有界，一个无界，二者边界都是该曲线。",
+      "ja": "平面の単純閉曲線の補集合には有界な連結成分と非有界な連結成分が一つずつあり、どちらの境界もその曲線になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "geometry"
+    ],
+    "year": 1887,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\#\\pi_0(\\mathbb R^2\\setminus C)=2",
+    "sources": [
+      "J. R. Munkres, Topology"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "radon-convex",
+    "type": "theorem",
+    "name": {
+      "en": "Radon’s Theorem",
+      "zh": "拉东凸性定理",
+      "ja": "ラドンの定理"
+    },
+    "description": {
+      "en": "Any d+2 points in Euclidean d-space can be partitioned into two disjoint groups whose convex hulls intersect.",
+      "zh": "欧氏 d 维空间中任意 d+2 个点可分成两个不交的组，使两组的凸包相交。",
+      "ja": "d 次元ユークリッド空間の任意の d+2 点は、凸包が交わる二つの組に分割できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry",
+      "combinatorics"
+    ],
+    "year": 1921,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\operatorname{conv}A\\cap\\operatorname{conv}B\\ne\\varnothing",
+    "sources": [
+      "J. Matoušek, Lectures on Discrete Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "separation",
+    "type": "theorem",
+    "name": {
+      "en": "Strict Separation Theorem",
+      "zh": "严格分离定理",
+      "ja": "強分離定理"
+    },
+    "description": {
+      "en": "Two disjoint nonempty compact convex sets in finite-dimensional Euclidean space can be strictly separated by a hyperplane.",
+      "zh": "有限维欧氏空间中两个非空、不交的紧凸集可用超平面严格分离。",
+      "ja": "有限次元ユークリッド空間の二つの空でない互いに素なコンパクト凸集合は超平面で厳密に分離できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\max_{x\\in A}u\\cdot x<\\min_{y\\in B}u\\cdot y",
+    "sources": [
+      "R. Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "support-reconstruction",
+    "type": "theorem",
+    "name": {
+      "en": "Reconstruction from Support Functions",
+      "zh": "支撑函数重构定理",
+      "ja": "支持関数による再構成"
+    },
+    "description": {
+      "en": "A nonempty compact convex set in Euclidean space is the intersection of its supporting closed half-spaces.",
+      "zh": "欧氏空间中非空紧凸集是其全部支撑闭半空间的交。",
+      "ja": "ユークリッド空間の空でないコンパクト凸集合はすべての支持閉半空間の共通部分である。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "K=\\bigcap_{u\\in S^{n-1}}\\{x:\\langle x,u\\rangle\\le h_K(u)\\}",
+    "sources": [
+      "R. Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "bayes-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Bayes’ Theorem",
+      "zh": "贝叶斯定理",
+      "ja": "ベイズの定理"
+    },
+    "description": {
+      "en": "For events of positive probability, reversing the conditioning multiplies the likelihood by the prior and divides by the evidence probability.",
+      "zh": "两事件概率均为正时，后验概率等于似然与先验概率之积除以证据的概率。",
+      "ja": "両事象の確率が正なら、事後確率は尤度と事前確率の積を観測事象の確率で割った値である。"
+    },
+    "aliases": [
+      "贝叶斯公式"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1763,
+    "approximate": true,
+    "importance": 8,
+    "formula": "P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)}",
+    "sources": [
+      "G. Casella & R. L. Berger, Statistical Inference"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "markov-inequality",
+    "type": "theorem",
+    "name": {
+      "en": "Markov’s Inequality",
+      "zh": "马尔可夫不等式",
+      "ja": "マルコフの不等式"
+    },
+    "description": {
+      "en": "For a nonnegative integrable random variable, its mean bounds the probability of reaching a positive threshold.",
+      "zh": "非负可积随机变量达到正阈值的概率不超过其均值除以该阈值。",
+      "ja": "非負可積分な確率変数が正の閾値以上になる確率は、期待値をその閾値で割った値以下である。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability"
+    ],
+    "year": 1884,
+    "approximate": true,
+    "importance": 6,
+    "formula": "P(X\\ge a)\\le\\frac{\\mathbb EX}a,\\quad a>0",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "chebyshev-inequality",
+    "type": "theorem",
+    "name": {
+      "en": "Chebyshev’s Inequality",
+      "zh": "切比雪夫不等式",
+      "ja": "チェビシェフの不等式"
+    },
+    "description": {
+      "en": "For a random variable with finite variance and a positive threshold a, variance controls the probability of deviations from the mean.",
+      "zh": "对方差有限的随机变量和正阈值 a，偏离均值至少 a 的概率不超过方差除以 a 的平方。",
+      "ja": "有限分散の確率変数について、平均からのずれが正の値 a 以上となる確率は分散を a の二乗で割った値以下である。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1867,
+    "approximate": true,
+    "importance": 6,
+    "formula": "P(\\lvert X-\\mathbb EX\\rvert\\ge a)\\le\\frac{\\operatorname{Var}(X)}{a^2}",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "jensen",
+    "type": "theorem",
+    "name": {
+      "en": "Jensen’s Inequality",
+      "zh": "詹森不等式",
+      "ja": "イェンセンの不等式"
+    },
+    "description": {
+      "en": "For a convex real function φ and a real random variable X, applying φ after averaging gives the smaller or equal value when both terms are finite.",
+      "zh": "实凸函数 φ 作用于实随机变量 X 时，若两项期望存在且有限，先取期望再作用 φ 所得值较小或相等。",
+      "ja": "実凸関数 φ と実確率変数 X に対し、両期待値が有限なら、先に平均してから φ を作用させた値は逆順の値以下になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "convex-geometry"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\varphi(\\mathbb EX)\\le\\mathbb E[\\varphi(X)]",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "borel-cantelli",
+    "type": "theorem",
+    "name": {
+      "en": "First Borel–Cantelli Lemma",
+      "zh": "第一博雷尔–康泰利引理",
+      "ja": "ボレル・カンテリの第一補題"
+    },
+    "description": {
+      "en": "If the sum of event probabilities is finite, almost surely only finitely many events occur. Independence is unnecessary.",
+      "zh": "若事件概率之和有限，则几乎必然只有有限个事件发生，无需独立性。",
+      "ja": "事象列の確率の和が有限なら、ほとんど確実に有限個しか起きない。独立性は不要である。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability"
+    ],
+    "year": 1909,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sum_nP(A_n)<\\infty\\implies P(\\limsup_n A_n)=0",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "strong-law",
+    "type": "theorem",
+    "name": {
+      "en": "Strong Law of Large Numbers",
+      "zh": "强大数定律",
+      "ja": "大数の強法則"
+    },
+    "description": {
+      "en": "The sample mean of independent identically distributed integrable real random variables converges almost surely to their common mean.",
+      "zh": "独立同分布且可积的实随机变量的样本均值几乎必然收敛到共同均值。",
+      "ja": "独立同分布の可積分な実確率変数の標本平均は共通の期待値にほとんど確実に収束する。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\bar X_n\\xrightarrow{\\mathrm{a.s.}}\\mathbb E X_1",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "optional-stopping",
+    "type": "theorem",
+    "name": {
+      "en": "Optional Stopping Theorem",
+      "zh": "可选停时定理",
+      "ja": "任意停止定理"
+    },
+    "description": {
+      "en": "For a discrete-time martingale and a bounded stopping time for its filtration, stopping preserves the expectation.",
+      "zh": "离散时间鞅在相应滤过的有界停时停止时，期望保持不变。",
+      "ja": "離散時間マルチンゲールを対応するフィルトレーションの有界な停止時刻で止めても期待値は変わらない。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability"
+    ],
+    "year": 1953,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\mathbb E M_\\tau=\\mathbb E M_0",
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "fisher-information-bound",
+    "type": "theorem",
+    "name": {
+      "en": "Cramér–Rao Bound",
+      "zh": "克拉美–罗下界",
+      "ja": "クラメール・ラオの下限"
+    },
+    "description": {
+      "en": "For an unbiased estimator of a scalar parameter with finite variance, fixed support, positive differentiable densities, valid differentiation under the integrals of 1 and T, and finite positive Fisher information, variance is at least the reciprocal information.",
+      "zh": "标量参数的无偏估计量若方差有限，密度在固定支撑上为正且可微，常数一和估计量的期望均可在积分号下求导，费舍尔信息有限且为正，则方差至少是信息的倒数。",
+      "ja": "スカラー母数の不偏推定量の分散が有限で、共通台上の密度が正かつ微分可能であり、1 と推定量の期待値で積分内微分が可能とする。フィッシャー情報量が有限で正なら分散はその逆数以上である。"
+    },
+    "aliases": [
+      "Cramer Rao inequality"
+    ],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1945,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\operatorname{Var}_\\theta(T)\\ge\\frac1{I(\\theta)}",
+    "sources": [
+      "G. Casella & R. L. Berger, Statistical Inference"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "neyman-pearson",
+    "type": "theorem",
+    "name": {
+      "en": "Neyman–Pearson Lemma",
+      "zh": "奈曼–皮尔逊引理",
+      "ja": "ネイマン・ピアソンの補題"
+    },
+    "description": {
+      "en": "For two simple hypotheses with densities, rejecting above this likelihood threshold, accepting below and randomizing on ties to obtain size α maximizes power at level α.",
+      "zh": "检验两个有密度的简单假设时，阈值以上拒绝、以下接受、相等时随机化以使第一类错误概率为 α 的似然比检验，在水平 α 下功效最大。",
+      "ja": "密度を持つ二つの単純仮説では、閾値を超えれば棄却し、下回れば受容し、等号で無作為化してサイズ α にした尤度比検定が水準 α で最強力となる。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1933,
+    "approximate": true,
+    "importance": 6,
+    "formula": "f_1(x)>k f_0(x)\\ \\Rightarrow\\ \\varphi(x)=1",
+    "sources": [
+      "G. Casella & R. L. Berger, Statistical Inference"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "gauss-markov",
+    "type": "theorem",
+    "name": {
+      "en": "Gauss–Markov Theorem",
+      "zh": "高斯–马尔可夫定理",
+      "ja": "ガウス・マルコフの定理"
+    },
+    "description": {
+      "en": "In a linear model with fixed full-column-rank design and uncorrelated equal-variance zero-mean errors, ordinary least squares minimizes covariance among linear unbiased estimators in the positive semidefinite order.",
+      "zh": "固定设计矩阵列满秩，误差零均值、同方差且不相关时，线性模型的普通最小二乘估计在线性无偏估计中按半正定序有最小协方差矩阵。",
+      "ja": "列フルランクの固定計画行列と平均零、等分散、無相関の誤差を持つ線形モデルで、通常の最小二乗推定量は線形不偏推定量の中で共分散行列を半正定値順序で最小にする。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1823,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\hat\\beta=(X^\\top X)^{-1}X^\\top y",
+    "sources": [
+      "A. C. Rencher & G. B. Schaalje, Linear Models in Statistics",
+      "https://www.statlect.com/fundamentals-of-statistics/Gauss-Markov-theorem"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "rao-blackwell",
+    "type": "theorem",
+    "name": {
+      "en": "Rao–Blackwell Theorem",
+      "zh": "拉奥–布莱克韦尔定理",
+      "ja": "ラオ・ブラックウェルの定理"
+    },
+    "description": {
+      "en": "Conditioning a finite-variance unbiased estimator on a sufficient statistic yields an unbiased estimator with no larger variance.",
+      "zh": "方差有限的无偏估计量关于充分统计量取条件期望，仍为无偏估计量且方差不增。",
+      "ja": "有限分散の不偏推定量を十分統計量で条件付けた期待値も不偏推定量であり、分散は増えない。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1947,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\operatorname{Var}(\\mathbb E[T\\mid S])\\le\\operatorname{Var}(T)",
+    "sources": [
+      "G. Casella & R. L. Berger, Statistical Inference"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cantor-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Cantor’s Theorem",
+      "zh": "康托尔定理",
+      "ja": "カントールの定理"
+    },
+    "description": {
+      "en": "No function from a set onto its power set exists. The power set has strictly larger cardinality.",
+      "zh": "不存在集合到其幂集的满射，幂集的基数严格更大。",
+      "ja": "集合からそのべき集合への全射は存在せず、べき集合の濃度は真に大きい。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1891,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\operatorname{card}(X)<\\operatorname{card}(\\mathcal P(X))",
+    "sources": [
+      "P. R. Halmos, Naive Set Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cantor-bernstein",
+    "type": "theorem",
+    "name": {
+      "en": "Cantor–Schröder–Bernstein Theorem",
+      "zh": "康托尔–施罗德–伯恩斯坦定理",
+      "ja": "カントール・ベルンシュタインの定理"
+    },
+    "description": {
+      "en": "If two sets admit injections in both directions, a bijection exists between them.",
+      "zh": "若两集合之间存在双向的单射，则存在双射。",
+      "ja": "二つの集合の間に両方向の単射が存在すれば、全単射が存在する。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1897,
+    "approximate": true,
+    "importance": 6,
+    "formula": "A\\hookrightarrow B,\\ B\\hookrightarrow A\\implies A\\cong B",
+    "sources": [
+      "P. R. Halmos, Naive Set Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "godel-completeness",
+    "type": "theorem",
+    "name": {
+      "en": "Gödel’s Completeness Theorem",
+      "zh": "哥德尔完全性定理",
+      "ja": "ゲーデルの完全性定理"
+    },
+    "description": {
+      "en": "In classical first-order logic every semantic consequence of a set of sentences is derivable from it in a standard first-order proof calculus.",
+      "zh": "在经典一阶逻辑中，语句集的每个语义后果均可用标准一阶演算从中形式推导出来。",
+      "ja": "古典一階論理で文の集合から意味論的に帰結する文は、標準的な一階論理の証明体系でそこから導ける。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\Gamma\\models\\varphi\\implies\\Gamma\\vdash\\varphi",
+    "sources": [
+      "H. B. Enderton, A Mathematical Introduction to Logic"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "compactness-logic",
+    "type": "theorem",
+    "name": {
+      "en": "Compactness Theorem for First-Order Logic",
+      "zh": "一阶逻辑紧致性定理",
+      "ja": "一階論理のコンパクト性定理"
+    },
+    "description": {
+      "en": "A set of first-order sentences has a model exactly when every finite subset does.",
+      "zh": "一阶语句集有模型，当且仅当其每个有限子集均有模型。",
+      "ja": "一階論理の文の集合がモデルを持つことと、そのすべての有限部分集合がモデルを持つことは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\exists M\\models\\Gamma\\iff\\forall\\Delta\\subseteq_{\\rm fin}\\Gamma\\ \\exists N\\models\\Delta",
+    "sources": [
+      "H. B. Enderton, A Mathematical Introduction to Logic"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "godel-incompleteness",
+    "type": "theorem",
+    "name": {
+      "en": "Gödel’s First Incompleteness Theorem",
+      "zh": "哥德尔第一不完全性定理",
+      "ja": "ゲーデルの第一不完全性定理"
+    },
+    "description": {
+      "en": "In Rosser’s strengthened form, every consistent effectively axiomatized extension of Peano arithmetic has a sentence that it can neither prove nor refute.",
+      "zh": "按罗瑟加强后的表述，皮亚诺算术的每个相容且可有效公理化的扩张中，都有既不能证明也不能否证的语句。",
+      "ja": "ロッサーによる強化版では、ペアノ算術を拡張する無矛盾で有効に公理化された理論には証明も反証もできない文が存在する。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 9,
+    "formula": "\\exists\\varphi:\\ T\\nvdash\\varphi\\ \\land\\ T\\nvdash\\neg\\varphi",
+    "sources": [
+      "https://plato.stanford.edu/entries/goedel-incompleteness/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "halting",
+    "type": "theorem",
+    "name": {
+      "en": "Undecidability of the Halting Problem",
+      "zh": "停机问题不可判定性",
+      "ja": "停止問題の決定不能性"
+    },
+    "description": {
+      "en": "No algorithm always terminates and correctly decides whether an arbitrary Turing machine halts on a given input.",
+      "zh": "不存在总能终止且正确判定任意图灵机在指定输入上是否停机的算法。",
+      "ja": "任意のチューリング機械が与えられた入力で停止するかを、常に停止して正しく判定するアルゴリズムは存在しない。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic",
+      "computation"
+    ],
+    "year": 1936,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\mathrm{HALT}=\\{\\langle M,w\\rangle:M(w)\\downarrow\\}",
+    "sources": [
+      "M. Sipser, Introduction to the Theory of Computation"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cook-levin",
+    "type": "theorem",
+    "name": {
+      "en": "Cook–Levin Theorem",
+      "zh": "库克–列文定理",
+      "ja": "クック・レビンの定理"
+    },
+    "description": {
+      "en": "Boolean satisfiability is NP-complete. Every problem in NP admits a polynomial-time many-one reduction to it.",
+      "zh": "布尔可满足性是 NP 完全问题，每个 NP 问题都可在多项式时间内多对一归约到它。",
+      "ja": "ブール充足可能性問題は NP 完全であり、NP の全問題が多項式時間でこの問題に多対一帰着できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "logic"
+    ],
+    "year": 1971,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\mathrm{SAT}\\in\\mathrm{NP},\\quad L\\in\\mathrm{NP}\\implies L\\le_p\\mathrm{SAT}",
+    "sources": [
+      "M. Sipser, Introduction to the Theory of Computation",
+      "https://www.cs.princeton.edu/courses/archive/spr03/cs423/download/np_complete.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "binomial",
+    "type": "theorem",
+    "name": {
+      "en": "Binomial Theorem",
+      "zh": "二项式定理",
+      "ja": "二項定理"
+    },
+    "description": {
+      "en": "For a nonnegative integer power of a sum of two commuting quantities, coefficients count choices of factors.",
+      "zh": "两个可交换量之和的非负整数次幂展开时，系数给出选取因子的方式数。",
+      "ja": "可換な二つの量の和の非負整数乗を展開すると、各係数は因子の選び方の数を表す。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics",
+      "algebra"
+    ],
+    "year": 1200,
+    "approximate": true,
+    "importance": 6,
+    "formula": "(x+y)^n=\\sum_{k=0}^n\\binom nk x^ky^{n-k}",
+    "sources": [
+      "R. P. Stanley, Enumerative Combinatorics, Volume 1"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "inclusion-exclusion",
+    "type": "theorem",
+    "name": {
+      "en": "Inclusion–Exclusion Principle",
+      "zh": "容斥原理",
+      "ja": "包除原理"
+    },
+    "description": {
+      "en": "To count a union of finite sets, add single sizes, subtract pairwise intersections, add triple intersections and continue alternating.",
+      "zh": "计算有限集的并的大小时，先加各集大小，减去两两交的大小，再加三重交的大小，依此交替。",
+      "ja": "有限集合の和集合の要素数は、各集合の要素数を足し、二つの共通部分を引き、三つの共通部分を足す操作を交互に続けて得られる。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics",
+      "probability"
+    ],
+    "year": 1713,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\#\\bigcup_{i=1}^nA_i=\\sum_{\\emptyset\\ne I\\subseteq[n]}(-1)^{\\#I+1}\\#\\bigcap_{i\\in I}A_i",
+    "sources": [
+      "R. P. Stanley, Enumerative Combinatorics, Volume 1"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "pigeonhole",
+    "type": "theorem",
+    "name": {
+      "en": "Pigeonhole Principle",
+      "zh": "抽屉原理",
+      "ja": "鳩の巣原理"
+    },
+    "description": {
+      "en": "If more than n objects are placed in n boxes, at least two objects share a box.",
+      "zh": "多于 n 个物件放入 n 个抽屉，至少一个抽屉有两个以上物件。",
+      "ja": "n 個の箱に n 個を超える品物を入れると、少なくとも一つの箱に二つ以上入る。"
+    },
+    "aliases": [
+      "鸽巢原理"
+    ],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1834,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\#A>\\#B,\\ f:A\\to B\\implies\\exists i\\ne j,\\ f(i)=f(j)",
+    "sources": [
+      "J. Matoušek, Lectures on Discrete Geometry"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "euler-circuit",
+    "type": "theorem",
+    "name": {
+      "en": "Euler Circuit Criterion",
+      "zh": "欧拉回路判据",
+      "ja": "オイラー閉路の判定条件"
+    },
+    "description": {
+      "en": "A finite connected undirected graph admits a closed walk using every edge exactly once precisely when all degrees are even.",
+      "zh": "有限连通无向图有恰好经过每条边一次的闭迹，当且仅当所有顶点的度数均为偶数。",
+      "ja": "有限連結無向グラフが各辺を一度だけ通る閉じた道を持つことと、全頂点の次数が偶数であることは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1873,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\forall v,\\quad\\deg(v)\\equiv0\\pmod 2",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "handshake",
+    "type": "theorem",
+    "name": {
+      "en": "Handshaking Lemma",
+      "zh": "握手引理",
+      "ja": "握手補題"
+    },
+    "description": {
+      "en": "In a finite undirected graph each edge contributes twice to the degree sum, with a loop counted twice at its vertex.",
+      "zh": "有限无向图中每条边对度数和贡献二，自环在同一顶点计两次。",
+      "ja": "有限無向グラフでは各辺が次数の和に 2 ずつ寄与し、自己ループは同じ頂点で 2 回数える。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1736,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\sum_{v\\in V}\\deg(v)=2\\#E",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "hall-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Hall’s Marriage Theorem",
+      "zh": "霍尔婚配定理",
+      "ja": "ホールの結婚定理"
+    },
+    "description": {
+      "en": "A finite bipartite graph has a matching covering the left part L exactly when every subset of L has at least as many neighbors as members.",
+      "zh": "有限二分图存在覆盖左部 L 的匹配，当且仅当 L 的任一子集的邻点数不少于其元素数。",
+      "ja": "有限二部グラフで左側 L を覆うマッチングがあることと、L の各部分集合の近傍の大きさがその要素数以上であることは同値である。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1935,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\forall S\\subseteq L,\\quad\\#N(S)\\ge\\#S",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory",
+      "https://math.mit.edu/~goemans/18453S17/matching-notes.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "ramsey-theorem",
+    "type": "theorem",
+    "name": {
+      "en": "Finite Ramsey Theorem",
+      "zh": "有限拉姆齐定理",
+      "ja": "有限ラムゼーの定理"
+    },
+    "description": {
+      "en": "Given positive integers r,s, every sufficiently large finite simple graph has an r-clique or an independent set of size s.",
+      "zh": "给定正整数 r、s，足够大的有限简单图必有 r 阶团或大小为 s 的独立集。",
+      "ja": "正整数 r、s に対し、十分大きい有限単純グラフには大きさ r のクリークか大きさ s の独立集合がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\forall r,s\\ge1,\\quad R(r,s)<\\infty",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "cayley-tree",
+    "type": "theorem",
+    "name": {
+      "en": "Cayley’s Tree Formula",
+      "zh": "凯莱树计数公式",
+      "ja": "ケイリーの樹木公式"
+    },
+    "description": {
+      "en": "On n distinct labeled vertices the number of undirected trees is n to the power n−2.",
+      "zh": "在 n 个有不同标号的顶点上，无向树的个数为 n 的 n−2 次幂。",
+      "ja": "異なるラベルを持つ n 頂点上の無向木の個数は n の n−2 乗である。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1889,
+    "approximate": true,
+    "importance": 6,
+    "formula": "T_n=n^{n-2}\\quad(n\\ge2)",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "four-color",
+    "type": "theorem",
+    "name": {
+      "en": "Four Color Theorem",
+      "zh": "四色定理",
+      "ja": "四色定理"
+    },
+    "description": {
+      "en": "Every finite simple planar graph has a vertex coloring with at most four colors in which adjacent vertices differ. Kenneth Appel and Wolfgang Haken announced their computer-assisted proof in 1976.",
+      "zh": "有限简单平面图至多用四种颜色即可给顶点着色，使相邻顶点颜色不同。1976 年，肯尼思·阿佩尔和沃尔夫冈·哈肯宣布了计算机辅助证明。",
+      "ja": "有限単純平面グラフの頂点は、隣接頂点が異なる色となるよう高々四色で塗り分けられる。1976 年にケネス・アッペルとヴォルフガング・ハーケンが計算機を用いた証明を発表した。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics",
+      "computation"
+    ],
+    "year": 1976,
+    "approximate": true,
+    "importance": 8,
+    "formula": "\\chi(G)\\le4",
+    "sources": [
+      "B. Bollobás, Modern Graph Theory",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "eckart-young",
+    "type": "theorem",
+    "name": {
+      "en": "Eckart–Young Theorem",
+      "zh": "埃卡特–杨定理",
+      "ja": "エッカート・ヤングの定理"
+    },
+    "description": {
+      "en": "For a matrix and a nonnegative k below its rank, keeping its largest k singular values and vectors gives optimal rank-at-most-k approximation in spectral norm.",
+      "zh": "给定矩阵和小于秩的非负整数 k，截取最大的 k 个奇异值及对应奇异向量，在谱范数下得到秩至多 k 的最优逼近。",
+      "ja": "行列の階数未満の非負整数 k に対し、上位 k 個の特異値と対応する特異ベクトルを残すとスペクトルノルムで階数 k 以下の最良近似を得る。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "algebra"
+    ],
+    "year": 1936,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\min_{\\operatorname{rank}B\\le k}\\Vert A-B\\Vert_2=\\sigma_{k+1}(A)",
+    "sources": [
+      "L. N. Trefethen & D. Bau III, Numerical Linear Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "qr-decomposition",
+    "type": "theorem",
+    "name": {
+      "en": "Reduced QR Factorization",
+      "zh": "薄 QR 分解",
+      "ja": "薄い QR 分解"
+    },
+    "description": {
+      "en": "A real matrix with independent columns factors uniquely into a matrix with orthonormal columns and an upper triangular matrix with positive diagonal.",
+      "zh": "列线性无关的实矩阵唯一分解为列标准正交矩阵与对角元为正的上三角矩阵的乘积。",
+      "ja": "列が一次独立な実行列は、列が正規直交する行列と対角成分が正の上三角行列の積に一意に分解できる。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "algebra"
+    ],
+    "year": 1907,
+    "approximate": true,
+    "importance": 6,
+    "formula": "A=QR,\\quad Q^\\top Q=I",
+    "sources": [
+      "L. N. Trefethen & D. Bau III, Numerical Linear Algebra"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "newton-convergence",
+    "type": "theorem",
+    "name": {
+      "en": "Local Convergence of Newton’s Method",
+      "zh": "牛顿法局部收敛定理",
+      "ja": "ニュートン法の局所収束定理"
+    },
+    "description": {
+      "en": "For a twice continuously differentiable real function near a simple root r, Newton iteration from a sufficiently close point converges with a quadratic error bound.",
+      "zh": "实函数在单根 r 附近二阶连续可微时，从充分靠近 r 的点开始牛顿迭代将收敛且满足二次误差界。",
+      "ja": "実関数が単根 r の近傍で二階連続微分可能なら、十分近い点から始めるニュートン反復は二次の誤差評価を満たして収束する。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "analysis"
+    ],
+    "year": 1829,
+    "approximate": true,
+    "importance": 7,
+    "formula": "\\lvert x_{n+1}-r\\rvert\\le C\\lvert x_n-r\\rvert^2",
+    "sources": [
+      "R. L. Burden & J. D. Faires, Numerical Analysis",
+      "https://math.mit.edu/icg/resources/teaching/18.330/18.330-Apr29.pdf"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "interpolation",
+    "type": "theorem",
+    "name": {
+      "en": "Lagrange Interpolation Theorem",
+      "zh": "拉格朗日插值定理",
+      "ja": "ラグランジュ補間定理"
+    },
+    "description": {
+      "en": "Values at n+1 distinct real points determine a unique polynomial of degree at most n.",
+      "zh": "在 n+1 个互异实点给定的函数值唯一确定一个次数至多为 n 的多项式。",
+      "ja": "相異なる n+1 個の実数で指定した関数値は、次数 n 以下の多項式を一意に定める。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "algebra"
+    ],
+    "year": 1795,
+    "approximate": true,
+    "importance": 6,
+    "formula": "p(x)=\\sum_{j=0}^ny_j\\prod_{i\\ne j}\\frac{x-x_i}{x_j-x_i}",
+    "sources": [
+      "R. L. Burden & J. D. Faires, Numerical Analysis"
+    ],
+    "status": "established"
+  },
+  {
+    "id": "trapezoid-error",
+    "type": "theorem",
+    "name": {
+      "en": "Composite Trapezoidal Rule Error",
+      "zh": "复合梯形公式误差界",
+      "ja": "複合台形則の誤差評価"
+    },
+    "description": {
+      "en": "For a twice continuously differentiable function on [a,b], the trapezoidal integral approximation on a uniform mesh has error bounded by a constant times the squared mesh spacing.",
+      "zh": "若函数在闭区间上二阶连续可微，等距网格复合梯形求积误差不超过网格间距平方乘以一个常数。",
+      "ja": "閉区間上で二階連続微分可能な関数の等間隔の複合台形則による積分誤差は、刻み幅の二乗に定数を掛けた値以下になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "analysis"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 6,
+    "formula": "\\left\\lvert\\int_a^b f(x)\\,dx-T_h\\right\\rvert\\le\\frac{(b-a)h^2}{12}\\Vert f''\\Vert_\\infty",
+    "sources": [
+      "R. L. Burden & J. D. Faires, Numerical Analysis"
+    ],
+    "status": "established"
+  }
+]

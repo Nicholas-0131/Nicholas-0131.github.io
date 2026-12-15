@@ -1,0 +1,93 @@
+[
+  {
+    "name": {
+      "en": "From Euclid to Riemann",
+      "zh": "从欧几里得走向黎曼",
+      "ja": "ユークリッドからリーマンへ"
+    },
+    "steps": [
+      "euclid",
+      "elements",
+      "euclidean-geometry",
+      "non-euclidean-geometry",
+      "riemannian-geometry",
+      "riemann"
+    ]
+  },
+  {
+    "name": {
+      "en": "From Calculus to Differential Forms",
+      "zh": "从微积分到微分形式",
+      "ja": "微積分から微分形式へ"
+    },
+    "steps": [
+      "ftc",
+      "stokes",
+      "forms",
+      "exterior-derivative",
+      "de-rham-cohomology",
+      "de-rham-theorem"
+    ]
+  },
+  {
+    "name": {
+      "en": "From Newton to Modern Mathematical Physics",
+      "zh": "从牛顿到现代数学物理",
+      "ja": "ニュートンから現代数理物理へ"
+    },
+    "steps": [
+      "newton",
+      "principia",
+      "newtonian-mechanics",
+      "kinetic-theory",
+      "boltzmann-equation",
+      "fluid-equations",
+      "navier-stokes"
+    ]
+  },
+  {
+    "name": {
+      "en": "From Poincaré to Modern Topology",
+      "zh": "从庞加莱到现代拓扑学",
+      "ja": "ポアンカレから現代位相幾何へ"
+    },
+    "steps": [
+      "poincare",
+      "fundamental-group",
+      "poincare-conjecture",
+      "perelman",
+      "ricci-flow",
+      "hamilton"
+    ]
+  },
+  {
+    "name": {
+      "en": "From Convex Geometry to Kakeya Problems",
+      "zh": "从凸几何到挂谷问题",
+      "ja": "凸幾何から掛谷問題へ"
+    },
+    "steps": [
+      "convex-geometry",
+      "convex-body",
+      "support-function",
+      "width",
+      "convex-kakeya",
+      "s-kakeya"
+    ]
+  },
+  {
+    "name": {
+      "en": "From Probability to Modern Statistics",
+      "zh": "从概率到现代统计",
+      "ja": "確率論から現代統計へ"
+    },
+    "steps": [
+      "probability",
+      "random-variable",
+      "sample-mean",
+      "clt",
+      "normal-distribution",
+      "statistics"
+    ]
+  }
+]

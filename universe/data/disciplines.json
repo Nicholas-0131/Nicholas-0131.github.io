@@ -1,0 +1,428 @@
+[
+  {
+    "id": "geometry",
+    "type": "discipline",
+    "name": {
+      "en": "Geometry",
+      "zh": "几何学",
+      "ja": "幾何学"
+    },
+    "year": -600,
+    "importance": 10,
+    "fields": [],
+    "color": "#f6cc90",
+    "center": [
+      -0.327,
+      0.213,
+      16
+    ],
+    "description": {
+      "en": "Distance, shape and symmetry distinguish geometric spaces.",
+      "zh": "通过距离、形状与对称性研究空间。",
+      "ja": "距離・形・対称性を通じて空間を調べる。"
+    },
+    "sources": [
+      "H. S. M. Coxeter, Introduction to Geometry"
+    ]
+  },
+  {
+    "id": "topology",
+    "type": "discipline",
+    "name": {
+      "en": "Topology",
+      "zh": "拓扑学",
+      "ja": "位相幾何学"
+    },
+    "year": 1750,
+    "importance": 10,
+    "fields": [],
+    "color": "#a6ceff",
+    "center": [
+      -0.145,
+      0.322,
+      -12
+    ],
+    "description": {
+      "en": "Which properties survive continuous deformation with a continuous inverse?",
+      "zh": "哪些性质在双向连续的变形下保持不变？",
+      "ja": "連続で逆も連続な変形のもとで何が保たれるかを調べる。"
+    },
+    "sources": [
+      "J. Munkres, Topology"
+    ]
+  },
+  {
+    "id": "analysis",
+    "type": "discipline",
+    "name": {
+      "en": "Analysis",
+      "zh": "分析学",
+      "ja": "解析学"
+    },
+    "year": 1680,
+    "importance": 10,
+    "fields": [],
+    "color": "#91c5ff",
+    "center": [
+      0.29,
+      0.243,
+      12
+    ],
+    "description": {
+      "en": "Limits connect local change with global quantities such as integrals.",
+      "zh": "用极限把局部变化与积分等整体量联系起来。",
+      "ja": "極限を通して局所的な変化と積分などの大域的な量を結ぶ。"
+    },
+    "sources": [
+      "W. Rudin, Principles of Mathematical Analysis"
+    ]
+  },
+  {
+    "id": "algebra",
+    "type": "discipline",
+    "name": {
+      "en": "Algebra",
+      "zh": "代数学",
+      "ja": "代数学"
+    },
+    "year": 820,
+    "importance": 10,
+    "fields": [],
+    "color": "#ffd298",
+    "center": [
+      0.353,
+      -0.142,
+      -16
+    ],
+    "description": {
+      "en": "Operations and their laws reveal common structures behind equations.",
+      "zh": "运算及其规律揭示方程背后的共同结构。",
+      "ja": "演算とその法則から方程式に共通の構造を探る。"
+    },
+    "sources": [
+      "Dummit & Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "number-theory",
+    "type": "discipline",
+    "name": {
+      "en": "Number Theory",
+      "zh": "数论",
+      "ja": "整数論"
+    },
+    "year": -300,
+    "importance": 10,
+    "fields": [],
+    "color": "#a0caff",
+    "center": [
+      -0.272,
+      -0.223,
+      -8
+    ],
+    "description": {
+      "en": "Primes, divisibility and congruences encode the arithmetic of integers.",
+      "zh": "用素数、整除性与同余刻画整数的算术结构。",
+      "ja": "素数・整除性・合同式から整数の構造を探る。"
+    },
+    "sources": [
+      "Hardy & Wright, An Introduction to the Theory of Numbers"
+    ]
+  },
+  {
+    "id": "probability",
+    "type": "discipline",
+    "name": {
+      "en": "Probability",
+      "zh": "概率论",
+      "ja": "確率論"
+    },
+    "year": 1654,
+    "importance": 9,
+    "fields": [],
+    "color": "#92d6d4",
+    "center": [
+      0.152,
+      -0.289,
+      13
+    ],
+    "description": {
+      "en": "A measure of total mass one quantifies uncertainty.",
+      "zh": "用总质量为一的测度描述不确定性。",
+      "ja": "全質量が一の測度で不確実性を表す。"
+    },
+    "sources": [
+      "R. Durrett, Probability: Theory and Examples"
+    ]
+  },
+  {
+    "id": "statistics",
+    "type": "discipline",
+    "name": {
+      "en": "Statistics",
+      "zh": "统计学",
+      "ja": "統計学"
+    },
+    "year": 1750,
+    "importance": 6,
+    "fields": [],
+    "color": "#9edbcd",
+    "center": [
+      0.31,
+      -0.35,
+      -27
+    ],
+    "description": {
+      "en": "Use sample data to estimate unknown quantities and quantify uncertainty.",
+      "zh": "由样本估计未知量并量化不确定性。",
+      "ja": "標本から未知量を推定し、不確実性を定量化する。"
+    },
+    "sources": [
+      "Casella & Berger, Statistical Inference"
+    ]
+  },
+  {
+    "id": "physics",
+    "type": "discipline",
+    "name": {
+      "en": "Mathematical Physics",
+      "zh": "数学物理",
+      "ja": "数理物理学"
+    },
+    "year": 1687,
+    "importance": 9,
+    "fields": [],
+    "color": "#efc390",
+    "center": [
+      0.084,
+      0.337,
+      -6
+    ],
+    "description": {
+      "en": "Translate physical laws into mathematical models and study their solutions.",
+      "zh": "将物理定律写成数学模型，研究其解。",
+      "ja": "物理法則を数学モデルで表し、その解を調べる。"
+    },
+    "sources": [
+      "Courant & Hilbert, Methods of Mathematical Physics"
+    ]
+  },
+  {
+    "id": "logic",
+    "type": "discipline",
+    "name": {
+      "en": "Logic & Foundations",
+      "zh": "数学逻辑与基础",
+      "ja": "数理論理学と基礎論"
+    },
+    "year": -350,
+    "importance": 6,
+    "fields": [],
+    "color": "#c7bce9",
+    "center": [
+      -0.422,
+      -0.068,
+      -23
+    ],
+    "description": {
+      "en": "Formal languages let us study proof, truth and their limits.",
+      "zh": "用形式语言研究证明、真理及其局限。",
+      "ja": "形式言語を用いて証明と真理、その限界を調べる。"
+    },
+    "sources": [
+      "H. Enderton, A Mathematical Introduction to Logic"
+    ]
+  },
+  {
+    "id": "combinatorics",
+    "type": "discipline",
+    "name": {
+      "en": "Combinatorics",
+      "zh": "组合数学",
+      "ja": "組合せ論"
+    },
+    "year": 1150,
+    "importance": 6,
+    "fields": [],
+    "color": "#eac59a",
+    "center": [
+      -0.085,
+      -0.345,
+      9
+    ],
+    "description": {
+      "en": "Count discrete configurations and study which patterns must occur.",
+      "zh": "枚举离散构型，研究必然出现的模式。",
+      "ja": "離散的な配置を数え、必ず現れるパターンを調べる。"
+    },
+    "sources": [
+      "R. Stanley, Enumerative Combinatorics"
+    ]
+  },
+  {
+    "id": "pde",
+    "type": "discipline",
+    "name": {
+      "en": "Differential Equations",
+      "zh": "微分方程",
+      "ja": "微分方程式"
+    },
+    "year": 1670,
+    "importance": 5,
+    "fields": [],
+    "color": "#9bb3f9",
+    "center": [
+      0.416,
+      0.076,
+      -19
+    ],
+    "description": {
+      "en": "Equations constrain an unknown function through its derivatives.",
+      "zh": "用导数关系约束未知函数。",
+      "ja": "導関数の関係で未知関数を特徴づける。"
+    },
+    "sources": [
+      "L. C. Evans, Partial Differential Equations"
+    ]
+  },
+  {
+    "id": "dynamics",
+    "type": "discipline",
+    "name": {
+      "en": "Dynamical Systems",
+      "zh": "动力系统",
+      "ja": "力学系"
+    },
+    "year": 1880,
+    "importance": 5,
+    "fields": [],
+    "color": "#e4b192",
+    "center": [
+      -0.418,
+      -0.318,
+      13
+    ],
+    "description": {
+      "en": "Iteration and flow describe how a state changes over time.",
+      "zh": "通过迭代与流研究状态随时间的演化。",
+      "ja": "反復と流れを通して状態の時間変化を調べる。"
+    },
+    "sources": [
+      "S. Strogatz, Nonlinear Dynamics and Chaos"
+    ]
+  },
+  {
+    "id": "computation",
+    "type": "discipline",
+    "name": {
+      "en": "Mathematical Computation",
+      "zh": "计算数学",
+      "ja": "計算数学"
+    },
+    "year": -200,
+    "importance": 4,
+    "fields": [],
+    "color": "#87c8cd",
+    "center": [
+      -0.423,
+      0.35,
+      -27
+    ],
+    "description": {
+      "en": "Algorithms approximate solutions. Error estimates measure their reliability.",
+      "zh": "用算法逼近解，以误差估计衡量可靠性。",
+      "ja": "アルゴリズムで解を近似し、誤差評価で信頼性を測る。"
+    },
+    "sources": [
+      "Trefethen & Bau, Numerical Linear Algebra"
+    ]
+  },
+  {
+    "id": "differential-geometry",
+    "type": "discipline",
+    "name": {
+      "en": "Differential Geometry",
+      "zh": "微分几何",
+      "ja": "微分幾何学"
+    },
+    "year": 1736,
+    "importance": 8,
+    "fields": [
+      "geometry"
+    ],
+    "description": {
+      "en": "Calculus on curves, surfaces and manifolds reveals curvature.",
+      "zh": "用微积分研究曲线、曲面和流形的曲率。",
+      "ja": "曲線・曲面・多様体の曲率を微積分で調べる。"
+    },
+    "sources": [
+      "M. do Carmo, Differential Geometry of Curves and Surfaces"
+    ]
+  },
+  {
+    "id": "convex-geometry",
+    "type": "discipline",
+    "name": {
+      "en": "Convex Geometry",
+      "zh": "凸几何",
+      "ja": "凸幾何学"
+    },
+    "year": 1880,
+    "importance": 8,
+    "fields": [
+      "geometry"
+    ],
+    "description": {
+      "en": "How do projections, supporting planes and volume constrain a convex body?",
+      "zh": "投影、支撑平面和体积如何约束凸体？",
+      "ja": "射影・支持平面・体積は凸体の形をどう制約するか。"
+    },
+    "sources": [
+      "R. Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ]
+  },
+  {
+    "id": "harmonic-analysis",
+    "type": "discipline",
+    "name": {
+      "en": "Harmonic Analysis",
+      "zh": "调和分析",
+      "ja": "調和解析"
+    },
+    "year": 1822,
+    "importance": 8,
+    "fields": [
+      "analysis"
+    ],
+    "description": {
+      "en": "Decompose functions into waves and study their frequencies.",
+      "zh": "将函数分解为波，研究其频率成分。",
+      "ja": "関数を波に分解し周波数成分を調べる。"
+    },
+    "sources": [
+      "Stein & Shakarchi, Fourier Analysis"
+    ]
+  },
+  {
+    "id": "algebraic-geometry",
+    "type": "discipline",
+    "name": {
+      "en": "Algebraic Geometry",
+      "zh": "代数几何",
+      "ja": "代数幾何学"
+    },
+    "year": 1637,
+    "importance": 7,
+    "fields": [
+      "algebra"
+    ],
+    "description": {
+      "en": "Study geometric objects through polynomial equations.",
+      "zh": "通过多项式方程研究几何对象。",
+      "ja": "多項式の方程式を通じて幾何学的対象を調べる。"
+    },
+    "sources": [
+      "R. Hartshorne, Algebraic Geometry"
+    ]
+  }
+]

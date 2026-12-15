@@ -1,0 +1,890 @@
+[
+  {
+    "id": "riemann-hypothesis",
+    "type": "conjecture",
+    "name": {
+      "en": "Riemann Hypothesis",
+      "zh": "黎曼猜想",
+      "ja": "リーマン予想"
+    },
+    "description": {
+      "en": "Every nontrivial zero of the Riemann zeta function is conjectured to lie on the line with real part one half.",
+      "zh": "猜想黎曼 ζ 函数的每一个非平凡零点都位于实部为二分之一的直线上。",
+      "ja": "リーマンゼータ関数の非自明な零点はすべて、実部が二分の一の直線上にあると予想される。"
+    },
+    "aliases": [
+      "RH",
+      "黎曼假设"
+    ],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1859,
+    "approximate": true,
+    "importance": 10,
+    "sources": [
+      "https://www.claymath.org/millennium/riemann-hypothesis/"
+    ],
+    "formula": "\\zeta(s)=0,\\ 0<\\Re s<1\\implies\\Re s=\\tfrac12",
+    "status": "open"
+  },
+  {
+    "id": "bsd",
+    "type": "conjecture",
+    "name": {
+      "en": "Birch and Swinnerton-Dyer Conjecture",
+      "zh": "伯奇与斯温纳顿–戴尔猜想",
+      "ja": "バーチ・スウィンナートン＝ダイアー予想"
+    },
+    "description": {
+      "en": "For an elliptic curve over the rationals, the rank conjecture equates the rank of the rational points to the order of vanishing of its L-function at one.",
+      "zh": "对有理数域上的椭圆曲线，秩猜想断言其有理点群的秩等于对应 L 函数在一处的零点阶数。",
+      "ja": "有理数体上の楕円曲線について、有理点群の階数と L 関数の一における零点の位数が一致するという階数予想。"
+    },
+    "aliases": [
+      "BSD",
+      "BSD猜想",
+      "Birch Swinnerton Dyer"
+    ],
+    "fields": [
+      "number-theory",
+      "algebraic-geometry"
+    ],
+    "year": 1965,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+    ],
+    "formula": "\\operatorname{rank}E(\\mathbb Q)=\\operatorname{ord}_{s=1}L(E,s)",
+    "status": "open"
+  },
+  {
+    "id": "hodge-conjecture",
+    "type": "conjecture",
+    "name": {
+      "en": "Hodge Conjecture",
+      "zh": "霍奇猜想",
+      "ja": "ホッジ予想"
+    },
+    "description": {
+      "en": "On a smooth complex projective variety, is every rational cohomology class of type (p,p) a rational linear combination of codimension-p algebraic cycle classes?",
+      "zh": "在光滑复射影簇上，任意 (p,p) 型有理上同调类是否都是余维 p 的代数循环类的有理线性组合？",
+      "ja": "滑らかな複素射影多様体上の (p,p) 型有理コホモロジー類は、余次元 p の代数的サイクルの類の有理線形結合で表せるか。"
+    },
+    "aliases": [
+      "Hodge猜想"
+    ],
+    "fields": [
+      "algebraic-geometry",
+      "topology"
+    ],
+    "year": 1950,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://www.claymath.org/millennium/hodge-conjecture/"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "navier-stokes",
+    "type": "problem",
+    "name": {
+      "en": "Navier–Stokes Existence and Smoothness",
+      "zh": "纳维–斯托克斯方程的存在性与光滑性",
+      "ja": "ナビエ・ストークス方程式の解の存在と滑らかさ"
+    },
+    "description": {
+      "en": "In the unforced whole-space case, do smooth rapidly decaying divergence-free initial velocities in three dimensions always yield global smooth finite-energy solutions for positive viscosity?",
+      "zh": "在三维全空间无外力、黏性为正的情形，光滑、快速衰减、无散的初速度是否总能产生全局光滑的有限能量解？",
+      "ja": "三次元全空間で外力がなく粘性が正のとき、滑らかで急減少する発散零の初速度から常に有限エネルギーの時間大域的な滑らかな解が得られるか。"
+    },
+    "aliases": [
+      "NS方程",
+      "纳维斯托克斯",
+      "Navier Stokes"
+    ],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 2000,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://www.claymath.org/millennium/navier-stokes-equation/"
+    ],
+    "formula": "\\partial_t u+(u\\cdot\\nabla)u+\\nabla p=\\nu\\Delta u",
+    "status": "open"
+  },
+  {
+    "id": "yang-mills",
+    "type": "problem",
+    "name": {
+      "en": "Yang–Mills Existence and Mass Gap",
+      "zh": "杨–米尔斯理论的存在性与质量间隙",
+      "ja": "ヤン・ミルズ理論の存在と質量ギャップ"
+    },
+    "description": {
+      "en": "For each compact simple gauge group, construct a nontrivial quantum Yang–Mills theory on four-dimensional Euclidean space satisfying the required axioms and prove a positive mass gap.",
+      "zh": "对每个紧单规范群，在四维欧氏空间上构造满足所要求公理的非平凡量子杨–米尔斯理论，并证明质量间隙为正。",
+      "ja": "任意のコンパクト単純ゲージ群について、四次元ユークリッド空間上で所定の公理を満たす非自明な量子ヤン・ミルズ理論を構成し、正の質量ギャップを示せるか。"
+    },
+    "aliases": [
+      "杨米尔斯",
+      "质量缺口",
+      "Yang Mills"
+    ],
+    "fields": [
+      "physics",
+      "differential-geometry"
+    ],
+    "year": 2000,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "p-vs-np",
+    "type": "problem",
+    "name": {
+      "en": "P versus NP",
+      "zh": "P 与 NP 问题",
+      "ja": "P 対 NP 問題"
+    },
+    "description": {
+      "en": "Does every decision problem whose yes-instances admit polynomial-size certificates verifiable in polynomial time also admit a deterministic polynomial-time algorithm?",
+      "zh": "若判定问题的每个肯定实例都有能在多项式时间内验证的多项式长度证书，是否存在确定性多项式时间算法求解该问题？",
+      "ja": "肯定例に多項式長の証明書があり多項式時間で検証できる判定問題は、すべて決定性多項式時間で解けるか。"
+    },
+    "aliases": [
+      "P vs NP",
+      "P=NP",
+      "P与NP"
+    ],
+    "fields": [
+      "computation",
+      "logic"
+    ],
+    "year": 1971,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://www.claymath.org/millennium/p-vs-np/"
+    ],
+    "formula": "\\mathsf P\\stackrel{?}{=}\\mathsf{NP}",
+    "status": "open"
+  },
+  {
+    "id": "collatz",
+    "type": "conjecture",
+    "name": {
+      "en": "Collatz Conjecture",
+      "zh": "考拉兹猜想",
+      "ja": "コラッツ予想"
+    },
+    "description": {
+      "en": "Start with any positive integer. Halve an even number and replace an odd number by three times itself plus one. Does the iteration always reach one?",
+      "zh": "从任一正整数出发，偶数除以二，奇数乘三加一。反复操作是否总能到达一？",
+      "ja": "正整数から始め、偶数なら二で割り、奇数なら三倍して一を加える。この反復で必ず一に到達するか。"
+    },
+    "aliases": [
+      "3n+1",
+      "3x+1",
+      "冰雹猜想",
+      "科拉茨猜想",
+      "角谷猜想"
+    ],
+    "fields": [
+      "number-theory",
+      "dynamics"
+    ],
+    "year": 1937,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://arxiv.org/abs/1909.03562"
+    ],
+    "formula": "T(n)=\\begin{cases}n/2&2\\mid n\\\\3n+1&2\\nmid n\\end{cases}",
+    "status": "open"
+  },
+  {
+    "id": "goldbach",
+    "type": "conjecture",
+    "name": {
+      "en": "Goldbach Conjecture",
+      "zh": "哥德巴赫猜想",
+      "ja": "ゴールドバッハ予想"
+    },
+    "description": {
+      "en": "Is every even integer greater than two a sum of two primes, allowing repetition?",
+      "zh": "每个大于二的偶数是否都能写成两个素数之和？允许两个素数相同。",
+      "ja": "二より大きいすべての偶数は、同じものを許して二つの素数の和で表せるか。"
+    },
+    "aliases": [
+      "强哥德巴赫猜想",
+      "binary Goldbach",
+      "strong Goldbach"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1742,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://mathworld.wolfram.com/GoldbachConjecture.html",
+      "https://mathworld.wolfram.com/LandausProblems.html"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "weak-goldbach",
+    "type": "conjecture",
+    "name": {
+      "en": "Ternary Goldbach Conjecture",
+      "zh": "弱哥德巴赫猜想",
+      "ja": "弱いゴールドバッハ予想"
+    },
+    "description": {
+      "en": "Every odd integer greater than five is a sum of three primes. Harald Helfgott gave a proof in 2013.",
+      "zh": "每个大于五的奇数都可以写成三个素数之和。哈拉尔德·赫尔弗戈特于 2013 年给出证明。",
+      "ja": "五より大きいどの奇数も三つの素数の和で表せる。ハラルド・ヘルフゴットが 2013 年に証明を与えた。"
+    },
+    "aliases": [
+      "weak Goldbach",
+      "三元哥德巴赫猜想"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1742,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/1312.7748"
+    ],
+    "status": "solved",
+    "solvedYear": 2013
+  },
+  {
+    "id": "twin-primes",
+    "type": "conjecture",
+    "name": {
+      "en": "Twin Prime Conjecture",
+      "zh": "孪生素数猜想",
+      "ja": "双子素数予想"
+    },
+    "description": {
+      "en": "Are there infinitely many pairs of primes differing by exactly two?",
+      "zh": "是否存在无穷多对相差恰好为二的素数？",
+      "ja": "差がちょうど二である素数の組は無限に存在するか。"
+    },
+    "aliases": [
+      "twin primes",
+      "孪生质数"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1849,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://mathworld.wolfram.com/TwinPrimeConjecture.html",
+      "https://mathworld.wolfram.com/LandausProblems.html"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "odd-perfect",
+    "type": "problem",
+    "name": {
+      "en": "Odd Perfect Number Problem",
+      "zh": "奇完全数问题",
+      "ja": "奇数の完全数問題"
+    },
+    "description": {
+      "en": "Does any odd positive integer equal the sum of its positive divisors strictly smaller than itself?",
+      "zh": "是否存在奇正整数，恰等于所有小于它的正因子之和？",
+      "ja": "自分自身を除く正の約数の和に等しい奇数の正整数は存在するか。"
+    },
+    "aliases": [
+      "奇完美数"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1638,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/OddPerfectNumber.html"
+    ],
+    "formula": "\\sum_{\\substack{d\\mid n\\\\0<d<n}}d=n",
+    "status": "open"
+  },
+  {
+    "id": "mersenne-primes",
+    "type": "problem",
+    "name": {
+      "en": "Infinitude of Mersenne Primes",
+      "zh": "梅森素数无穷性问题",
+      "ja": "メルセンヌ素数の無限性"
+    },
+    "description": {
+      "en": "Are there infinitely many primes one less than a power of two? A prime exponent is necessary, but by itself insufficient.",
+      "zh": "形如二的幂减一的素数是否有无穷多个？指数为素数是必要但不充分的条件。",
+      "ja": "二のべきより一小さい素数は無限にあるか。指数が素数であることは必要だが十分ではない。"
+    },
+    "aliases": [
+      "梅森质数"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1644,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/MersennePrime.html"
+    ],
+    "formula": "M_p=2^p-1",
+    "status": "open"
+  },
+  {
+    "id": "fermat-primes",
+    "type": "problem",
+    "name": {
+      "en": "Infinitude of Fermat Primes",
+      "zh": "费马素数无穷性问题",
+      "ja": "フェルマー素数の無限性"
+    },
+    "description": {
+      "en": "Are infinitely many Fermat numbers prime? The first five, indexed from zero, are prime, while the sixth is composite.",
+      "zh": "费马数中有无穷多个素数吗？从下标零开始的前五个是素数，第六个是合数。",
+      "ja": "フェルマー数のうち素数は無限にあるか。添字零から始まる最初の五個は素数で、六番目は合成数である。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1844,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/FermatPrime.html"
+    ],
+    "formula": "F_n=2^{2^n}+1,\\quad n\\ge0",
+    "status": "open"
+  },
+  {
+    "id": "legendre-primes",
+    "type": "conjecture",
+    "name": {
+      "en": "Legendre’s Conjecture",
+      "zh": "勒让德猜想",
+      "ja": "ルジャンドル予想"
+    },
+    "description": {
+      "en": "Is there always a prime strictly between the squares of two consecutive positive integers?",
+      "zh": "任意相邻两个正整数的平方之间是否必定有素数？",
+      "ja": "連続する二つの正整数の平方の間には必ず素数があるか。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1798,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/LandausProblems.html",
+      "https://arxiv.org/abs/2602.22502"
+    ],
+    "formula": "n^2<p<(n+1)^2",
+    "status": "open"
+  },
+  {
+    "id": "quadratic-primes",
+    "type": "problem",
+    "name": {
+      "en": "Primes of the Form n² + 1",
+      "zh": "平方加一素数问题",
+      "ja": "n² + 1 型の素数問題"
+    },
+    "description": {
+      "en": "Are infinitely many positive integer squares followed immediately by a prime?",
+      "zh": "是否存在无穷多个正整数，其平方加一是素数？",
+      "ja": "平方に一を加えると素数になる正整数は無限にあるか。"
+    },
+    "aliases": [
+      "Landau's fourth problem",
+      "朗道第四问题"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1760,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/LandausProblems.html"
+    ],
+    "formula": "p=n^2+1",
+    "status": "open"
+  },
+  {
+    "id": "schanuel",
+    "type": "conjecture",
+    "name": {
+      "en": "Schanuel’s Conjecture",
+      "zh": "尚纽尔猜想",
+      "ja": "シャヌエル予想"
+    },
+    "description": {
+      "en": "For n complex numbers linearly independent over the rationals, is the transcendence degree over the rationals of the field generated by the numbers and their exponentials at least n?",
+      "zh": "若 n 个复数在有理数域上线性无关，则它们和它们的指数值生成的域在有理数域上的超越次数是否至少为 n？",
+      "ja": "有理数体上で線形独立な n 個の複素数とその指数関数の値が生成する体の、有理数体上の超越次数は n 以上か。"
+    },
+    "aliases": [
+      "Schanuel猜想"
+    ],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1960,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/SchanuelsConjecture.html"
+    ],
+    "status": "open"
+  },
+  {
+    "id": "kakeya",
+    "type": "conjecture",
+    "name": {
+      "en": "Kakeya Dimension Conjecture",
+      "zh": "挂谷维数猜想",
+      "ja": "掛谷次元予想"
+    },
+    "description": {
+      "en": "Must a set containing a unit segment in every direction have full Hausdorff dimension? Davies settled the plane and Wang and Zahl proved the 3D case. An October 2026 preprint reports a proof in all dimensions. This entry counts the established low-dimensional cases separately.",
+      "zh": "每个方向都含单位线段的集合是否必有满豪斯多夫维数？戴维斯解决了平面情形，王虹与扎尔证明了三维情形。2026 年 10 月有预印本报告了全维证明，此处将已确立的低维结论单独计入。",
+      "ja": "全方向の単位線分を含む集合のハウスドルフ次元は空間の次元に等しいか。平面はデイヴィス、三次元は王虹とザールが証明した。2026 年 10 月のプレプリントが全次元での証明を報告しており、ここでは確立した低次元の結果を別に扱う。"
+    },
+    "aliases": [
+      "Kakeya problem",
+      "Kakeya猜想",
+      "Kakeya conjecture",
+      "挂谷问题",
+      "掛谷問題"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "geometry"
+    ],
+    "year": 1971,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~jhickman/Current_events_bulletin.pdf",
+      "https://epubs.siam.org/doi/full/10.1137/25M1805965",
+      "https://arxiv.org/abs/2502.17655",
+      "https://github.com/openai/math/tree/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026"
+    ],
+    "formula": "\\dim_H E\\stackrel{?}{=}n",
+    "status": "partial"
+  },
+  {
+    "id": "kakeya-3d",
+    "type": "conjecture",
+    "name": {
+      "en": "Kakeya Set Conjecture in Three Dimensions",
+      "zh": "三维挂谷集猜想",
+      "ja": "三次元の掛谷集合予想"
+    },
+    "description": {
+      "en": "A bounded set in three dimensions containing a unit segment in every direction has Hausdorff and Minkowski dimension three. Hong Wang and Joshua Zahl proved this in 2025.",
+      "zh": "王虹与约书亚·扎尔在 2025 年证明，三维欧氏空间中的每个有界挂谷集都具有三维的豪斯多夫维数与闵可夫斯基维数。",
+      "ja": "王虹とジョシュア・ザールが 2025 年に示したように、三次元ユークリッド空間の有界な掛谷集合のハウスドルフ次元もミンコフスキー次元も三である。"
+    },
+    "aliases": [
+      "3D Kakeya",
+      "Wang Zahl"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "geometry"
+    ],
+    "year": 1991,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://arxiv.org/abs/2502.17655",
+      "https://epubs.siam.org/doi/full/10.1137/25M1805965"
+    ],
+    "formula": "\\dim_H E=\\dim_M E=3",
+    "status": "solved",
+    "solvedYear": 2025
+  },
+  {
+    "id": "kakeya-maximal",
+    "type": "conjecture",
+    "name": {
+      "en": "Kakeya Maximal Function Conjecture",
+      "zh": "挂谷极大函数猜想",
+      "ja": "掛谷極大関数予想"
+    },
+    "description": {
+      "en": "Take the largest mean of the absolute value over unit tubes of radius δ in each direction. Is its Lⁿ norm bounded by the input Lⁿ norm times C(ε) δ^(−ε) for every ε>0? The planar estimate is classical. A 2026 preprint reports all dimensions.",
+      "zh": "对每个方向，取函数绝对值在半径 δ、长为一的管上平均值的上确界。其 Lⁿ 范数能否对每个 ε>0 控制在输入 Lⁿ 范数的 C(ε) δ^(−ε) 倍以内？平面情形是经典结果。2026 年有预印本报告了全维证明。",
+      "ja": "各方向で半径 δ、長さ一の管における絶対値の平均の上限を取る。任意の ε>0 で、その Lⁿ ノルムは入力の Lⁿ ノルムの C(ε) δ^(−ε) 倍以下か。平面では古典的結果であり、2026 年のプレプリントが全次元での証明を報告した。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis"
+    ],
+    "year": 1991,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://epubs.siam.org/doi/full/10.1137/25M1805965",
+      "https://github.com/openai/math/tree/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026"
+    ],
+    "formula": "\\|M_\\delta f\\|_{L^n(S^{n-1})}\\lesssim_\\varepsilon\\delta^{-\\varepsilon}\\|f\\|_{L^n(\\mathbb R^n)}",
+    "status": "partial"
+  },
+  {
+    "id": "kakeya-finite",
+    "type": "conjecture",
+    "name": {
+      "en": "Finite Field Kakeya Conjecture",
+      "zh": "有限域挂谷猜想",
+      "ja": "有限体の掛谷予想"
+    },
+    "description": {
+      "en": "In n dimensions over a field with q elements, any set containing a full line in each direction has size at least a positive dimension-dependent multiple of qⁿ. Dvir used polynomials to prove this.",
+      "zh": "在 q 元域上的 n 维空间中，每个方向都含一条完整直线的集合，其大小至少为 qⁿ 乘以只依赖于 n 的正常数。德维尔用多项式方法证明了这一结论。",
+      "ja": "q 元体上の n 次元空間で、各方向の直線を一本ずつ含む集合の大きさは qⁿ に次元だけで決まる正定数を掛けた値以上である。ドヴィルが多項式を用いて示した。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 1999,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/0803.2336"
+    ],
+    "formula": "\\#E\\ge c_n q^n",
+    "status": "solved",
+    "solvedYear": 2008
+  },
+  {
+    "id": "convex-kakeya-3d",
+    "type": "problem",
+    "name": {
+      "en": "Three-Dimensional Convex Kakeya Problem",
+      "zh": "三维凸挂谷问题",
+      "ja": "三次元の凸掛谷問題"
+    },
+    "description": {
+      "en": "Which convex body of least volume in three dimensions contains a unit segment in every direction? Equivalently, minimize volume under a minimum width of at least one.",
+      "zh": "在三维空间中，每个方向都含单位线段的凸体，何者体积最小？等价地，在最小宽度至少为一的约束下求最小体积。",
+      "ja": "三次元で全方向の単位線分を含む凸体のうち体積を最小にするのは何か。最小幅を一以上とする条件での体積最小化と同値である。"
+    },
+    "aliases": [
+      "isominwidth problem",
+      "凸Kakeya"
+    ],
+    "fields": [
+      "convex-geometry",
+      "geometry"
+    ],
+    "year": 1978,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Kenneth Falconer, The Geometry of Fractal Sets",
+      "https://link.springer.com/article/10.1007/s40598-020-00132-0"
+    ],
+    "formula": "\\inf\\{\\operatorname{vol}_3 K:\\min_{u\\in S^2}w_K(u)\\ge1\\}",
+    "status": "open"
+  },
+  {
+    "id": "bieberbach-conjecture",
+    "type": "conjecture",
+    "name": {
+      "en": "Bieberbach Conjecture",
+      "zh": "比伯巴赫猜想",
+      "ja": "ビーベルバッハ予想"
+    },
+    "description": {
+      "en": "For an injective holomorphic function on the unit disc normalized by f(0)=0 and f′(0)=1, the absolute value of the nth Taylor coefficient at zero is at most n. De Branges proved the bound.",
+      "zh": "单位圆盘上满足 f(0)=0 和 f′(0)=1 的单叶全纯函数，在零点的 n 次泰勒系数的绝对值至多为 n。德布朗热证明了此界。",
+      "ja": "単位円板で単射な正則関数が f(0)=0、f′(0)=1 を満たせば、原点における n 次のテイラー係数の絶対値は n 以下である。ド・ブランジュが証明した。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1916,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/BieberbachConjecture.html"
+    ],
+    "formula": "f(z)=z+\\sum_{n\\ge2}a_nz^n,\\quad |a_n|\\le n",
+    "status": "solved",
+    "solvedYear": 1984
+  },
+  {
+    "id": "catalan-conjecture",
+    "type": "conjecture",
+    "name": {
+      "en": "Catalan’s Conjecture",
+      "zh": "卡塔兰猜想",
+      "ja": "カタラン予想"
+    },
+    "description": {
+      "en": "Eight and nine are the only consecutive positive perfect powers greater than one with exponents at least two. Mihăilescu proved this in 2002.",
+      "zh": "在底数和指数都大于一的正整数幂中，八和九是唯一相邻的一对。米哈伊列斯库于 2002 年给出证明。",
+      "ja": "底と指数がともに一より大きい整数のべきのうち、連続するのは八と九のみである。ミハイレスクが 2002 年に証明した。"
+    },
+    "aliases": [],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1844,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://mathworld.wolfram.com/CatalansConjecture.html"
+    ],
+    "formula": "3^2-2^3=1",
+    "status": "solved",
+    "solvedYear": 2002
+  },
+  {
+    "id": "mordell-conjecture",
+    "type": "conjecture",
+    "name": {
+      "en": "Mordell Conjecture",
+      "zh": "莫德尔猜想",
+      "ja": "モーデル予想"
+    },
+    "description": {
+      "en": "A smooth projective geometrically integral curve of genus at least two over a number field has only finitely many rational points over that field. Faltings proved this in 1983.",
+      "zh": "数域上的光滑射影几何整曲线若亏格至少为二，则其在该数域上的有理点只有有限多个。法尔廷斯在 1983 年证明了这一命题。",
+      "ja": "数体上の種数二以上の滑らかな射影的幾何学的整曲線では、その数体上の有理点が有限個しかない。ファルティングスが 1983 年に証明した。"
+    },
+    "aliases": [
+      "Faltings theorem",
+      "法尔廷斯定理"
+    ],
+    "fields": [
+      "algebraic-geometry",
+      "number-theory"
+    ],
+    "year": 1922,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://mathworld.wolfram.com/MordellConjecture.html"
+    ],
+    "status": "solved",
+    "solvedYear": 1983
+  },
+  {
+    "id": "kepler-conjecture",
+    "type": "conjecture",
+    "name": {
+      "en": "Kepler Conjecture",
+      "zh": "开普勒猜想",
+      "ja": "ケプラー予想"
+    },
+    "description": {
+      "en": "In three-dimensional Euclidean space, no packing of congruent balls exceeds the density of face-centered cubic packing. Hales announced the proof in 1998, followed by formal verification.",
+      "zh": "三维欧氏空间中，全等球堆积的密度不能超过面心立方堆积。黑尔斯于 1998 年宣布证明，后来又完成了形式化验证。",
+      "ja": "三次元ユークリッド空間で合同な球の充填密度は、面心立方充填の密度を超えない。ヘイルズが 1998 年に証明を発表し、後に形式検証も行われた。"
+    },
+    "aliases": [
+      "sphere packing",
+      "球堆积"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": 1611,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://arxiv.org/abs/1501.02155"
+    ],
+    "formula": "\\delta_{\\max}=\\frac{\\pi}{\\sqrt{18}}",
+    "status": "solved",
+    "solvedYear": 1998
+  },
+  {
+    "id": "circle-squaring",
+    "type": "problem",
+    "name": {
+      "en": "Squaring the Circle",
+      "zh": "化圆为方",
+      "ja": "円積問題"
+    },
+    "description": {
+      "en": "Can an unmarked straightedge and compass construct a square of the same area as a given circle? The transcendence of π rules it out.",
+      "zh": "能否只用无刻度直尺和圆规作出与给定圆等面积的正方形？π 的超越性排除了这种可能。",
+      "ja": "目盛りのない定規とコンパスだけで、与えられた円と面積が等しい正方形を作れるか。π の超越性により不可能である。"
+    },
+    "aliases": [
+      "圆积问题"
+    ],
+    "fields": [
+      "geometry",
+      "algebra"
+    ],
+    "year": -430,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://mathworld.wolfram.com/CircleSquaring.html"
+    ],
+    "formula": "s=r\\sqrt{\\pi}",
+    "status": "solved",
+    "solvedYear": 1882
+  },
+  {
+    "id": "cube-duplication",
+    "type": "problem",
+    "name": {
+      "en": "Doubling the Cube",
+      "zh": "倍立方问题",
+      "ja": "立方体倍積問題"
+    },
+    "description": {
+      "en": "Doubling a cube’s volume would require constructing the cube root of two from a unit length, impossible with an unmarked straightedge and compass.",
+      "zh": "将单位立方体体积加倍要求作出二的立方根。用无刻度直尺和圆规无法完成。",
+      "ja": "単位立方体の体積を二倍にするには二の立方根を作図する必要がある。目盛りのない定規とコンパスだけではできない。"
+    },
+    "aliases": [
+      "Delian problem"
+    ],
+    "fields": [
+      "geometry",
+      "algebra"
+    ],
+    "year": -430,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/CubeDuplication.html"
+    ],
+    "formula": "s^3=2",
+    "status": "solved",
+    "solvedYear": 1837
+  },
+  {
+    "id": "angle-trisection",
+    "type": "problem",
+    "name": {
+      "en": "Trisecting an Angle",
+      "zh": "三等分角问题",
+      "ja": "角の三等分問題"
+    },
+    "description": {
+      "en": "Some angles admit trisection with an unmarked straightedge and compass, but a general construction is impossible. A 60° angle is a counterexample.",
+      "zh": "有些角能用无刻度直尺和圆规三等分，但不存在通用作法。60° 角就是反例。",
+      "ja": "目盛りのない定規とコンパスで三等分できる角もあるが、すべての角には適用できない。60° が反例である。"
+    },
+    "aliases": [
+      "尺规作图"
+    ],
+    "fields": [
+      "geometry",
+      "algebra"
+    ],
+    "year": -400,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "https://mathworld.wolfram.com/AngleTrisection.html"
+    ],
+    "formula": "\\cos 3x=4\\cos^3 x-3\\cos x",
+    "status": "solved",
+    "solvedYear": 1837
+  },
+  {
+    "id": "continuum-hypothesis",
+    "type": "conjecture",
+    "name": {
+      "en": "Continuum Hypothesis in ZFC",
+      "zh": "连续统假设在 ZFC 中的独立性",
+      "ja": "ZFC における連続体仮説の独立性"
+    },
+    "description": {
+      "en": "Is there a cardinal strictly between those of the integers and the reals? Gödel and Cohen established that consistent ZFC can settle neither answer.",
+      "zh": "整数集与实数集的基数之间是否还有别的基数？哥德尔与科恩的结果表明，若 ZFC 一致，则无法在其中判定这个问题。",
+      "ja": "整数全体と実数全体の濃度の間に別の濃度はあるか。ゲーデルとコーエンの結果から、ZFC が無矛盾ならばどちらの答えも証明できない。"
+    },
+    "aliases": [
+      "CH",
+      "连续统假说"
+    ],
+    "fields": [
+      "logic"
+    ],
+    "year": 1878,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Thomas Jech, Set Theory",
+      "https://mathworld.wolfram.com/ContinuumHypothesis.html"
+    ],
+    "formula": "2^{\\aleph_0}\\stackrel{?}{=}\\aleph_1",
+    "status": "solved",
+    "solvedYear": 1963
+  },
+  {
+    "id": "hilbert-tenth",
+    "type": "problem",
+    "name": {
+      "en": "Hilbert’s Tenth Problem",
+      "zh": "希尔伯特第十问题",
+      "ja": "ヒルベルトの第十問題"
+    },
+    "description": {
+      "en": "No algorithm decides for every polynomial equation with integer coefficients whether it has an integer solution. This negative answer was completed in 1970.",
+      "zh": "没有算法能对所有整系数多项式方程判定其是否有整数解。这个否定答案于 1970 年完成。",
+      "ja": "整数係数多項式方程式すべてに対して整数解の有無を判定するアルゴリズムは存在しない。否定的解決は 1970 年に完成した。"
+    },
+    "aliases": [
+      "Hilbert 10",
+      "丢番图方程"
+    ],
+    "fields": [
+      "logic",
+      "number-theory"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "https://mathworld.wolfram.com/HilbertsProblems.html",
+      "Michael Sipser, Introduction to the Theory of Computation"
+    ],
+    "status": "solved",
+    "solvedYear": 1970
+  }
+]

@@ -11,17 +11,57 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="style.css?v=20261022-purple1">
+  <link rel="stylesheet" href="universe/atlas.css">
 </head>
 <body class="home-page">
 
+  <section id="universe" aria-labelledby="atlas-title">
+    <div id="sky" tabindex="0"></div>
+    <div class="atlas-top">
+      <a class="signature" href="#homepage">
+        <svg width="39" height="39" viewBox="-22 -22 44 44" fill="none" stroke="currentColor" stroke-width=".85" aria-hidden="true">
+          <circle r="14.8"/><ellipse rx="21" ry="6.5" transform="rotate(-37)"/><circle cx="10" cy="-11" r="2" fill="currentColor"/>
+          <path d="M0 -13 Q1 -1 10 0 Q1 1 0 13 Q-1 1 -10 0 Q-1 -1 0 -13" fill="currentColor"/>
+        </svg>NICHOLAS SHU
+      </a>
+      <div class="atlas-tools">
+        <div id="toolset"></div>
+        <label class="atlas-lang">
+          <select class="lang-select" aria-label="Language">
+            <option value="zh">中文</option><option value="en">EN</option><option value="ja">日本語</option>
+          </select>
+          <svg viewBox="0 0 12 7" width="10" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor"/></svg>
+        </label>
+      </div>
+    </div>
+    <div class="atlas-heading">
+      <div class="meridian" aria-hidden="true">
+        <svg width="66" height="66" viewBox="-34 -34 68 68" fill="none" stroke="currentColor" stroke-width=".7">
+          <circle r="18"/><circle r="22" stroke-dasharray="1 4.76"/><path d="M-14-14 14 14M14-14-14 14M-33 0H33M0-33V33"/>
+          <path d="M0 -30 Q1 -1 24 0 Q1 1 0 30 Q-1 1 -24 0 Q-1 -1 0 -30" fill="currentColor"/>
+        </svg>
+      </div>
+      <h2 id="atlas-title">ATLAS MATHEMATICA</h2>
+      <p><span data-lang="en">Every theorem is a star. Every idea connects a universe.</span><span data-lang="zh">每一定理皆是星辰，每个思想连接宇宙。</span><span data-lang="ja">定理は星となり、ひらめきは宇宙をつなぐ。</span></p>
+    </div>
+    <div id="atlas-controls"></div>
+    <a class="enter-site" href="#homepage">
+      <strong><span data-lang="en">Enter Homepage</span><span data-lang="zh">进入个人主页</span><span data-lang="ja">ホームページへ</span></strong>
+      <small><span data-lang="en">Scroll down or press Space</span><span data-lang="zh">向下滚动或按空格键</span><span data-lang="ja">下にスクロール、またはスペースキー</span></small>
+      <svg width="26" height="30" viewBox="0 0 26 30" aria-hidden="true" fill="none" stroke="currentColor"><path d="M13 2v23m-8-8 8 8 8-8"/></svg>
+    </a>
+  </section>
+
+  <div id="homepage" tabindex="-1"></div>
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <a href="index.html" class="brand"><span data-lang="zh">舒屹扬</span><span data-lang="en">Nick Shu</span>
 <span data-lang="ja" lang="ja">舒屹扬</span></a>
       <div class="header-right">
         <nav class="nav" id="nav" aria-label="Primary">
+          <a href="#universe" class="back-atlas">✧ <span data-lang="en">Return to the Universe</span><span data-lang="zh">返回数学宇宙</span><span data-lang="ja">数学宇宙に戻る</span></a>
           <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span>
 <span data-lang="ja" lang="ja">プロフィール</span></a>
           <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span>
@@ -287,6 +327,7 @@
   </footer>
 
   <script src="script.js?v=20261022-refresh1"></script>
+  <script src="universe/entry.js"></script>
 </body>
 </html>
 

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "elements",
+    "type": "book",
+    "name": {
+      "en": "Euclid’s Elements",
+      "zh": "几何原本",
+      "ja": "ユークリッド原論"
+    },
+    "year": -300,
+    "fields": [
+      "geometry",
+      "number-theory"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "Book I builds plane geometry from definitions and postulates. Proposition 47 gives a proof of the right triangle identity.",
+      "zh": "第一卷从定义与公设展开平面几何，命题 47 给出勾股定理的一个证明。",
+      "ja": "第1巻は定義と公準から平面幾何を展開し、命題47で三平方の定理を証明する。"
+    },
+    "sources": [
+      "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html"
+    ]
+  },
+  {
+    "id": "nine-chapters",
+    "type": "book",
+    "name": {
+      "en": "The Nine Chapters on the Mathematical Art",
+      "zh": "九章算术",
+      "ja": "九章算術"
+    },
+    "year": 100,
+    "fields": [
+      "computation",
+      "algebra"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "A collection of problems and algorithms, including elimination for simultaneous equations. Liu Hui wrote a commentary in 263.",
+      "zh": "以问题与算法组织内容，包含解方程组的消元法。刘徽于 263 年作注。",
+      "ja": "連立方程式の消去法などを収めた問題と算法の集成。263年に劉徽が注釈を記した。"
+    },
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_overview/"
+    ]
+  },
+  {
+    "id": "principia",
+    "type": "book",
+    "name": {
+      "en": "Principia Mathematica (Newton)",
+      "zh": "自然哲学的数学原理",
+      "ja": "自然哲学の数学的諸原理"
+    },
+    "year": 1687,
+    "fields": [
+      "physics",
+      "dynamics"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "Laws of motion and universal gravitation bring planetary orbits and terrestrial motion into a common framework.",
+      "zh": "用运动定律与万有引力统一考察行星轨道和地面运动。",
+      "ja": "運動法則と万有引力で惑星軌道と地上の運動を統一的に扱う。"
+    },
+    "sources": [
+      "Isaac Newton, Philosophiae Naturalis Principia Mathematica (1687)"
+    ]
+  },
+  {
+    "id": "heat-book",
+    "type": "book",
+    "name": {
+      "en": "The Analytical Theory of Heat",
+      "zh": "热的解析理论",
+      "ja": "熱の解析的理論"
+    },
+    "year": 1822,
+    "fields": [
+      "pde",
+      "harmonic-analysis"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "Fourier used trigonometric series to describe heat diffusion and represent initial temperature profiles.",
+      "zh": "傅里叶用三角级数表示初始温度，描述热的扩散。",
+      "ja": "フーリエは三角級数で初期温度を表し、熱の拡散を記述した。"
+    },
+    "sources": [
+      "J. Fourier, Théorie analytique de la chaleur (1822)"
+    ]
+  },
+  {
+    "id": "frontier",
+    "type": "research",
+    "name": {
+      "en": "My Research Frontier",
+      "zh": "我的研究方向",
+      "ja": "私の研究テーマ"
+    },
+    "year": 2026,
+    "fields": [
+      "differential-geometry",
+      "convex-geometry",
+      "pde"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "My current interests include minimal surfaces, convex Kakeya problems and elliptic equations.",
+      "zh": "我目前关注极小曲面、凸 Kakeya 问题与椭圆型方程。",
+      "ja": "極小曲面、凸掛谷問題、楕円型方程式に関心があります。"
+    },
+    "sources": [
+      "research.html"
+    ]
+  },
+  {
+    "id": "s-kakeya",
+    "type": "research",
+    "name": {
+      "en": "Convex S-Kakeya Problem",
+      "zh": "凸 S-Kakeya 问题",
+      "ja": "凸 S-掛谷問題"
+    },
+    "year": 2026,
+    "fields": [
+      "convex-geometry"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "Given a planar set S, find a convex set A of least area containing a translate of every rotation of S. The translation can be chosen separately at each angle, with no continuity requirement.",
+      "zh": "给定平面集合 S，寻找面积最小的凸集 A，使得对每一个旋转角 θ，都存在平移向量 tθ，使旋转平移后的 S 包含于 A 中。不要求平移向量随角度连续变化。",
+      "ja": "平面集合 S の各回転像を適切に平行移動して収める、面積最小の凸集合 A を探す。平行移動は角度ごとに選び、連続性は仮定しない。"
+    },
+    "sources": [
+      "research.html#convex-kakeya"
+    ],
+    "formula": "\\forall\\theta\\;\\exists t_\\theta:\\quad R_\\theta S+t_\\theta\\subseteq A"
+  },
+  {
+    "id": "sphere-poisson",
+    "type": "research",
+    "name": {
+      "en": "Poisson Equation on the Sphere",
+      "zh": "球面上的泊松方程",
+      "ja": "球面上のポアソン方程式"
+    },
+    "year": 2026,
+    "fields": [
+      "pde",
+      "differential-geometry"
+    ],
+    "importance": 6,
+    "description": {
+      "en": "I am studying the weak formulation, estimates and regularity on the sphere, starting with an analytic approach.",
+      "zh": "我从分析角度学习球面上泊松方程的弱形式、估计和正则性。",
+      "ja": "球面上の弱形式・評価・正則性を解析的な観点から学んでいます。"
+    },
+    "sources": [
+      "research.html#sphere-poisson"
+    ],
+    "formula": "\\Delta_{S^2}u=f"
+  }
+]

@@ -1,0 +1,2986 @@
+[
+  {
+    "id": "manifold",
+    "type": "concept",
+    "name": {
+      "en": "Manifold",
+      "zh": "流形",
+      "ja": "多様体"
+    },
+    "description": {
+      "en": "A Hausdorff space with a countable base, locally modeled on Euclidean space of fixed dimension.",
+      "zh": "豪斯多夫空间若有可数基，且各点附近都同胚于固定维数欧氏空间的开集，就构成流形。",
+      "ja": "固定次元のユークリッド空間の開集合に局所的に同相な、第二可算ハウスドルフ空間。"
+    },
+    "aliases": [
+      "多样体",
+      "topological manifold"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds"
+    ]
+  },
+  {
+    "id": "tangent-space",
+    "type": "concept",
+    "name": {
+      "en": "Tangent Space",
+      "zh": "切空间",
+      "ja": "接空間"
+    },
+    "description": {
+      "en": "Velocities of smooth curves through a point form a vector space at that point.",
+      "zh": "经过一点的光滑曲线在该点的速度组成一个向量空间。",
+      "ja": "ある点を通る滑らかな曲線の、その点での速度全体がなすベクトル空間。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds"
+    ],
+    "formula": "T_pM"
+  },
+  {
+    "id": "cotangent-space",
+    "type": "concept",
+    "name": {
+      "en": "Cotangent Space",
+      "zh": "余切空间",
+      "ja": "余接空間"
+    },
+    "description": {
+      "en": "Linear functionals on the tangent space form its dual, the cotangent space.",
+      "zh": "切空间上的线性泛函构成其对偶空间，即余切空间。",
+      "ja": "接空間上の線形汎関数全体からなる双対空間。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 5,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds"
+    ],
+    "formula": "T_p^*M=(T_pM)^*"
+  },
+  {
+    "id": "forms",
+    "type": "concept",
+    "name": {
+      "en": "Differential Form",
+      "zh": "微分形式",
+      "ja": "微分形式"
+    },
+    "description": {
+      "en": "A smooth k-form assigns an alternating k-linear functional to the tangent space at every point.",
+      "zh": "光滑 k 次微分形式在每一点给出切空间上的交替 k 重线性泛函，并随点光滑变化。",
+      "ja": "滑らかな k 次微分形式は、各点の接空間に交代 k 重線形汎関数を滑らかに割り当てる。"
+    },
+    "aliases": [
+      "differential forms",
+      "k-form",
+      "外微分形式"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1899,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds",
+      "Raoul Bott & Loring W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "formula": "\\omega\\in\\Omega^k(M)"
+  },
+  {
+    "id": "exterior-derivative",
+    "type": "concept",
+    "name": {
+      "en": "Exterior Derivative",
+      "zh": "外微分",
+      "ja": "外微分"
+    },
+    "description": {
+      "en": "This operator raises form degree by one, extends differentiation of functions and squares to zero.",
+      "zh": "外微分将函数的微分推广到微分形式，使次数增加一，连续作用两次得零。",
+      "ja": "関数の微分を微分形式に拡張し、次数を一つ上げる。二度施すと零になる。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1899,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds",
+      "Raoul Bott & Loring W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "formula": "d:\\Omega^k\\to\\Omega^{k+1},\\quad d^2=0"
+  },
+  {
+    "id": "tensor",
+    "type": "concept",
+    "name": {
+      "en": "Tensor",
+      "zh": "张量",
+      "ja": "テンソル"
+    },
+    "description": {
+      "en": "Over a finite-dimensional vector space, a tensor may be viewed as a multilinear map of vectors and covectors into scalars.",
+      "zh": "在有限维向量空间上，张量可视为以向量和余向量为变量的多重线性标量函数。",
+      "ja": "有限次元では、ベクトルや余ベクトルを引数に取る多重線形なスカラー値写像とみなせる。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "algebra"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds"
+    ]
+  },
+  {
+    "id": "lie-group",
+    "type": "concept",
+    "name": {
+      "en": "Lie Group",
+      "zh": "李群",
+      "ja": "リー群"
+    },
+    "description": {
+      "en": "A group that is also a smooth manifold, with smooth multiplication and inversion.",
+      "zh": "具有光滑流形结构且乘法与求逆均光滑的群。",
+      "ja": "滑らかな多様体でもあり、積と逆元を取る写像が滑らかな群。"
+    },
+    "aliases": [
+      "Lie groups"
+    ],
+    "fields": [
+      "differential-geometry",
+      "algebra"
+    ],
+    "year": 1870,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds",
+      "Brian C. Hall, Lie Groups, Lie Algebras, and Representations"
+    ]
+  },
+  {
+    "id": "lie-algebra",
+    "type": "concept",
+    "name": {
+      "en": "Lie Algebra",
+      "zh": "李代数",
+      "ja": "リー代数"
+    },
+    "description": {
+      "en": "A vector space with an alternating bilinear bracket satisfying the Jacobi identity.",
+      "zh": "配备满足雅可比恒等式的交替双线性括号的向量空间。",
+      "ja": "交代双線形な括弧積を備え、ヤコビ恒等式を満たすベクトル空間。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "differential-geometry"
+    ],
+    "year": 1870,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Brian C. Hall, Lie Groups, Lie Algebras, and Representations"
+    ],
+    "formula": "[x,[y,z]]+[y,[z,x]]+[z,[x,y]]=0"
+  },
+  {
+    "id": "riemannian-metric",
+    "type": "concept",
+    "name": {
+      "en": "Riemannian Metric",
+      "zh": "黎曼度量",
+      "ja": "リーマン計量"
+    },
+    "description": {
+      "en": "A smoothly varying inner product on tangent spaces defines lengths and angles.",
+      "zh": "切空间上随点光滑变化的内积给出长度与角度。",
+      "ja": "接空間に滑らかに内積を割り当て、長さと角度を定める。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ],
+    "formula": "ds^2=\\sum_{i,j}g_{ij}\\,dx^i dx^j"
+  },
+  {
+    "id": "geodesic",
+    "type": "concept",
+    "name": {
+      "en": "Geodesic",
+      "zh": "测地线",
+      "ja": "測地線"
+    },
+    "description": {
+      "en": "On a Riemannian manifold the velocity of a geodesic is parallel along itself. Short enough segments minimize distance.",
+      "zh": "黎曼流形上，测地线的速度沿自身平行。足够短的测地线段使长度最小。",
+      "ja": "リーマン多様体上で速度ベクトルが自身に沿って平行な曲線。十分短い区間では最短となる。"
+    },
+    "aliases": [
+      "geodesics",
+      "短程线"
+    ],
+    "fields": [
+      "differential-geometry",
+      "geometry"
+    ],
+    "year": 1730,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds",
+      "Manfredo P. do Carmo, Differential Geometry of Curves and Surfaces"
+    ],
+    "formula": "\\nabla_{\\dot\\gamma}\\dot\\gamma=0"
+  },
+  {
+    "id": "curvature",
+    "type": "concept",
+    "name": {
+      "en": "Curvature",
+      "zh": "曲率",
+      "ja": "曲率"
+    },
+    "description": {
+      "en": "For a surface, Gaussian curvature is the product of its principal curvatures. Higher-dimensional analogues include sectional curvature.",
+      "zh": "曲面的高斯曲率是两个主曲率的乘积。高维推广之一是截面曲率。",
+      "ja": "曲面のガウス曲率は二つの主曲率の積であり、高次元への拡張の一つが断面曲率である。"
+    },
+    "aliases": [
+      "Gaussian curvature",
+      "高斯曲率"
+    ],
+    "fields": [
+      "differential-geometry",
+      "geometry"
+    ],
+    "year": 1827,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ],
+    "formula": "K=k_1k_2"
+  },
+  {
+    "id": "ricci-curvature",
+    "type": "concept",
+    "name": {
+      "en": "Ricci Curvature",
+      "zh": "里奇曲率",
+      "ja": "リッチ曲率"
+    },
+    "description": {
+      "en": "The Ricci tensor contracts the Riemann curvature tensor. Along a unit vector it sums sectional curvatures over complementary orthonormal directions.",
+      "zh": "里奇张量由黎曼曲率张量缩并得到。在单位方向上，它对其余正交基方向的截面曲率求和。",
+      "ja": "リーマン曲率テンソルの縮約。単位ベクトルに沿う値は、その直交補空間の正規直交基にわたる断面曲率の和である。"
+    },
+    "aliases": [
+      "Ricci曲率"
+    ],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ],
+    "formula": "\\mathrm{Ric}(v,v)=\\sum_{i=2}^{n}K(v,e_i)"
+  },
+  {
+    "id": "ricci-flow",
+    "type": "concept",
+    "name": {
+      "en": "Ricci Flow",
+      "zh": "里奇流",
+      "ja": "リッチフロー"
+    },
+    "description": {
+      "en": "A family of metrics evolves at a rate equal to minus twice its Ricci tensor.",
+      "zh": "度量随时间演化，其变化率等于里奇张量的负二倍。",
+      "ja": "計量の時間変化率がそのリッチテンソルの −2 倍となる幾何学的な流れ。"
+    },
+    "aliases": [
+      "Ricci流"
+    ],
+    "fields": [
+      "differential-geometry",
+      "pde"
+    ],
+    "year": 1982,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "Bennett Chow & Dan Knopf, The Ricci Flow: An Introduction"
+    ],
+    "formula": "\\partial_t g=-2\\,\\mathrm{Ric}(g)"
+  },
+  {
+    "id": "connection",
+    "type": "concept",
+    "name": {
+      "en": "Connection",
+      "zh": "联络",
+      "ja": "接続"
+    },
+    "description": {
+      "en": "A connection differentiates sections of a vector bundle along vector fields, obeying the product rule.",
+      "zh": "联络沿向量场对向量丛的截面求导，满足莱布尼茨法则。",
+      "ja": "ベクトル場に沿ってベクトル束の切断を微分し、積の微分法則を満たす。"
+    },
+    "aliases": [
+      "covariant derivative",
+      "协变导数"
+    ],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1917,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ],
+    "formula": "\\nabla_X(fs)=X(f)s+f\\nabla_Xs"
+  },
+  {
+    "id": "laplace-beltrami",
+    "type": "concept",
+    "name": {
+      "en": "Laplace–Beltrami Operator",
+      "zh": "拉普拉斯–贝尔特拉米算子",
+      "ja": "ラプラス・ベルトラミ作用素"
+    },
+    "description": {
+      "en": "The divergence of the gradient extends the Laplacian to functions on a Riemannian manifold, up to sign convention.",
+      "zh": "梯度的散度将拉普拉斯算子推广到黎曼流形上的函数。也有相反的符号约定。",
+      "ja": "勾配の発散として、ラプラシアンをリーマン多様体上の関数へ拡張する。逆符号の流儀もある。"
+    },
+    "aliases": [
+      "Laplace Beltrami",
+      "拉普拉斯贝尔特拉米"
+    ],
+    "fields": [
+      "differential-geometry",
+      "pde"
+    ],
+    "year": 1868,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ],
+    "formula": "\\Delta_g f=\\operatorname{div}_g(\\nabla_g f)"
+  },
+  {
+    "id": "oriented-manifold",
+    "type": "concept",
+    "name": {
+      "en": "Oriented Manifold",
+      "zh": "定向流形",
+      "ja": "向き付けられた多様体"
+    },
+    "description": {
+      "en": "A smooth manifold with a continuous choice of orientation for its tangent spaces.",
+      "zh": "为所有切空间连续地选定了定向的光滑流形。",
+      "ja": "各点の接空間の向きが連続的に選ばれた滑らかな多様体。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "John M. Lee, Introduction to Smooth Manifolds"
+    ]
+  },
+  {
+    "id": "integration-pairing",
+    "type": "concept",
+    "name": {
+      "en": "Integration Pairing",
+      "zh": "积分配对",
+      "ja": "積分ペアリング"
+    },
+    "description": {
+      "en": "Integrating a closed form over a smooth singular cycle gives a pairing of de Rham cohomology with real homology.",
+      "zh": "沿光滑奇异闭链积分闭形式，得到德拉姆上同调与实系数同调的配对。",
+      "ja": "閉形式を滑らかな特異サイクル上で積分し、ド・ラームコホモロジーと実係数ホモロジーを対にする。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Raoul Bott & Loring W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "formula": "\\langle[\\omega],[c]\\rangle=\\int_c\\omega"
+  },
+  {
+    "id": "de-rham-cohomology",
+    "type": "concept",
+    "name": {
+      "en": "de Rham Cohomology",
+      "zh": "德拉姆上同调",
+      "ja": "ド・ラームコホモロジー"
+    },
+    "description": {
+      "en": "The quotient of closed forms by exact forms measures the obstruction to finding a global primitive.",
+      "zh": "闭形式对恰当形式的商空间刻画寻找全局原形式的障碍。",
+      "ja": "閉形式全体を完全形式全体で割った空間。大域的な原始形式の存在に対する障害を表す。"
+    },
+    "aliases": [
+      "de Rham上同调"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1931,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Raoul Bott & Loring W. Tu, Differential Forms in Algebraic Topology"
+    ],
+    "formula": "H^k_{\\mathrm{dR}}(M)=\\ker d_k/\\operatorname{im}d_{k-1}"
+  },
+  {
+    "id": "hodge-theory",
+    "type": "concept",
+    "name": {
+      "en": "Hodge Theory",
+      "zh": "霍奇理论",
+      "ja": "ホッジ理論"
+    },
+    "description": {
+      "en": "On a compact oriented Riemannian manifold without boundary, each de Rham class has a unique harmonic representative.",
+      "zh": "在无边界的紧致定向黎曼流形上，每个德拉姆上同调类都有唯一的调和代表。",
+      "ja": "境界のないコンパクトな向き付けられたリーマン多様体では、各ド・ラーム類に調和代表が一意に存在する。"
+    },
+    "aliases": [
+      "Hodge理论"
+    ],
+    "fields": [
+      "differential-geometry",
+      "algebraic-geometry"
+    ],
+    "year": 1941,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Frank W. Warner, Foundations of Differentiable Manifolds and Lie Groups"
+    ],
+    "formula": "\\Delta=dd^*+d^*d"
+  },
+  {
+    "id": "euclidean-geometry",
+    "type": "concept",
+    "name": {
+      "en": "Euclidean Geometry",
+      "zh": "欧氏几何",
+      "ja": "ユークリッド幾何学"
+    },
+    "description": {
+      "en": "In the Euclidean plane exactly one parallel to a line passes through a given point outside it.",
+      "zh": "在欧氏平面上，过直线外一点恰有一条直线与已知直线平行。",
+      "ja": "ユークリッド平面では、直線外の一点を通り、その直線に平行な直線はただ一本である。"
+    },
+    "aliases": [
+      "欧几里得几何",
+      "平面几何"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": -300,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "Marvin J. Greenberg, Euclidean and Non-Euclidean Geometries"
+    ]
+  },
+  {
+    "id": "non-euclidean-geometry",
+    "type": "concept",
+    "name": {
+      "en": "Non-Euclidean Geometry",
+      "zh": "非欧几何",
+      "ja": "非ユークリッド幾何学"
+    },
+    "description": {
+      "en": "Geometries with different parallel behavior include hyperbolic geometry, where infinitely many lines through an external point avoid the given line.",
+      "zh": "平行性质不同的几何中，双曲平面上过直线外一点有无穷多条直线与已知直线不相交。",
+      "ja": "平行線の性質が異なる幾何学。双曲平面では直線外の一点を通り、その直線と交わらない直線が無数にある。"
+    },
+    "aliases": [
+      "双曲几何",
+      "hyperbolic geometry"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": 1829,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Marvin J. Greenberg, Euclidean and Non-Euclidean Geometries"
+    ]
+  },
+  {
+    "id": "riemannian-geometry",
+    "type": "concept",
+    "name": {
+      "en": "Riemannian Geometry",
+      "zh": "黎曼几何",
+      "ja": "リーマン幾何学"
+    },
+    "description": {
+      "en": "This branch studies distances, geodesics and curvature determined by a smoothly varying inner product.",
+      "zh": "研究由光滑变化的内积决定的距离、测地线和曲率。",
+      "ja": "滑らかに変化する内積が定める距離・測地線・曲率を研究する。"
+    },
+    "aliases": [],
+    "fields": [
+      "differential-geometry",
+      "geometry"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "John M. Lee, Introduction to Riemannian Manifolds"
+    ]
+  },
+  {
+    "id": "cohomology",
+    "type": "concept",
+    "name": {
+      "en": "Cohomology",
+      "zh": "上同调",
+      "ja": "コホモロジー"
+    },
+    "description": {
+      "en": "Cocycles modulo coboundaries form a cohomology group, often part of a graded ring via cup product.",
+      "zh": "上闭链模上边缘链构成上同调群。杯积常把各次上同调群组成分次环。",
+      "ja": "余サイクルを余境界で割って得る群。カップ積により次数ごとの群を合わせた次数付き環が定まる。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "algebra"
+    ],
+    "year": 1935,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "H^k=\\ker\\delta^k/\\operatorname{im}\\delta^{k-1}"
+  },
+  {
+    "id": "homology",
+    "type": "concept",
+    "name": {
+      "en": "Homology",
+      "zh": "同调",
+      "ja": "ホモロジー"
+    },
+    "description": {
+      "en": "Cycles modulo boundaries detect holes at different dimensions.",
+      "zh": "各维闭链对边界链取商，得到可探测不同维数空洞的同调群。",
+      "ja": "サイクルを境界で割ることで、さまざまな次元の穴を検出する群を得る。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "algebra"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "H_k=\\ker\\partial_k/\\operatorname{im}\\partial_{k+1}"
+  },
+  {
+    "id": "fundamental-group",
+    "type": "concept",
+    "name": {
+      "en": "Fundamental Group",
+      "zh": "基本群",
+      "ja": "基本群"
+    },
+    "description": {
+      "en": "Homotopy classes of loops based at a point form a group under concatenation, with the basepoint fixed during homotopies.",
+      "zh": "以一点为基点的回路，在固定基点的同伦下取等价类，按回路拼接组成群。",
+      "ja": "一点を基点とするループの、基点を固定したホモトピー類が連結積でなす群。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "algebra"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "\\pi_1(X,x_0)"
+  },
+  {
+    "id": "vector-bundle",
+    "type": "concept",
+    "name": {
+      "en": "Vector Bundle",
+      "zh": "向量丛",
+      "ja": "ベクトル束"
+    },
+    "description": {
+      "en": "A family of vector spaces over a base space, locally a product by fiberwise linear identifications.",
+      "zh": "底空间上逐点赋予向量空间，局部可通过逐纤维线性同构视为直积。",
+      "ja": "底空間上のベクトル空間の族で、各ファイバー上で線形な同一視により局所的に直積になるもの。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1930,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "John Milnor & James Stasheff, Characteristic Classes"
+    ]
+  },
+  {
+    "id": "characteristic-class",
+    "type": "concept",
+    "name": {
+      "en": "Characteristic Class",
+      "zh": "示性类",
+      "ja": "特性類"
+    },
+    "description": {
+      "en": "A cohomology class assigned naturally to a bundle, compatible with pullback. Chern classes are examples.",
+      "zh": "自然赋给丛且与拉回相容的上同调类，陈类即为一例。",
+      "ja": "束に自然に対応し、引き戻しと両立するコホモロジー類。チャーン類がその例である。"
+    },
+    "aliases": [
+      "特征类",
+      "Chern classes",
+      "陈类"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1935,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "John Milnor & James Stasheff, Characteristic Classes"
+    ],
+    "formula": "c(f^*E)=f^*c(E)"
+  },
+  {
+    "id": "mobius-strip",
+    "type": "concept",
+    "name": {
+      "en": "Möbius Strip",
+      "zh": "莫比乌斯带",
+      "ja": "メビウスの帯"
+    },
+    "description": {
+      "en": "Glue the ends of a rectangle with a half twist to obtain a non-orientable surface with a single boundary circle.",
+      "zh": "将长方形的一端扭转半圈后与另一端粘合，得到只有一个边界圆的不可定向曲面。",
+      "ja": "長方形の両端を半ひねりして貼り合わせると、境界が一つの円である向き付け不可能な曲面になる。"
+    },
+    "aliases": [
+      "Mobius band",
+      "莫比乌斯环",
+      "Mobius strip"
+    ],
+    "fields": [
+      "topology",
+      "geometry"
+    ],
+    "year": 1858,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "(0,t)\\sim(1,1-t)"
+  },
+  {
+    "id": "euler-characteristic",
+    "type": "concept",
+    "name": {
+      "en": "Euler Characteristic",
+      "zh": "欧拉示性数",
+      "ja": "オイラー標数"
+    },
+    "description": {
+      "en": "For a finite cell complex the alternating sum of cell counts is independent of the cell decomposition.",
+      "zh": "有限胞腔复形各维胞腔数的交错和与胞腔分解无关。",
+      "ja": "有限胞体複体では、各次元の胞体の個数の交代和は分割に依存しない。"
+    },
+    "aliases": [
+      "欧拉数"
+    ],
+    "fields": [
+      "topology",
+      "combinatorics"
+    ],
+    "year": 1750,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "\\chi=\\sum_k(-1)^k c_k"
+  },
+  {
+    "id": "homotopy",
+    "type": "concept",
+    "name": {
+      "en": "Homotopy",
+      "zh": "同伦",
+      "ja": "ホモトピー"
+    },
+    "description": {
+      "en": "A continuous map on a product with the unit interval interpolates between two maps at the endpoints.",
+      "zh": "在空间与单位区间的直积上取连续映射，使其在区间两端分别给出指定的两个映射。",
+      "ja": "空間と単位区間との積上で、両端において指定された二つの写像に一致する連続写像。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1895,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ],
+    "formula": "H:X\\times[0,1]\\to Y"
+  },
+  {
+    "id": "covering-space",
+    "type": "concept",
+    "name": {
+      "en": "Covering Space",
+      "zh": "覆盖空间",
+      "ja": "被覆空間"
+    },
+    "description": {
+      "en": "Every base point has a neighborhood whose preimage is a disjoint union of open sets, each mapped homeomorphically onto it.",
+      "zh": "底空间每一点都有邻域，其原像是不交开集的并，且各开集都同胚地映到该邻域。",
+      "ja": "底空間の各点には、逆像がその近傍に同相に写る開集合の非交和となる近傍がある。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 5,
+    "sources": [
+      "Allen Hatcher, Algebraic Topology"
+    ]
+  },
+  {
+    "id": "convex-body",
+    "type": "concept",
+    "name": {
+      "en": "Convex Body",
+      "zh": "凸体",
+      "ja": "凸体"
+    },
+    "description": {
+      "en": "Here a convex body is a compact convex subset of Euclidean space with nonempty interior.",
+      "zh": "此处指欧氏空间中内部非空的紧凸集。",
+      "ja": "ここでは、内部が空でないユークリッド空間のコンパクトな凸集合を指す。"
+    },
+    "aliases": [
+      "convex bodies"
+    ],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Rolf Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ]
+  },
+  {
+    "id": "convex-hull",
+    "type": "concept",
+    "name": {
+      "en": "Convex Hull",
+      "zh": "凸包",
+      "ja": "凸包"
+    },
+    "description": {
+      "en": "The smallest convex set containing a set consists exactly of finite convex combinations of its points.",
+      "zh": "包含给定集合的最小凸集，恰由集合中点的有限凸组合构成。",
+      "ja": "集合を含む最小の凸集合で、その点の有限個の凸結合全体に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry",
+      "geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rolf Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "formula": "\\operatorname{conv} S=\\bigcap_{C\\supseteq S,\\ C\\text{ convex}} C"
+  },
+  {
+    "id": "support-function",
+    "type": "concept",
+    "name": {
+      "en": "Support Function",
+      "zh": "支撑函数",
+      "ja": "支持関数"
+    },
+    "description": {
+      "en": "For each direction, maximize the scalar projection of the body onto that direction. These values determine the convex body.",
+      "zh": "对每个单位方向，取凸体上各点沿该方向标量投影的最大值。这些值唯一确定凸体。",
+      "ja": "各単位方向について凸体の点のスカラー射影の最大値を取る。これらの値から凸体が一意に定まる。"
+    },
+    "aliases": [
+      "support functions",
+      "支持函数"
+    ],
+    "fields": [
+      "convex-geometry",
+      "analysis"
+    ],
+    "year": 1897,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Rolf Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "formula": "h_K(u)=\\max_{x\\in K}\\langle x,u\\rangle"
+  },
+  {
+    "id": "minkowski-sum",
+    "type": "concept",
+    "name": {
+      "en": "Minkowski Sum",
+      "zh": "闵可夫斯基和",
+      "ja": "ミンコフスキー和"
+    },
+    "description": {
+      "en": "Add one vector from each set, taking all possible pairs.",
+      "zh": "从两个集合各取一个向量相加，所有可能的和组成新集合。",
+      "ja": "二つの集合からベクトルを一つずつ選び、その和をすべて集めた集合。"
+    },
+    "aliases": [],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Rolf Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "formula": "A+B=\\{a+b:a\\in A,\\ b\\in B\\}"
+  },
+  {
+    "id": "width",
+    "type": "concept",
+    "name": {
+      "en": "Directional Width",
+      "zh": "方向宽度",
+      "ja": "方向幅"
+    },
+    "description": {
+      "en": "The distance between parallel supporting hyperplanes perpendicular to a given unit vector is the width in that direction.",
+      "zh": "垂直于给定单位向量的两平行支撑超平面之间的距离就是该方向的宽度。",
+      "ja": "単位ベクトルに垂直な二つの平行な支持超平面の距離をその方向の幅という。"
+    },
+    "aliases": [
+      "width",
+      "width function",
+      "宽度函数"
+    ],
+    "fields": [
+      "convex-geometry"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Rolf Schneider, Convex Bodies: The Brunn–Minkowski Theory"
+    ],
+    "formula": "w_K(u)=h_K(u)+h_K(-u)"
+  },
+  {
+    "id": "convex-kakeya",
+    "type": "concept",
+    "name": {
+      "en": "Planar Convex Kakeya Problem",
+      "zh": "平面凸挂谷问题",
+      "ja": "平面の凸掛谷問題"
+    },
+    "description": {
+      "en": "Among planar convex sets containing a unit segment in every direction, an equilateral triangle of altitude one has least area.",
+      "zh": "在每个方向都含有一条单位线段的平面凸集中，高为一的等边三角形达到最小面积。",
+      "ja": "全方向の単位線分を含む平面凸集合のうち、高さ一の正三角形が最小面積を達成する。"
+    },
+    "aliases": [
+      "Convex Kakeya Problem",
+      "凸Kakeya",
+      "凸挂谷问题"
+    ],
+    "fields": [
+      "convex-geometry",
+      "geometry"
+    ],
+    "year": 1917,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://mathworld.wolfram.com/KakeyaNeedleProblem.html",
+      "Kenneth Falconer, The Geometry of Fractal Sets"
+    ],
+    "formula": "A_{\\min}=\\frac{1}{\\sqrt{3}}"
+  },
+  {
+    "id": "kakeya-set",
+    "type": "concept",
+    "name": {
+      "en": "Kakeya Set",
+      "zh": "挂谷集",
+      "ja": "掛谷集合"
+    },
+    "description": {
+      "en": "A subset of Euclidean space containing a unit segment in every direction, with no continuity requirement on the placement.",
+      "zh": "在每个方向都包含一条单位线段的欧氏空间子集，不要求线段位置能连续选取。",
+      "ja": "各方向の単位線分を含むユークリッド空間の部分集合。位置を連続的に選ぶ必要はない。"
+    },
+    "aliases": [
+      "Kakeya集合",
+      "Kakeya sets"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "geometry"
+    ],
+    "year": 1917,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "https://webhomes.maths.ed.ac.uk/~jhickman/Current_events_bulletin.pdf"
+    ],
+    "formula": "\\forall u\\in S^{n-1}\\ \\exists x:\\ x+[0,1]u\\subset E"
+  },
+  {
+    "id": "hausdorff-dimension",
+    "type": "concept",
+    "name": {
+      "en": "Hausdorff Dimension",
+      "zh": "豪斯多夫维数",
+      "ja": "ハウスドルフ次元"
+    },
+    "description": {
+      "en": "The critical exponent above which the Hausdorff measure of the set vanishes.",
+      "zh": "集合的豪斯多夫测度变为零的临界指数。",
+      "ja": "集合のハウスドルフ測度が零になる臨界指数。"
+    },
+    "aliases": [
+      "Hausdorff维数"
+    ],
+    "fields": [
+      "analysis",
+      "geometry"
+    ],
+    "year": 1918,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Kenneth Falconer, The Geometry of Fractal Sets"
+    ],
+    "formula": "\\dim_H E=\\inf\\{s\\geq0:\\mathcal H^s(E)=0\\}"
+  },
+  {
+    "id": "measure",
+    "type": "concept",
+    "name": {
+      "en": "Measure",
+      "zh": "测度",
+      "ja": "測度"
+    },
+    "description": {
+      "en": "A nonnegative, possibly infinite set function on a sigma-algebra, zero on the empty set and countably additive on disjoint sets.",
+      "zh": "定义在 σ 代数上的非负扩充实值集合函数，空集测度为零，对两两不交集合列可列可加。",
+      "ja": "σ 加法族上の非負拡張実数値関数で、空集合に零を与え、互いに素な集合列について可算加法的なもの。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1898,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "formula": "\\mu\\bigl(\\bigcup_i E_i\\bigr)=\\sum_i\\mu(E_i)"
+  },
+  {
+    "id": "measure-theory",
+    "type": "concept",
+    "name": {
+      "en": "Measure Theory",
+      "zh": "测度论",
+      "ja": "測度論"
+    },
+    "description": {
+      "en": "This theory studies how to assign sizes consistently to sets and build integrals from them.",
+      "zh": "研究如何一致地为集合赋予大小，并由此构造积分。",
+      "ja": "集合の大きさを整合的に定め、それをもとに積分を構成する理論。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1902,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ]
+  },
+  {
+    "id": "lebesgue-integral",
+    "type": "concept",
+    "name": {
+      "en": "Lebesgue Integration",
+      "zh": "勒贝格积分",
+      "ja": "ルベーグ積分"
+    },
+    "description": {
+      "en": "For a nonnegative measurable function take the supremum of integrals of nonnegative simple functions below it.",
+      "zh": "非负可测函数的积分，是不超过它的所有非负简单函数积分的上确界。",
+      "ja": "非負可測関数に対し、それ以下の非負単関数の積分の上限を取る。"
+    },
+    "aliases": [
+      "Lebesgue integral",
+      "勒伯格积分"
+    ],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1902,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "formula": "\\int f\\,d\\mu=\\sup_{0\\le s\\le f,\\ s\\text{ simple}}\\int s\\,d\\mu"
+  },
+  {
+    "id": "distribution",
+    "type": "concept",
+    "name": {
+      "en": "Distribution",
+      "zh": "广义函数",
+      "ja": "超関数（分布）"
+    },
+    "description": {
+      "en": "A distribution is a continuous linear functional on the space of smooth compactly supported test functions with its usual test-function topology.",
+      "zh": "广义函数是紧支撑光滑测试函数空间在通常测试函数拓扑下的连续线性泛函。",
+      "ja": "通常の試験関数位相を備えたコンパクトな台を持つ滑らかな関数の空間上の連続線形汎関数。"
+    },
+    "aliases": [
+      "分布",
+      "Schwartz distribution",
+      "超函数"
+    ],
+    "fields": [
+      "analysis",
+      "pde"
+    ],
+    "year": 1945,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Walter Rudin, Functional Analysis"
+    ],
+    "formula": "\\langle \\partial_i T,\\phi\\rangle=-\\langle T,\\partial_i\\phi\\rangle"
+  },
+  {
+    "id": "hilbert-space",
+    "type": "concept",
+    "name": {
+      "en": "Hilbert Space",
+      "zh": "希尔伯特空间",
+      "ja": "ヒルベルト空間"
+    },
+    "description": {
+      "en": "An inner product space complete in the norm induced by its inner product.",
+      "zh": "关于内积诱导的范数完备的内积空间。",
+      "ja": "内積が定めるノルムに関して完備な内積空間。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "physics"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Walter Rudin, Functional Analysis"
+    ],
+    "formula": "\\lVert x\\rVert=\\sqrt{\\langle x,x\\rangle}"
+  },
+  {
+    "id": "banach-space",
+    "type": "concept",
+    "name": {
+      "en": "Banach Space",
+      "zh": "巴拿赫空间",
+      "ja": "バナッハ空間"
+    },
+    "description": {
+      "en": "A normed vector space in which every Cauchy sequence converges.",
+      "zh": "每个柯西列都收敛的赋范向量空间。",
+      "ja": "すべてのコーシー列が収束するノルム空間。"
+    },
+    "aliases": [
+      "巴纳赫空间"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1922,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Walter Rudin, Functional Analysis"
+    ]
+  },
+  {
+    "id": "fourier-transform",
+    "type": "concept",
+    "name": {
+      "en": "Fourier Transform",
+      "zh": "傅里叶变换",
+      "ja": "フーリエ変換"
+    },
+    "description": {
+      "en": "For an integrable function on the line, integration against complex exponentials yields a continuous frequency representation.",
+      "zh": "将实线上的可积函数与复指数函数相乘并积分，得到连续的频域表示。",
+      "ja": "実直線上の可積分関数に複素指数関数を掛けて積分し、連続な周波数表示を得る。"
+    },
+    "aliases": [
+      "傅立叶变换"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1822,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "Elias M. Stein & Rami Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "formula": "\\widehat f(\\xi)=\\int_{\\mathbb R}f(x)e^{-2\\pi i x\\xi}\\,dx"
+  },
+  {
+    "id": "fourier-series",
+    "type": "concept",
+    "name": {
+      "en": "Fourier Series",
+      "zh": "傅里叶级数",
+      "ja": "フーリエ級数"
+    },
+    "description": {
+      "en": "A periodic function has trigonometric coefficients. For square-integrable functions the partial sums converge in mean square.",
+      "zh": "周期函数可提取各阶三角系数。对平方可积周期函数，部分和依均方收敛。",
+      "ja": "周期関数から三角関数の係数を取り出す。二乗可積分な周期関数では部分和が二乗平均収束する。"
+    },
+    "aliases": [
+      "傅立叶级数"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1807,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "Elias M. Stein & Rami Shakarchi, Fourier Analysis: An Introduction"
+    ],
+    "formula": "f(x)\\sim\\sum_{n\\in\\mathbb Z}c_n e^{inx}"
+  },
+  {
+    "id": "convolution",
+    "type": "concept",
+    "name": {
+      "en": "Convolution",
+      "zh": "卷积",
+      "ja": "畳み込み"
+    },
+    "description": {
+      "en": "For integrable functions on the line, integrate their product after reversing and translating one factor. The result exists almost everywhere.",
+      "zh": "实线上两可积函数之一经翻转、平移后，与另一函数相乘再积分，结果几乎处处存在。",
+      "ja": "実直線上の可積分関数の一方を反転・平行移動し、他方との積を積分する。値はほとんど至る所で定まる。"
+    },
+    "aliases": [],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1820,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "formula": "(f*g)(x)=\\int_{\\mathbb R} f(y)g(x-y)\\,dy"
+  },
+  {
+    "id": "sobolev-space",
+    "type": "concept",
+    "name": {
+      "en": "Sobolev Space",
+      "zh": "索伯列夫空间",
+      "ja": "ソボレフ空間"
+    },
+    "description": {
+      "en": "A function and its weak derivatives through order k belong to the chosen Lᵖ space.",
+      "zh": "函数本身及不超过 k 阶的弱导数都属于指定的 Lᵖ 空间。",
+      "ja": "関数自身と k 階までの弱導関数が指定された Lᵖ 空間に属する。"
+    },
+    "aliases": [
+      "Sobolev空间"
+    ],
+    "fields": [
+      "analysis",
+      "pde"
+    ],
+    "year": 1936,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Lawrence C. Evans, Partial Differential Equations"
+    ],
+    "formula": "W^{k,p}(\\Omega)"
+  },
+  {
+    "id": "lp-space",
+    "type": "concept",
+    "name": {
+      "en": "Lᵖ Space",
+      "zh": "Lᵖ 空间",
+      "ja": "Lᵖ 空間"
+    },
+    "description": {
+      "en": "For finite p at least one, take functions whose pth powers in absolute value are integrable, identifying functions equal almost everywhere.",
+      "zh": "对有限的 p≥1，取绝对值的 p 次方可积的函数，并将几乎处处相等的函数视为同一元素。",
+      "ja": "有限の p≥1 に対し、絶対値の p 乗が可積分な関数を、ほとんど至る所での一致で同一視した空間。"
+    },
+    "aliases": [
+      "Lp space",
+      "Lp空间"
+    ],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1910,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Gerald B. Folland, Real Analysis: Modern Techniques and Their Applications"
+    ],
+    "formula": "\\lVert f\\rVert_p=\\left(\\int |f|^p\\,d\\mu\\right)^{1/p}"
+  },
+  {
+    "id": "derivative",
+    "type": "concept",
+    "name": {
+      "en": "Derivative",
+      "zh": "导数",
+      "ja": "導関数"
+    },
+    "description": {
+      "en": "For a real function of one variable the derivative at an interior point is the limit of difference quotients, when finite.",
+      "zh": "一元实函数在内点处的差商若有有限极限，就称此极限为该点的导数。",
+      "ja": "一変数実関数の内点における差商の有限な極限が存在するとき、その値を微分係数という。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1670,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ],
+    "formula": "f'(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}"
+  },
+  {
+    "id": "riemann-integral",
+    "type": "concept",
+    "name": {
+      "en": "Riemann Integral",
+      "zh": "黎曼积分",
+      "ja": "リーマン積分"
+    },
+    "description": {
+      "en": "A bounded function on a compact interval is integrable when all tagged Riemann sums approach the same limit as the mesh tends to zero.",
+      "zh": "若闭有限区间上有界函数的带标记黎曼和随分割细度趋于零而趋于同一极限，则函数可积。",
+      "ja": "有界閉区間上の有界関数について、分割の幅を零にすると標本点の選び方によらず和が同じ極限に近づけば可積分である。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1854,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ],
+    "formula": "\\int_a^b f=\\lim_{\\lVert P\\rVert\\to0}\\sum_i f(\\xi_i)\\,\\Delta x_i"
+  },
+  {
+    "id": "limit",
+    "type": "concept",
+    "name": {
+      "en": "Limit of a Sequence",
+      "zh": "数列极限",
+      "ja": "数列の極限"
+    },
+    "description": {
+      "en": "Every neighborhood of the limit contains all sufficiently late terms of the sequence.",
+      "zh": "极限的每个邻域都包含数列从某项开始的全部项。",
+      "ja": "極限のどの近傍にも、ある項以降のすべての項が含まれる。"
+    },
+    "aliases": [
+      "收敛",
+      "convergence"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1821,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ],
+    "formula": "x_n\\to L"
+  },
+  {
+    "id": "continuity",
+    "type": "concept",
+    "name": {
+      "en": "Continuity",
+      "zh": "连续性",
+      "ja": "連続性"
+    },
+    "description": {
+      "en": "A map of topological spaces is continuous exactly when the preimage of every open set is open.",
+      "zh": "拓扑空间之间的映射连续，当且仅当每个开集的原像都是开集。",
+      "ja": "位相空間の間の写像が連続であるための必要十分条件は、どの開集合の逆像も開集合となることである。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "topology"
+    ],
+    "year": 1821,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ]
+  },
+  {
+    "id": "metric-space",
+    "type": "concept",
+    "name": {
+      "en": "Metric Space",
+      "zh": "度量空间",
+      "ja": "距離空間"
+    },
+    "description": {
+      "en": "A set with a symmetric nonnegative distance that vanishes exactly on equal points and satisfies the triangle inequality.",
+      "zh": "赋予对称非负距离的集合，距离只在两点相同时为零，并满足三角不等式。",
+      "ja": "対称な非負の距離を備えた集合で、距離は二点が一致するときに限り零であり、三角不等式を満たす。"
+    },
+    "aliases": [],
+    "fields": [
+      "topology",
+      "analysis"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ],
+    "formula": "d(x,z)\\le d(x,y)+d(y,z)"
+  },
+  {
+    "id": "compactness",
+    "type": "concept",
+    "name": {
+      "en": "Compactness",
+      "zh": "紧致性",
+      "ja": "コンパクト性"
+    },
+    "description": {
+      "en": "A space is compact if every open cover has a finite subcover.",
+      "zh": "每个开覆盖都有有限子覆盖的空间称为紧致空间。",
+      "ja": "任意の開被覆から有限部分被覆を選べる空間をコンパクトという。"
+    },
+    "aliases": [
+      "紧性"
+    ],
+    "fields": [
+      "topology",
+      "analysis"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Walter Rudin, Principles of Mathematical Analysis"
+    ]
+  },
+  {
+    "id": "holomorphic",
+    "type": "concept",
+    "name": {
+      "en": "Holomorphic Function",
+      "zh": "全纯函数",
+      "ja": "正則関数"
+    },
+    "description": {
+      "en": "A complex-valued function on an open subset of the complex plane that is complex differentiable at every point.",
+      "zh": "在复平面的某个开集上每一点都复可微的复值函数。",
+      "ja": "複素平面の開集合上のすべての点で複素微分可能な複素数値関数。"
+    },
+    "aliases": [
+      "解析函数",
+      "analytic function"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1825,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Lars V. Ahlfors, Complex Analysis"
+    ]
+  },
+  {
+    "id": "residue",
+    "type": "concept",
+    "name": {
+      "en": "Residue",
+      "zh": "留数",
+      "ja": "留数"
+    },
+    "description": {
+      "en": "At an isolated singularity the residue is the coefficient of degree minus one in the Laurent expansion.",
+      "zh": "孤立奇点处的留数是洛朗展开中负一次项的系数。",
+      "ja": "孤立特異点におけるローラン展開で、次数が −1 の項の係数。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1826,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Lars V. Ahlfors, Complex Analysis"
+    ],
+    "formula": "\\operatorname{Res}_{z=a}f=c_{-1}"
+  },
+  {
+    "id": "harmonic-function",
+    "type": "concept",
+    "name": {
+      "en": "Harmonic Function",
+      "zh": "调和函数",
+      "ja": "調和関数"
+    },
+    "description": {
+      "en": "A twice continuously differentiable function with vanishing Laplacian on an open domain.",
+      "zh": "开区域上二阶连续可微且拉普拉斯算子作用后为零的函数。",
+      "ja": "開領域上の二階連続微分可能な関数で、ラプラシアンが零になるもの。"
+    },
+    "aliases": [],
+    "fields": [
+      "analysis",
+      "pde"
+    ],
+    "year": 1780,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Lawrence C. Evans, Partial Differential Equations"
+    ],
+    "formula": "\\Delta u=0"
+  },
+  {
+    "id": "heat-equation",
+    "type": "concept",
+    "name": {
+      "en": "Heat Equation",
+      "zh": "热方程",
+      "ja": "熱方程式"
+    },
+    "description": {
+      "en": "For a homogeneous medium with constant positive diffusivity and no sources, the temperature evolves by diffusion.",
+      "zh": "在扩散率为正常数的均匀介质中，无热源时温度按扩散规律演化。",
+      "ja": "拡散率が正の定数である一様な媒質で、熱源がないときの温度の拡散を表す。"
+    },
+    "aliases": [
+      "热传导方程"
+    ],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1807,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Lawrence C. Evans, Partial Differential Equations"
+    ],
+    "formula": "\\partial_t u=\\kappa\\Delta u,\\quad\\kappa>0"
+  },
+  {
+    "id": "wave-equation",
+    "type": "concept",
+    "name": {
+      "en": "Wave Equation",
+      "zh": "波动方程",
+      "ja": "波動方程式"
+    },
+    "description": {
+      "en": "The linear wave equation describes disturbances propagating at a constant speed, as on an ideal taut string.",
+      "zh": "线性波动方程描述以恒定波速传播的扰动，例如理想张紧弦上的振动。",
+      "ja": "線形波動方程式は、理想的な張った弦の振動など、一定の速さで伝わる擾乱を記述する。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1747,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Lawrence C. Evans, Partial Differential Equations"
+    ],
+    "formula": "\\partial_{tt}u=c^2\\Delta u,\\quad c>0"
+  },
+  {
+    "id": "poisson-equation",
+    "type": "concept",
+    "name": {
+      "en": "Poisson Equation",
+      "zh": "泊松方程",
+      "ja": "ポアソン方程式"
+    },
+    "description": {
+      "en": "This elliptic equation prescribes a function’s Laplacian. A zero source gives Laplace’s equation.",
+      "zh": "此椭圆型方程指定函数的拉普拉斯量。源项为零时得到拉普拉斯方程。",
+      "ja": "関数のラプラシアンを指定する楕円型方程式。源が零のときラプラス方程式になる。"
+    },
+    "aliases": [
+      "Poisson方程"
+    ],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1813,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Lawrence C. Evans, Partial Differential Equations"
+    ],
+    "formula": "-\\Delta u=f"
+  },
+  {
+    "id": "newtonian-mechanics",
+    "type": "concept",
+    "name": {
+      "en": "Newtonian Mechanics",
+      "zh": "牛顿力学",
+      "ja": "ニュートン力学"
+    },
+    "description": {
+      "en": "In an inertial frame the net force on a particle equals the rate of change of its momentum.",
+      "zh": "在惯性参考系中，质点所受合力等于动量对时间的变化率。",
+      "ja": "慣性系において質点に働く合力は、その運動量の時間変化率に等しい。"
+    },
+    "aliases": [],
+    "fields": [
+      "physics",
+      "dynamics"
+    ],
+    "year": 1687,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "H. Goldstein, C. Poole & J. Safko, Classical Mechanics"
+    ],
+    "formula": "\\mathbf F=\\frac{d\\mathbf p}{dt}"
+  },
+  {
+    "id": "kinetic-theory",
+    "type": "concept",
+    "name": {
+      "en": "Kinetic Theory",
+      "zh": "动理学",
+      "ja": "気体分子運動論"
+    },
+    "description": {
+      "en": "A gas is modeled by the statistical distribution of its particles in position and velocity.",
+      "zh": "用粒子在位置与速度上的统计分布描述气体。",
+      "ja": "粒子の位置と速度の統計的な分布を用いて気体を記述する。"
+    },
+    "aliases": [
+      "气体动理论"
+    ],
+    "fields": [
+      "physics",
+      "pde"
+    ],
+    "year": 1859,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "C. Cercignani, R. Illner & M. Pulvirenti, The Mathematical Theory of Dilute Gases"
+    ]
+  },
+  {
+    "id": "boltzmann-equation",
+    "type": "concept",
+    "name": {
+      "en": "Boltzmann Equation",
+      "zh": "玻尔兹曼方程",
+      "ja": "ボルツマン方程式"
+    },
+    "description": {
+      "en": "In a dilute gas without external forces, free transport and collisions govern the one-particle density.",
+      "zh": "无外力的稀薄气体中，自由输运与碰撞共同决定单粒子密度的演化。",
+      "ja": "外力のない希薄気体において、自由輸送と衝突が一粒子分布の変化を支配する。"
+    },
+    "aliases": [],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1872,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "C. Cercignani, R. Illner & M. Pulvirenti, The Mathematical Theory of Dilute Gases"
+    ],
+    "formula": "\\partial_t f+v\\cdot\\nabla_x f=Q(f,f)"
+  },
+  {
+    "id": "fluid-equations",
+    "type": "concept",
+    "name": {
+      "en": "Fluid Equations",
+      "zh": "流体方程",
+      "ja": "流体方程式"
+    },
+    "description": {
+      "en": "Continuum models balance mass and momentum. For an incompressible fluid the velocity is divergence-free.",
+      "zh": "连续介质模型以质量和动量平衡描述流体。不可压缩流体的速度场散度为零。",
+      "ja": "連続体モデルでは質量と運動量の収支を記述する。非圧縮性流体の速度場は発散が零である。"
+    },
+    "aliases": [
+      "Euler equations",
+      "欧拉方程"
+    ],
+    "fields": [
+      "pde",
+      "physics"
+    ],
+    "year": 1755,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "A. J. Chorin & J. E. Marsden, A Mathematical Introduction to Fluid Mechanics"
+    ],
+    "formula": "\\nabla\\cdot u=0"
+  },
+  {
+    "id": "hamiltonian",
+    "type": "concept",
+    "name": {
+      "en": "Hamiltonian System",
+      "zh": "哈密顿系统",
+      "ja": "ハミルトン系"
+    },
+    "description": {
+      "en": "A function of canonical positions, momenta and possibly time generates the equations of motion.",
+      "zh": "由正则位置、动量且可能显含时间的函数生成运动方程。",
+      "ja": "正準座標と運動量、場合によっては時間にも依存する関数から運動方程式を定める。"
+    },
+    "aliases": [],
+    "fields": [
+      "physics",
+      "dynamics"
+    ],
+    "year": 1834,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "H. Goldstein, C. Poole & J. Safko, Classical Mechanics"
+    ],
+    "formula": "\\dot q_i=\\partial_{p_i}H,\\quad\\dot p_i=-\\partial_{q_i}H"
+  },
+  {
+    "id": "phase-space",
+    "type": "concept",
+    "name": {
+      "en": "Phase Space",
+      "zh": "相空间",
+      "ja": "相空間"
+    },
+    "description": {
+      "en": "Each point encodes a possible state of the system. Evolution traces a trajectory.",
+      "zh": "每一点表示系统的一种可能状态，随时间的演化描出轨道。",
+      "ja": "各点が系の取り得る状態を表す。時間発展が軌道を描く。"
+    },
+    "aliases": [],
+    "fields": [
+      "dynamics",
+      "physics"
+    ],
+    "year": 1890,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Steven H. Strogatz, Nonlinear Dynamics and Chaos"
+    ]
+  },
+  {
+    "id": "fixed-point",
+    "type": "concept",
+    "name": {
+      "en": "Fixed Point",
+      "zh": "不动点",
+      "ja": "不動点"
+    },
+    "description": {
+      "en": "A self-map leaves a fixed point unchanged.",
+      "zh": "在自映射下保持不变的点。",
+      "ja": "自己写像によって動かない点。"
+    },
+    "aliases": [
+      "固定点"
+    ],
+    "fields": [
+      "dynamics",
+      "topology"
+    ],
+    "year": 1880,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Steven H. Strogatz, Nonlinear Dynamics and Chaos"
+    ],
+    "formula": "f(x)=x"
+  },
+  {
+    "id": "bifurcation",
+    "type": "concept",
+    "name": {
+      "en": "Bifurcation",
+      "zh": "分岔",
+      "ja": "分岐"
+    },
+    "description": {
+      "en": "Varying a parameter changes the qualitative dynamics, for instance by creating a pair of equilibria.",
+      "zh": "参数变化引起动力学性质的定性改变，例如产生一对平衡点。",
+      "ja": "パラメータの変化により一対の平衡点が生じるなど、力学系の性質が質的に変わる現象。"
+    },
+    "aliases": [],
+    "fields": [
+      "dynamics"
+    ],
+    "year": 1885,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Steven H. Strogatz, Nonlinear Dynamics and Chaos"
+    ]
+  },
+  {
+    "id": "probability-space",
+    "type": "concept",
+    "name": {
+      "en": "Probability Space",
+      "zh": "概率空间",
+      "ja": "確率空間"
+    },
+    "description": {
+      "en": "A sample space, a sigma-algebra of events and a measure assigning total mass one.",
+      "zh": "由样本空间、事件组成的 σ 代数和总质量为一的测度构成。",
+      "ja": "標本空間、事象の σ 加法族、全体に一を与える測度の組。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "analysis"
+    ],
+    "year": 1933,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "(\\Omega,\\mathcal F,\\mathbb P),\\quad\\mathbb P(\\Omega)=1"
+  },
+  {
+    "id": "random-variable",
+    "type": "concept",
+    "name": {
+      "en": "Random Variable",
+      "zh": "随机变量",
+      "ja": "確率変数"
+    },
+    "description": {
+      "en": "A real random variable is a measurable function from a probability space to the real line with its Borel sets.",
+      "zh": "实随机变量是从概率空间到配备博雷尔集合族的实直线的可测函数。",
+      "ja": "実確率変数とは、確率空間からボレル集合族を備えた実直線への可測関数である。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "X:\\Omega\\to\\mathbb R"
+  },
+  {
+    "id": "expectation",
+    "type": "concept",
+    "name": {
+      "en": "Expectation",
+      "zh": "数学期望",
+      "ja": "期待値"
+    },
+    "description": {
+      "en": "For an integrable random variable, the mean is its integral against the probability measure.",
+      "zh": "对可积随机变量，期望是它关于概率测度的积分。",
+      "ja": "可積分な確率変数の平均は、確率測度に関する積分で与えられる。"
+    },
+    "aliases": [
+      "均值",
+      "期望",
+      "expected value"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1657,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "\\mathbb E X=\\int X\\,d\\mathbb P"
+  },
+  {
+    "id": "variance",
+    "type": "concept",
+    "name": {
+      "en": "Variance",
+      "zh": "方差",
+      "ja": "分散"
+    },
+    "description": {
+      "en": "For a square-integrable variable, variance is the expected squared deviation from the mean.",
+      "zh": "平方可积随机变量与均值之差的平方的期望。",
+      "ja": "二乗可積分な確率変数について、平均からの偏差の二乗の期待値。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics",
+      "probability"
+    ],
+    "year": 1918,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "George Casella & Roger L. Berger, Statistical Inference"
+    ],
+    "formula": "\\operatorname{Var}(X)=\\mathbb E[(X-\\mathbb E X)^2]"
+  },
+  {
+    "id": "normal-distribution",
+    "type": "concept",
+    "name": {
+      "en": "Normal Distribution",
+      "zh": "正态分布",
+      "ja": "正規分布"
+    },
+    "description": {
+      "en": "The nondegenerate Gaussian law has a symmetric bell-shaped density determined by its mean and positive variance.",
+      "zh": "非退化高斯分布的密度呈对称钟形，由均值与正方差确定。",
+      "ja": "非退化なガウス分布は平均と正の分散で決まり、対称な釣鐘型の密度を持つ。"
+    },
+    "aliases": [
+      "Gaussian distribution",
+      "高斯分布"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1733,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "George Casella & Roger L. Berger, Statistical Inference"
+    ],
+    "formula": "f(x)=\\frac{e^{-(x-\\mu)^2/(2\\sigma^2)}}{\\sqrt{2\\pi}\\sigma},\\quad\\sigma>0"
+  },
+  {
+    "id": "stochastic-process",
+    "type": "concept",
+    "name": {
+      "en": "Stochastic Process",
+      "zh": "随机过程",
+      "ja": "確率過程"
+    },
+    "description": {
+      "en": "A family of random variables defined on a common probability space, often indexed by time.",
+      "zh": "定义在同一概率空间、通常以时间为指标的一族随机变量。",
+      "ja": "同じ確率空間上の確率変数の族。時間を添字とすることが多い。"
+    },
+    "aliases": [
+      "random process"
+    ],
+    "fields": [
+      "probability"
+    ],
+    "year": 1900,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "(X_t)_{t\\in T}"
+  },
+  {
+    "id": "martingale",
+    "type": "concept",
+    "name": {
+      "en": "Martingale",
+      "zh": "鞅",
+      "ja": "マルチンゲール"
+    },
+    "description": {
+      "en": "An adapted, integrable process whose next conditional mean given the current information equals its present value in discrete time.",
+      "zh": "离散时间下，适应且可积的过程若在当前信息下下一步的条件均值等于当前值，就称为鞅。",
+      "ja": "離散時間で、現在の情報による次の値の条件付き期待値が現在値に等しい、可積分な適合過程。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability"
+    ],
+    "year": 1939,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "\\mathbb E[X_{n+1}\\mid\\mathcal F_n]=X_n"
+  },
+  {
+    "id": "brownian-motion",
+    "type": "concept",
+    "name": {
+      "en": "Brownian Motion",
+      "zh": "布朗运动",
+      "ja": "ブラウン運動"
+    },
+    "description": {
+      "en": "Standard one-dimensional Brownian motion starts at zero, has continuous paths and independent centered Gaussian increments with variance equal to elapsed time.",
+      "zh": "一维标准布朗运动从零出发，路径连续，增量独立且服从均值为零、方差为时间间隔的正态分布。",
+      "ja": "一次元標準ブラウン運動は零から出発し、連続な経路を持つ。増分は独立で平均零、分散が経過時間の正規分布に従う。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "physics"
+    ],
+    "year": 1905,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ],
+    "formula": "B_t-B_s\\sim N(0,t-s),\\quad t>s"
+  },
+  {
+    "id": "markov-chain",
+    "type": "concept",
+    "name": {
+      "en": "Markov Chain",
+      "zh": "马尔可夫链",
+      "ja": "マルコフ連鎖"
+    },
+    "description": {
+      "en": "Given the current state, knowing earlier states does not alter the conditional law of the next state.",
+      "zh": "给定当前状态后，知道更早的状态不会改变下一状态的条件分布。",
+      "ja": "現在の状態が分かれば、過去の状態を知っても次の状態の条件付き分布は変わらない。"
+    },
+    "aliases": [],
+    "fields": [
+      "probability",
+      "dynamics"
+    ],
+    "year": 1906,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Rick Durrett, Probability: Theory and Examples"
+    ]
+  },
+  {
+    "id": "sample-mean",
+    "type": "concept",
+    "name": {
+      "en": "Sample Mean",
+      "zh": "样本均值",
+      "ja": "標本平均"
+    },
+    "description": {
+      "en": "The arithmetic mean of the observed values estimates the population mean under random sampling.",
+      "zh": "随机抽样时，用观测值的算术平均数估计总体均值。",
+      "ja": "無作為抽出した観測値の算術平均を使って母平均を推定する。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics",
+      "probability"
+    ],
+    "year": 1800,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "George Casella & Roger L. Berger, Statistical Inference"
+    ],
+    "formula": "\\bar X_n=\\frac1n\\sum_{i=1}^{n}X_i"
+  },
+  {
+    "id": "least-squares",
+    "type": "concept",
+    "name": {
+      "en": "Least Squares",
+      "zh": "最小二乘法",
+      "ja": "最小二乗法"
+    },
+    "description": {
+      "en": "Fit a model by minimizing the sum of squared residuals.",
+      "zh": "通过最小化残差平方和拟合模型。",
+      "ja": "残差の二乗和を最小にしてモデルを当てはめる。"
+    },
+    "aliases": [],
+    "fields": [
+      "statistics",
+      "computation"
+    ],
+    "year": 1805,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "George Casella & Roger L. Berger, Statistical Inference"
+    ],
+    "formula": "\\min_\\beta\\sum_i(y_i-f_\\beta(x_i))^2"
+  },
+  {
+    "id": "maximum-likelihood",
+    "type": "concept",
+    "name": {
+      "en": "Maximum Likelihood",
+      "zh": "极大似然估计",
+      "ja": "最尤推定"
+    },
+    "description": {
+      "en": "Choose a parameter maximizing the model’s likelihood of the observed data, if a maximizer exists.",
+      "zh": "若最大值存在，选择使观测数据的似然最大的参数。",
+      "ja": "最大値が存在すれば、観測データに対する尤度を最大にするパラメータを選ぶ。"
+    },
+    "aliases": [
+      "MLE",
+      "最大似然估计"
+    ],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1922,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "George Casella & Roger L. Berger, Statistical Inference"
+    ],
+    "formula": "\\widehat\\theta\\in\\arg\\max_\\theta L(\\theta;x)"
+  },
+  {
+    "id": "group",
+    "type": "concept",
+    "name": {
+      "en": "Group",
+      "zh": "群",
+      "ja": "群"
+    },
+    "description": {
+      "en": "A set with an associative binary operation, an identity and an inverse for each element.",
+      "zh": "带有满足结合律的二元运算的集合，有单位元且每个元素都有逆元。",
+      "ja": "結合法則を満たす二項演算があり、単位元と各元の逆元を備える集合。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1830,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "ring",
+    "type": "concept",
+    "name": {
+      "en": "Ring",
+      "zh": "环",
+      "ja": "環"
+    },
+    "description": {
+      "en": "An abelian group under addition with associative multiplication distributing over addition. Here we require a multiplicative identity.",
+      "zh": "加法构成阿贝尔群，乘法满足结合律且对加法可分配。此处要求乘法单位元存在。",
+      "ja": "加法でアーベル群をなし、乗法は結合的で加法に対し分配的である。ここでは乗法の単位元も仮定する。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1870,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "field",
+    "type": "concept",
+    "name": {
+      "en": "Field",
+      "zh": "域",
+      "ja": "体"
+    },
+    "description": {
+      "en": "A commutative ring with distinct zero and one in which every nonzero element has a multiplicative inverse.",
+      "zh": "零与一不同，且每个非零元素都可逆的交换含幺环。",
+      "ja": "零元と単位元が異なり、零でないすべての元が乗法逆元を持つ可換環。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1871,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "field-extension",
+    "type": "concept",
+    "name": {
+      "en": "Field Extension",
+      "zh": "域扩张",
+      "ja": "体拡大"
+    },
+    "description": {
+      "en": "A larger field containing a given field is a vector space over the smaller one. Its dimension is the extension degree.",
+      "zh": "包含给定域的域自然成为该域上的向量空间，其维数称为扩张次数。",
+      "ja": "ある体を含む体は、もとの体上のベクトル空間となる。その次元を拡大次数という。"
+    },
+    "aliases": [
+      "field extensions"
+    ],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1830,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ],
+    "formula": "[L:K]=\\dim_K L"
+  },
+  {
+    "id": "galois-theory",
+    "type": "concept",
+    "name": {
+      "en": "Galois Theory",
+      "zh": "伽罗瓦理论",
+      "ja": "ガロア理論"
+    },
+    "description": {
+      "en": "For a finite Galois extension, intermediate fields correspond in reverse order to subgroups of its automorphism group over the base field.",
+      "zh": "有限伽罗瓦扩张的中间域按反序对应于固定基域的自同构群的子群。",
+      "ja": "有限ガロア拡大の中間体は、基礎体を固定する自己同型群の部分群と順序を逆にして対応する。"
+    },
+    "aliases": [
+      "Galois理论"
+    ],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1831,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ],
+    "formula": "H\\longleftrightarrow L^H"
+  },
+  {
+    "id": "radicals",
+    "type": "concept",
+    "name": {
+      "en": "Solvability by Radicals",
+      "zh": "根式可解性",
+      "ja": "べき根による可解性"
+    },
+    "description": {
+      "en": "A polynomial is solvable by radicals if all its roots lie in a tower built by successively adjoining radicals to its coefficient field.",
+      "zh": "若多项式的所有根都落在从系数域逐次添加根式所得的域塔中，就称它可用根式求解。",
+      "ja": "係数体にべき根を順に添加して得た体にすべての根が含まれるとき、多項式はべき根で解けるという。"
+    },
+    "aliases": [
+      "根式求解"
+    ],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1824,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "polynomial",
+    "type": "concept",
+    "name": {
+      "en": "Polynomial",
+      "zh": "多项式",
+      "ja": "多項式"
+    },
+    "description": {
+      "en": "A univariate polynomial is a finite formal sum of nonnegative integer powers of a variable with coefficients in a ring.",
+      "zh": "一元多项式是变量的非负整数次幂以环中元素为系数的有限形式和。",
+      "ja": "一変数多項式は変数の非負整数べきに環の元を係数として掛けた有限形式和。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": -200,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ],
+    "formula": "p(x)=\\sum_{j=0}^n a_j x^j"
+  },
+  {
+    "id": "vector-space",
+    "type": "concept",
+    "name": {
+      "en": "Vector Space",
+      "zh": "向量空间",
+      "ja": "ベクトル空間"
+    },
+    "description": {
+      "en": "An abelian group with scalar multiplication by elements of a field, satisfying the unit, associativity and distributivity laws.",
+      "zh": "配备域上数乘的加法阿贝尔群，满足数乘的单位律、结合律和分配律。",
+      "ja": "体の元によるスカラー倍を備え、単位律・結合律・分配律を満たす加法アーベル群。"
+    },
+    "aliases": [
+      "线性空间"
+    ],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1844,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Sheldon Axler, Linear Algebra Done Right"
+    ]
+  },
+  {
+    "id": "linear-map",
+    "type": "concept",
+    "name": {
+      "en": "Linear Map",
+      "zh": "线性映射",
+      "ja": "線形写像"
+    },
+    "description": {
+      "en": "A map between vector spaces over one field that preserves linear combinations.",
+      "zh": "保持线性组合的同一域上的向量空间之间的映射。",
+      "ja": "同じ体上のベクトル空間の間の、線形結合を保つ写像。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Sheldon Axler, Linear Algebra Done Right"
+    ],
+    "formula": "T(au+bv)=aT(u)+bT(v)"
+  },
+  {
+    "id": "eigenvalue",
+    "type": "concept",
+    "name": {
+      "en": "Eigenvalue",
+      "zh": "特征值",
+      "ja": "固有値"
+    },
+    "description": {
+      "en": "A scalar by which a linear endomorphism multiplies some nonzero vector.",
+      "zh": "线性自映射将某个非零向量映成其标量倍时，这个标量称为特征值。",
+      "ja": "線形自己写像で、ある零でないベクトルがそのスカラー倍に写るときのスカラー。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 1820,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Sheldon Axler, Linear Algebra Done Right"
+    ],
+    "formula": "Tv=\\lambda v,\\quad v\\ne 0"
+  },
+  {
+    "id": "matrix",
+    "type": "concept",
+    "name": {
+      "en": "Matrix",
+      "zh": "矩阵",
+      "ja": "行列"
+    },
+    "description": {
+      "en": "A rectangular array of scalars can represent a linear map once bases have been chosen.",
+      "zh": "选定基后，可用排成矩形的标量数组表示线性映射。",
+      "ja": "基底を選ぶと、線形写像をスカラーの長方形の配列で表せる。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Sheldon Axler, Linear Algebra Done Right"
+    ]
+  },
+  {
+    "id": "ideal",
+    "type": "concept",
+    "name": {
+      "en": "Ideal",
+      "zh": "理想",
+      "ja": "イデアル"
+    },
+    "description": {
+      "en": "In a commutative ring an ideal is an additive subgroup closed under multiplication by arbitrary ring elements.",
+      "zh": "交换环中，理想是对环中任意元素的乘法封闭的加法子群。",
+      "ja": "可換環において、環の任意の元を掛けても閉じている加法部分群。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebra",
+      "number-theory"
+    ],
+    "year": 1871,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "David S. Dummit & Richard M. Foote, Abstract Algebra"
+    ]
+  },
+  {
+    "id": "prime",
+    "type": "concept",
+    "name": {
+      "en": "Prime Number",
+      "zh": "素数",
+      "ja": "素数"
+    },
+    "description": {
+      "en": "An integer greater than one whose only positive divisors are one and itself.",
+      "zh": "大于一且正因子只有一和自身的整数。",
+      "ja": "一より大きく、正の約数が一と自分自身だけの整数。"
+    },
+    "aliases": [
+      "质数",
+      "primes",
+      "prime numbers"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": -300,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ]
+  },
+  {
+    "id": "congruence",
+    "type": "concept",
+    "name": {
+      "en": "Modular Congruence",
+      "zh": "同余",
+      "ja": "合同"
+    },
+    "description": {
+      "en": "Two integers are congruent modulo a positive integer when their difference is divisible by it.",
+      "zh": "两整数之差能被给定正整数整除时，称它们关于这个模同余。",
+      "ja": "二整数の差がある正整数で割り切れるとき、その正整数を法として合同という。"
+    },
+    "aliases": [
+      "modular arithmetic"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1801,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers"
+    ],
+    "formula": "a\\equiv b\\pmod m\\iff m\\mid(a-b)"
+  },
+  {
+    "id": "zeta",
+    "type": "concept",
+    "name": {
+      "en": "Riemann Zeta Function",
+      "zh": "黎曼 ζ 函数",
+      "ja": "リーマンゼータ関数"
+    },
+    "description": {
+      "en": "The Dirichlet series converges for real part greater than one and continues meromorphically to the plane with a simple pole at one.",
+      "zh": "狄利克雷级数在实部大于一时收敛，可亚纯延拓到整个复平面。唯一的极点在 s = 1，且为单极点。",
+      "ja": "実部が一より大きいところで収束するディリクレ級数で、一にのみ単純極を持つ有理型関数として全平面に延長される。"
+    },
+    "aliases": [
+      "黎曼泽塔函数",
+      "Riemann zeta",
+      "ζ"
+    ],
+    "fields": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": 1859,
+    "approximate": true,
+    "importance": 9,
+    "sources": [
+      "Tom M. Apostol, Introduction to Analytic Number Theory"
+    ],
+    "formula": "\\zeta(s)=\\sum_{n=1}^\\infty n^{-s},\\quad \\Re s>1"
+  },
+  {
+    "id": "elliptic-curve",
+    "type": "concept",
+    "name": {
+      "en": "Elliptic Curve",
+      "zh": "椭圆曲线",
+      "ja": "楕円曲線"
+    },
+    "description": {
+      "en": "A smooth projective geometrically integral curve of genus one with a distinguished rational point. Its points carry a group law.",
+      "zh": "带有指定有理点、亏格为一的光滑射影几何整曲线，其点带有群结构。",
+      "ja": "指定された有理点を持つ種数一の滑らかな射影的幾何学的整曲線。その点には群構造が入る。"
+    },
+    "aliases": [
+      "elliptic curves"
+    ],
+    "fields": [
+      "number-theory",
+      "algebraic-geometry"
+    ],
+    "year": 1830,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Joseph H. Silverman, The Arithmetic of Elliptic Curves"
+    ]
+  },
+  {
+    "id": "variety",
+    "type": "concept",
+    "name": {
+      "en": "Affine Algebraic Set",
+      "zh": "仿射代数集",
+      "ja": "アフィン代数集合"
+    },
+    "description": {
+      "en": "The common zero locus of a family of polynomials in affine space.",
+      "zh": "仿射空间中一族多项式的公共零点集。",
+      "ja": "アフィン空間で多項式の族が同時に零となる点の集合。"
+    },
+    "aliases": [],
+    "fields": [
+      "algebraic-geometry"
+    ],
+    "year": 1850,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Robin Hartshorne, Algebraic Geometry"
+    ],
+    "formula": "V(I)=\\{x:f(x)=0\\ \\forall f\\in I\\}"
+  },
+  {
+    "id": "scheme",
+    "type": "concept",
+    "name": {
+      "en": "Scheme",
+      "zh": "概形",
+      "ja": "スキーム"
+    },
+    "description": {
+      "en": "A locally ringed space covered by open subspaces isomorphic to spectra of commutative rings with their structure sheaves.",
+      "zh": "可由同构于交换环的谱及其结构层的开子空间覆盖的局部赋环空间。",
+      "ja": "可換環のスペクトルとその構造層に同型な開部分空間で被覆される局所環付き空間。"
+    },
+    "aliases": [
+      "概型"
+    ],
+    "fields": [
+      "algebraic-geometry"
+    ],
+    "year": 1960,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Robin Hartshorne, Algebraic Geometry"
+    ]
+  },
+  {
+    "id": "graph",
+    "type": "concept",
+    "name": {
+      "en": "Graph",
+      "zh": "图",
+      "ja": "グラフ"
+    },
+    "description": {
+      "en": "A simple undirected graph consists of vertices and edges joining unordered pairs of distinct vertices, without repetitions.",
+      "zh": "简单无向图由顶点和边组成，每条边连接两个不同的顶点，且无重边。",
+      "ja": "単純無向グラフは頂点と、異なる二頂点の順序を考えない対を結ぶ重複のない辺からなる。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1736,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Reinhard Diestel, Graph Theory"
+    ],
+    "formula": "G=(V,E)"
+  },
+  {
+    "id": "tree",
+    "type": "concept",
+    "name": {
+      "en": "Tree",
+      "zh": "树",
+      "ja": "木"
+    },
+    "description": {
+      "en": "A connected undirected graph with no cycles. A finite tree on n vertices has exactly n−1 edges.",
+      "zh": "连通且无圈的无向图。有 n 个顶点的有限树恰有 n−1 条边。",
+      "ja": "連結で閉路のない無向グラフ。頂点数 n の有限な木の辺数は n−1 である。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1857,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Reinhard Diestel, Graph Theory"
+    ]
+  },
+  {
+    "id": "planar-graph",
+    "type": "concept",
+    "name": {
+      "en": "Planar Graph",
+      "zh": "平面可嵌入图",
+      "ja": "平面的グラフ"
+    },
+    "description": {
+      "en": "A graph drawable in the plane so that edges meet only at common endpoints.",
+      "zh": "能画在平面上且边仅在公共端点相交的图。",
+      "ja": "辺が共通の端点以外で交わらないように平面上に描けるグラフ。"
+    },
+    "aliases": [
+      "平面图",
+      "可平面图"
+    ],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1852,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Reinhard Diestel, Graph Theory"
+    ]
+  },
+  {
+    "id": "generating-function",
+    "type": "concept",
+    "name": {
+      "en": "Generating Function",
+      "zh": "生成函数",
+      "ja": "母関数"
+    },
+    "description": {
+      "en": "An ordinary generating function encodes a sequence as coefficients of a formal power series.",
+      "zh": "普通生成函数把数列编码为形式幂级数的系数。",
+      "ja": "通常型母関数は、数列を形式的べき級数の係数として表す。"
+    },
+    "aliases": [
+      "母函数"
+    ],
+    "fields": [
+      "combinatorics"
+    ],
+    "year": 1730,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Richard P. Stanley, Enumerative Combinatorics, Vol. 1"
+    ],
+    "formula": "A(x)=\\sum_{n\\ge0}a_nx^n"
+  },
+  {
+    "id": "permutation",
+    "type": "concept",
+    "name": {
+      "en": "Permutation",
+      "zh": "置换",
+      "ja": "置換"
+    },
+    "description": {
+      "en": "A bijection from a set to itself. Permutations form a group under composition.",
+      "zh": "集合到自身的双射。所有置换在复合运算下构成群。",
+      "ja": "集合からそれ自身への全単射。置換全体は合成について群をなす。"
+    },
+    "aliases": [],
+    "fields": [
+      "combinatorics",
+      "algebra"
+    ],
+    "year": 1770,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Richard P. Stanley, Enumerative Combinatorics, Vol. 1"
+    ]
+  },
+  {
+    "id": "set",
+    "type": "concept",
+    "name": {
+      "en": "Set",
+      "zh": "集合",
+      "ja": "集合"
+    },
+    "description": {
+      "en": "In axiomatic set theory membership is primitive, and two sets coincide exactly when they have the same elements.",
+      "zh": "公理集合论以隶属关系为基本关系。两个集合相等当且仅当它们的元素相同。",
+      "ja": "公理的集合論では所属関係を基本とし、二集合が等しいのは元が一致するときに限る。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1874,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Thomas Jech, Set Theory"
+    ],
+    "formula": "A=B\\iff\\forall x\\,(x\\in A\\iff x\\in B)"
+  },
+  {
+    "id": "cardinality",
+    "type": "concept",
+    "name": {
+      "en": "Cardinality",
+      "zh": "基数",
+      "ja": "濃度"
+    },
+    "description": {
+      "en": "Two sets have the same cardinality when a bijection between them exists, even for infinite sets.",
+      "zh": "存在双射的两个集合具有相同基数，对无限集也如此。",
+      "ja": "有限・無限を問わず、二集合の間に全単射が存在するとき、それらは同じ濃度を持つ。"
+    },
+    "aliases": [
+      "势",
+      "cardinal number"
+    ],
+    "fields": [
+      "logic"
+    ],
+    "year": 1874,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Thomas Jech, Set Theory"
+    ]
+  },
+  {
+    "id": "first-order-logic",
+    "type": "concept",
+    "name": {
+      "en": "First-Order Logic",
+      "zh": "一阶逻辑",
+      "ja": "一階述語論理"
+    },
+    "description": {
+      "en": "Quantifiers range over individual elements of a structure. Relations and functions are interpreted on that domain.",
+      "zh": "量词遍历结构中的个体，关系与函数在相应论域上解释。",
+      "ja": "量化は構造の個々の要素に対して行い、関係や関数はその領域上で解釈する。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic"
+    ],
+    "year": 1879,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Herbert B. Enderton, A Mathematical Introduction to Logic"
+    ]
+  },
+  {
+    "id": "turing-machine",
+    "type": "concept",
+    "name": {
+      "en": "Turing Machine",
+      "zh": "图灵机",
+      "ja": "チューリング機械"
+    },
+    "description": {
+      "en": "A finite control reads and rewrites symbols on an unbounded tape according to transition rules.",
+      "zh": "有限控制器依照转移规则，在可无限延伸的纸带上读写符号。",
+      "ja": "有限の制御部が遷移規則に従い、際限なく延びるテープ上の記号を読み書きする。"
+    },
+    "aliases": [],
+    "fields": [
+      "logic",
+      "computation"
+    ],
+    "year": 1936,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Michael Sipser, Introduction to the Theory of Computation"
+    ]
+  },
+  {
+    "id": "algorithm",
+    "type": "concept",
+    "name": {
+      "en": "Algorithm",
+      "zh": "算法",
+      "ja": "アルゴリズム"
+    },
+    "description": {
+      "en": "A finite description of effective steps for computing a result. A decision algorithm must halt on every input.",
+      "zh": "用有限描述给出求取结果的有效步骤。判定算法必须对每个输入停机。",
+      "ja": "結果を求める実行可能な手順を有限に記述したもの。判定アルゴリズムはすべての入力で停止する。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation"
+    ],
+    "year": 825,
+    "approximate": true,
+    "importance": 8,
+    "sources": [
+      "Michael Sipser, Introduction to the Theory of Computation",
+      "J. L. Berggren, Episodes in the Mathematics of Medieval Islam"
+    ]
+  },
+  {
+    "id": "newton-method",
+    "type": "concept",
+    "name": {
+      "en": "Newton’s Method",
+      "zh": "牛顿迭代法",
+      "ja": "ニュートン法"
+    },
+    "description": {
+      "en": "Approximate a zero by taking the next iterate at the tangent line’s intercept, provided the derivative is nonzero.",
+      "zh": "若导数非零，就取切线与横轴交点的横坐标作下一次迭代值，逼近函数零点。",
+      "ja": "導関数が零でないとき、接線と横軸の交点の座標を次の近似値として零点を求める。"
+    },
+    "aliases": [
+      "Newton-Raphson",
+      "牛顿法"
+    ],
+    "fields": [
+      "computation",
+      "analysis"
+    ],
+    "year": 1669,
+    "approximate": true,
+    "importance": 7,
+    "sources": [
+      "Richard L. Burden & J. Douglas Faires, Numerical Analysis"
+    ],
+    "formula": "x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}"
+  },
+  {
+    "id": "finite-difference",
+    "type": "concept",
+    "name": {
+      "en": "Finite Difference",
+      "zh": "有限差分",
+      "ja": "有限差分"
+    },
+    "description": {
+      "en": "Differences of sampled function values approximate derivatives after scaling by powers of the mesh size.",
+      "zh": "用采样点上的函数值之差，除以适当次幂的步长，近似导数。",
+      "ja": "標本点での関数値の差を刻み幅の適切なべきで割り、導関数を近似する。"
+    },
+    "aliases": [],
+    "fields": [
+      "computation",
+      "pde"
+    ],
+    "year": 1715,
+    "approximate": true,
+    "importance": 6,
+    "sources": [
+      "Richard L. Burden & J. Douglas Faires, Numerical Analysis"
+    ],
+    "formula": "f'(x)\\approx\\frac{f(x+h)-f(x)}{h}"
+  }
+]

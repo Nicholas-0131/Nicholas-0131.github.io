@@ -1,0 +1,573 @@
+[
+  {
+    "source": "forms",
+    "target": "stokes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The boundary integrand is a differential form of degree n−1.",
+      "zh": "边界上的被积对象是 n−1 次微分形式。",
+      "ja": "境界上で積分するのは n−1 次微分形式である。"
+    }
+  },
+  {
+    "source": "exterior-derivative",
+    "target": "stokes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Taking d produces the top-degree form integrated over the interior.",
+      "zh": "外微分产生在内部积分的最高次形式。",
+      "ja": "外微分によって内部で積分する最高次形式を得る。"
+    }
+  },
+  {
+    "source": "oriented-manifold",
+    "target": "stokes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "An outward normal followed by a positive boundary frame gives the orientation of the manifold.",
+      "zh": "外法向量接边界正向标架给出流形的正定向。",
+      "ja": "外向き法線に境界の正の枠を続けると多様体の正の向きになる。"
+    }
+  },
+  {
+    "source": "stokes",
+    "target": "integration-pairing",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Integrating an exact form on a cycle gives zero because the boundary vanishes.",
+      "zh": "闭链没有边界，因此恰当形式在闭链上的积分为零。",
+      "ja": "サイクルの境界は零なので完全形式の積分は零になる。"
+    }
+  },
+  {
+    "source": "integration-pairing",
+    "target": "de-rham-theorem",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Integration over singular simplices defines the comparison map.",
+      "zh": "在光滑奇异单形上积分给出比较映射。",
+      "ja": "滑らかな特異単体上の積分が比較写像を与える。"
+    }
+  },
+  {
+    "source": "de-rham-theorem",
+    "target": "de-rham-cohomology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Integration identifies de Rham cohomology with real singular cohomology.",
+      "zh": "积分给出德拉姆上同调与实系数奇异上同调的同构。",
+      "ja": "積分がド・ラームコホモロジーと実特異コホモロジーの同型を与える。"
+    }
+  },
+  {
+    "source": "hodge-decomposition",
+    "target": "hodge-theory",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On a closed oriented Riemannian manifold each de Rham class has a unique harmonic representative.",
+      "zh": "闭定向黎曼流形上每个德拉姆上同调类都有唯一调和代表。",
+      "ja": "閉じた向き付けられたリーマン多様体上では各ド・ラーム類に調和代表がただ一つある。"
+    }
+  },
+  {
+    "source": "curvature",
+    "target": "gauss-bonnet",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "On a closed surface the integral of Gaussian curvature measures the Euler characteristic up to a factor of 2π.",
+      "zh": "闭曲面的高斯曲率积分等于欧拉示性数的 2π 倍。",
+      "ja": "閉曲面のガウス曲率の積分はオイラー標数の 2π 倍になる。"
+    }
+  },
+  {
+    "source": "gauss-bonnet",
+    "target": "euler-characteristic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For a smooth disk the curvature and oriented boundary terms sum to 2π since χ = 1.",
+      "zh": "光滑圆盘的欧拉示性数为 1，曲率与定向边界项之和为 2π。",
+      "ja": "滑らかな円板では χ = 1 なので曲率項と向き付けられた境界項の和は 2π になる。"
+    }
+  },
+  {
+    "source": "pythagorean",
+    "target": "elements",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Book I, proposition 47 gives a proof by comparing areas.",
+      "zh": "第一卷命题 47 比较图形面积给出证明。",
+      "ja": "第1巻命題47は面積の比較で証明する。"
+    }
+  },
+  {
+    "source": "euclid",
+    "target": "elements",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Euclid organized geometry into a deductive sequence of propositions.",
+      "zh": "欧几里得将几何知识组织为演绎命题体系。",
+      "ja": "ユークリッドは幾何学を演繹的な命題の体系にまとめた。"
+    }
+  },
+  {
+    "source": "elements",
+    "target": "euclidean-geometry",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The parallel postulate shapes the geometry of the plane in Book I.",
+      "zh": "第一卷的平行公设刻画欧氏平面的几何。",
+      "ja": "第1巻の平行線公準がユークリッド平面の幾何を特徴づける。"
+    }
+  },
+  {
+    "source": "euclid-primes",
+    "target": "euclid",
+    "type": "PROVED_BY",
+    "description": {
+      "en": "Book IX, proposition 20 constructs a prime outside any finite list of primes.",
+      "zh": "第九卷命题 20 说明任意有限素数表外仍有素数。",
+      "ja": "第9巻命題20は有限の素数表の外に素数があることを示す。"
+    }
+  },
+  {
+    "source": "liu-hui",
+    "target": "nine-chapters",
+    "type": "CONTRIBUTED_TO",
+    "year": 263,
+    "description": {
+      "en": "Liu Hui explained the reasoning behind algorithms in his commentary.",
+      "zh": "刘徽为《九章算术》作注，阐明算法原理。",
+      "ja": "劉徽は『九章算術』の注で算法の根拠を説明した。"
+    }
+  },
+  {
+    "source": "newton",
+    "target": "principia",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Newton set out his laws of motion in the Principia.",
+      "zh": "牛顿在《原理》中阐述运动定律。",
+      "ja": "ニュートンは『プリンキピア』で運動法則を述べた。"
+    }
+  },
+  {
+    "source": "principia",
+    "target": "newtonian-mechanics",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The laws are used to derive orbital motion under central forces.",
+      "zh": "运动定律用于推导中心力作用下的轨道运动。",
+      "ja": "運動法則から中心力による軌道運動を導く。"
+    }
+  },
+  {
+    "source": "newton",
+    "target": "ftc",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Newton related recovering a fluent from a fluxion to quadrature.",
+      "zh": "牛顿把由流数求流量的逆问题与求积联系起来。",
+      "ja": "ニュートンは流率から流量を求める逆問題を求積と結び付けた。"
+    }
+  },
+  {
+    "source": "ftc",
+    "target": "derivative",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Differentiating the integral with variable upper endpoint recovers a continuous integrand.",
+      "zh": "对变上限积分求导得到原来的连续被积函数。",
+      "ja": "上端を変数とする積分を微分すると連続な被積分関数に戻る。"
+    }
+  },
+  {
+    "source": "ftc",
+    "target": "riemann-integral",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For continuous data the integral in the theorem can be taken in the Riemann sense.",
+      "zh": "对连续函数可用黎曼积分表述基本定理。",
+      "ja": "連続関数ではリーマン積分で基本定理を述べられる。"
+    }
+  },
+  {
+    "source": "fourier",
+    "target": "heat-book",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Fourier presented a mathematical theory of heat conduction in this treatise.",
+      "zh": "傅里叶在此书中阐述热传导的数学理论。",
+      "ja": "フーリエはこの著作で熱伝導の数学理論を述べた。"
+    }
+  },
+  {
+    "source": "fourier",
+    "target": "fourier-series",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Fourier developed trigonometric expansions to represent initial temperatures.",
+      "zh": "傅里叶发展了表示初始温度的三角级数展开。",
+      "ja": "フーリエは初期温度を表す三角級数展開を発展させた。"
+    }
+  },
+  {
+    "source": "heat-book",
+    "target": "heat-equation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The governing equation links the temperature rate to spatial second derivatives.",
+      "zh": "热方程把温度变化率与空间二阶导数联系起来。",
+      "ja": "熱方程式が温度の変化率を空間の二階微分と結ぶ。"
+    }
+  },
+  {
+    "source": "fourier",
+    "target": "heat-equation",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Fourier modeled heat conduction by a diffusion equation.",
+      "zh": "傅里叶用扩散方程描述热传导。",
+      "ja": "フーリエは熱伝導を拡散方程式で表した。"
+    }
+  },
+  {
+    "source": "riemann",
+    "target": "riemannian-geometry",
+    "type": "CONTRIBUTED_TO",
+    "year": 1854,
+    "description": {
+      "en": "His habilitation lecture considered distance on manifolds of arbitrary dimension.",
+      "zh": "他的大学授课资格演讲讨论任意维流形上的距离。",
+      "ja": "教授資格講演で任意次元の多様体の距離を論じた。"
+    }
+  },
+  {
+    "source": "riemann",
+    "target": "riemann-mapping",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "His dissertation used the Dirichlet principle. Later work supplied a rigorous foundation.",
+      "zh": "黎曼的博士论文使用了狄利克雷原理，后来才有严格的基础。",
+      "ja": "学位論文でディリクレ原理を使い、その厳密な基礎は後に整えられた。"
+    }
+  },
+  {
+    "source": "riemann-mapping",
+    "target": "holomorphic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A conformal equivalence of plane domains is a bijective holomorphic map with holomorphic inverse.",
+      "zh": "平面区域的双全纯等价要求映射及其逆都全纯。",
+      "ja": "平面領域の双正則写像は逆写像も正則な全単射である。"
+    }
+  },
+  {
+    "source": "riemann-hypothesis",
+    "target": "riemann",
+    "type": "INTRODUCED_BY",
+    "year": 1859,
+    "description": {
+      "en": "Riemann proposed that the nontrivial zeros lie on the critical line.",
+      "zh": "黎曼提出非平凡零点位于临界线上。",
+      "ja": "リーマンは非自明な零点が臨界線上にあると予想した。"
+    }
+  },
+  {
+    "source": "riemann",
+    "target": "zeta",
+    "type": "CONTRIBUTED_TO",
+    "year": 1859,
+    "description": {
+      "en": "Riemann studied the zeta function as a function of a complex variable.",
+      "zh": "黎曼将 ζ 函数作为复变函数研究。",
+      "ja": "リーマンはゼータ関数を複素変数の関数として調べた。"
+    }
+  },
+  {
+    "source": "poincare",
+    "target": "fundamental-group",
+    "type": "CONTRIBUTED_TO",
+    "description": {
+      "en": "Poincaré introduced the fundamental group to distinguish spaces by loops.",
+      "zh": "庞加莱引入基本群，以闭路区分空间。",
+      "ja": "ポアンカレはループで空間を区別する基本群を導入した。"
+    }
+  },
+  {
+    "source": "fundamental-group",
+    "target": "poincare-conjecture",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The hypothesis requires every loop to contract to a point.",
+      "zh": "假设要求每条闭路都能收缩到一点。",
+      "ja": "仮定はすべてのループが一点に縮むことを要求する。"
+    }
+  },
+  {
+    "source": "poincare-conjecture",
+    "target": "poincare",
+    "type": "INTRODUCED_BY",
+    "year": 1904,
+    "description": {
+      "en": "Poincaré asked whether simple connectivity characterizes the three-sphere among closed connected 3-manifolds.",
+      "zh": "庞加莱问单连通性是否在闭连通三维流形中刻画三维球面。",
+      "ja": "ポアンカレは単連結性が閉連結三次元多様体の中で三次元球面を特徴づけるか問うた。"
+    }
+  },
+  {
+    "source": "poincare-conjecture",
+    "target": "perelman",
+    "type": "PROVED_BY",
+    "year": 2003,
+    "description": {
+      "en": "Perelman completed a Ricci flow approach to geometrization and the Poincaré conjecture.",
+      "zh": "佩雷尔曼用里奇流方法解决了几何化猜想及庞加莱猜想。",
+      "ja": "ペレルマンはリッチフローを用いて幾何化予想とポアンカレ予想を解決した。"
+    }
+  },
+  {
+    "source": "perelman",
+    "target": "ricci-flow",
+    "type": "CONTRIBUTED_TO",
+    "year": 2003,
+    "description": {
+      "en": "Perelman developed monotonicity tools and surgery for three-dimensional Ricci flow.",
+      "zh": "佩雷尔曼发展了三维里奇流的单调性工具与手术方法。",
+      "ja": "ペレルマンは三次元リッチフローの単調性の手法と手術を発展させた。"
+    }
+  },
+  {
+    "source": "ricci-flow",
+    "target": "hamilton",
+    "type": "INTRODUCED_BY",
+    "year": 1982,
+    "description": {
+      "en": "Hamilton introduced the flow to study three-manifolds with positive Ricci curvature.",
+      "zh": "哈密顿引入此流研究具有正里奇曲率的三维流形。",
+      "ja": "ハミルトンは正のリッチ曲率を持つ三次元多様体の研究にこの流れを導入した。"
+    }
+  },
+  {
+    "source": "fermat-last",
+    "target": "wiles",
+    "type": "PROVED_BY",
+    "year": 1995,
+    "description": {
+      "en": "Wiles proved semistable modularity, with a key step in joint work with Richard Taylor.",
+      "zh": "怀尔斯证明了半稳定情形的模性，其中关键一步与理查德·泰勒合作完成。",
+      "ja": "ワイルズは半安定の場合のモジュラー性を示し、重要な段階でリチャード・テイラーと共同研究した。"
+    }
+  },
+  {
+    "source": "kakeya-3d",
+    "target": "hong-wang",
+    "type": "PROVED_BY",
+    "year": 2025,
+    "description": {
+      "en": "Wang and Zahl established full dimension using estimates for unions of convex sets.",
+      "zh": "王虹与扎尔利用凸集并的估计证明满维性。",
+      "ja": "王虹とザールは凸集合の和集合の評価から全次元性を示した。"
+    }
+  },
+  {
+    "source": "kakeya-3d",
+    "target": "zahl",
+    "type": "PROVED_BY",
+    "year": 2025,
+    "description": {
+      "en": "Zahl and Wang obtained both the Hausdorff and Minkowski dimension statements.",
+      "zh": "扎尔与王虹同时得到豪斯多夫维数与闵可夫斯基维数结论。",
+      "ja": "ザールと王虹はハウスドルフ次元とミンコフスキー次元の両方を決定した。"
+    }
+  },
+  {
+    "source": "sample-mean",
+    "target": "clt",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For iid data with positive finite variance, center the mean and divide by its standard error.",
+      "zh": "独立同分布样本的方差有限且为正时，将样本均值中心化后除以其标准误。",
+      "ja": "独立同分布で分散が有限かつ正のとき、標本平均を中心化し標準誤差で割る。"
+    }
+  },
+  {
+    "source": "clt",
+    "target": "normal-distribution",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The limiting law of the standardized mean is standard normal.",
+      "zh": "标准化均值的极限分布为标准正态分布。",
+      "ja": "標準化した平均の極限分布は標準正規分布である。"
+    }
+  },
+  {
+    "source": "frontier",
+    "target": "s-kakeya",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "One direction is area minimization under a family of containment constraints.",
+      "zh": "研究方向之一是在一族包含条件下极小化面积。",
+      "ja": "包含条件の族のもとで面積を最小化する研究テーマ。"
+    }
+  },
+  {
+    "source": "frontier",
+    "target": "sphere-poisson",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "This project studies estimates and regularity on the sphere.",
+      "zh": "该项目关注球面上的估计与正则性。",
+      "ja": "球面上の評価と正則性を調べるテーマ。"
+    }
+  },
+  {
+    "source": "convex-kakeya",
+    "target": "s-kakeya",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Take S to be a unit segment. Each angle requires one translated copy.",
+      "zh": "令 S 为单位线段，每个角度只要求一个平移副本。",
+      "ja": "S を単位線分とすると各角度に一つの平行移動像を求める問題になる。"
+    }
+  },
+  {
+    "source": "support-function",
+    "target": "s-kakeya",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For compact convex A, containment amounts to comparing support functions in every direction for each chosen translate.",
+      "zh": "对紧凸集 A，可用各方向支撑函数的不等式检验每个平移副本是否包含于其中。",
+      "ja": "コンパクトな凸集合 A への包含は各平行移動像の支持関数を全方向で比較して判定できる。"
+    }
+  },
+  {
+    "source": "convex-body",
+    "target": "s-kakeya",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For compact S with two distinct points, every compact convex cover has nonempty interior.",
+      "zh": "若紧集 S 含两个不同的点，覆盖所有方向的紧凸集必有非空内部。",
+      "ja": "異なる二点を含むコンパクトな S では全方向を覆うコンパクト凸集合の内部は空でない。"
+    }
+  },
+  {
+    "source": "laplace-beltrami",
+    "target": "sphere-poisson",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The Laplacian in this equation is defined by the spherical metric.",
+      "zh": "方程中的拉普拉斯算子由球面度量确定。",
+      "ja": "方程式のラプラシアンは球面の計量で定まる。"
+    }
+  },
+  {
+    "source": "lax-milgram",
+    "target": "sphere-poisson",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For mean-zero data the weak problem can be posed on mean-zero Sobolev functions, where Poincaré’s inequality gives coercivity.",
+      "zh": "对零均值数据，可在零均值索伯列夫空间中建立弱形式，庞加莱不等式给出强制性。",
+      "ja": "平均零のデータに対し平均零のソボレフ空間で弱形式を考えるとポアンカレ不等式が強圧性を与える。"
+    }
+  },
+  {
+    "source": "sphere-poisson",
+    "target": "poisson-equation",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Here the underlying space is the unit two-sphere.",
+      "zh": "这里的底空间是二维单位球面。",
+      "ja": "ここでの空間は二次元単位球面である。"
+    }
+  },
+  {
+    "source": "probability",
+    "target": "measure-theory",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Probability measures assign total mass one, and expectation is integration.",
+      "zh": "概率测度总质量为一，期望是对它的积分。",
+      "ja": "確率測度の全質量は一で、期待値はその測度による積分である。"
+    }
+  },
+  {
+    "source": "pythagoras",
+    "target": "pythagorean",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The conventional name records a tradition. No first proof is attributed here.",
+      "zh": "传统名称保留了历史上的联系，这里不认定最早证明者。",
+      "ja": "慣用名は伝承を反映する。最初の証明者をここでは特定しない。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "schanuel",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Schanuel’s lower bound concerns the transcendence degree of a field generated by numbers and their exponentials.",
+      "zh": "尚纽尔猜想讨论由若干数及其指数生成的域的超越次数下界。",
+      "ja": "シャヌエル予想は数とその指数関数の値が生成する体の超越次数の下界を扱う。"
+    }
+  },
+  {
+    "source": "catalan-conjecture",
+    "target": "fermat-last",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Both concern integral powers. Catalan fixes the difference at one and permits unequal exponents.",
+      "zh": "两者都研究整数幂。卡塔兰问题固定差为一，允许指数不同。",
+      "ja": "どちらも整数の冪を扱う。カタランの問題は差を一とし、異なる指数を許す。"
+    }
+  },
+  {
+    "source": "mordell-conjecture",
+    "target": "algebraic-geometry",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The genus of a smooth projective curve constrains the size of its set of rational points over a number field.",
+      "zh": "数域上的光滑射影几何整曲线的亏格制约其有理点集。",
+      "ja": "数体上の滑らかな射影幾何整曲線の種数は有理点集合の大きさを制約する。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "circle-squaring",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A straightedge and compass construction would make the square root of π algebraic via a tower of quadratic extensions.",
+      "zh": "若可尺规求积，通过二次扩张塔可推出 π 的平方根是代数数。",
+      "ja": "作図できれば二次拡大の塔により π の平方根が代数的になる。"
+    }
+  },
+  {
+    "source": "logic",
+    "target": "computation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Decision problems link formal sentences with algorithms that decide their truth in a given structure.",
+      "zh": "判定问题把形式语句与判断它在指定结构中真假的算法联系起来。",
+      "ja": "決定問題は形式文と、指定した構造でその真偽を判定するアルゴリズムを結ぶ。"
+    }
+  },
+  {
+    "source": "pde",
+    "target": "differential-geometry",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Evolution equations such as Ricci flow deform a metric by its curvature.",
+      "zh": "里奇流等演化方程利用曲率改变度量。",
+      "ja": "リッチフローなどの発展方程式は曲率を用いて計量を変形する。"
+    }
+  },
+  {
+    "source": "convex-geometry",
+    "target": "harmonic-analysis",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Bounds on the volume of thin tubes inside convex sets enter the three-dimensional Kakeya argument.",
+      "zh": "凸集内细管的体积估计出现在三维挂谷问题的证明中。",
+      "ja": "凸集合内の細い管の体積評価は三次元掛谷問題の証明で使われる。"
+    }
+  }
+]

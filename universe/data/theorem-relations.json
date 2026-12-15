@@ -1,0 +1,712 @@
+[
+  {
+    "source": "ftc",
+    "target": "stokes",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "On an interval the induced boundary is the right endpoint minus the left endpoint. A function is a zero-form.",
+      "zh": "区间的定向边界是右端点减左端点，函数相当于零次形式。",
+      "ja": "区間の向き付けられた境界は右端点から左端点を引いたものになり、関数は零次形式である。"
+    }
+  },
+  {
+    "source": "green-theorem",
+    "target": "stokes",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "On an oriented plane region use the one-form P dx + Q dy. Its exterior derivative has coefficient Qₓ − Pᵧ.",
+      "zh": "在定向平面区域上取一次形式 P dx + Q dy，其外微分的系数为 Qₓ − Pᵧ。",
+      "ja": "向き付けられた平面領域上の一次形式 P dx + Q dy の外微分の係数は Qₓ − Pᵧ である。"
+    }
+  },
+  {
+    "source": "classical-stokes",
+    "target": "stokes",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Restrict the one-form dual to the vector field to a surface. Its exterior derivative measures curl flux.",
+      "zh": "将向量场对偶的一次形式限制在曲面上，其外微分度量旋度通量。",
+      "ja": "ベクトル場に双対な一次形式を曲面に制限すると、その外微分が回転の流束を表す。"
+    }
+  },
+  {
+    "source": "divergence",
+    "target": "stokes",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Contract the volume form with the vector field. The exterior derivative of this flux form is divergence times volume.",
+      "zh": "用向量场内乘体积形式得到通量形式，其外微分等于散度乘体积形式。",
+      "ja": "体積形式にベクトル場を内部積すると流束形式を得る。その外微分は発散と体積形式の積である。"
+    }
+  },
+  {
+    "source": "stokes",
+    "target": "de-rham-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Stokes identifies integration of an exterior derivative with integration over a chain boundary, so integration induces a map on cohomology.",
+      "zh": "斯托克斯公式把外微分的积分转为链边界上的积分，从而使积分诱导上同调映射。",
+      "ja": "外微分の積分が鎖の境界上の積分に一致するため、積分はコホモロジー上の写像を誘導する。"
+    }
+  },
+  {
+    "source": "poincare-lemma",
+    "target": "de-rham-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Local exactness in positive degrees supplies the calculation on contractible coordinate balls.",
+      "zh": "正次数形式的局部恰当性给出可缩坐标球上的上同调计算。",
+      "ja": "正次数での局所完全性から可縮な座標球でのコホモロジーが計算できる。"
+    }
+  },
+  {
+    "source": "mayer-vietoris",
+    "target": "de-rham-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "One proof compares the sequences for differential forms and real singular cochains to pass from open sets to their union.",
+      "zh": "一种证明比较微分形式和实奇异上链的正合列，从局部开集过渡到它们的并。",
+      "ja": "微分形式と実係数特異余鎖の完全系列を比較し、各開集合から和集合に移る証明がある。"
+    }
+  },
+  {
+    "source": "hodge-decomposition",
+    "target": "de-rham-theorem",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On closed oriented Riemannian manifolds, harmonic forms give unique representatives of real cohomology classes through de Rham’s isomorphism.",
+      "zh": "在闭定向黎曼流形上，经德拉姆同构，每个实上同调类都有唯一的调和代表元。",
+      "ja": "閉じた向き付けられたリーマン多様体では、ド・ラーム同型を通じて実コホモロジー類が一意な調和代表元を持つ。"
+    }
+  },
+  {
+    "source": "hodge-decomposition",
+    "target": "poincare-duality",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The Hodge star identifies harmonic forms in complementary degrees, realizing real duality on closed oriented Riemannian manifolds.",
+      "zh": "霍奇星算子对应互补次数的调和形式，在闭定向黎曼流形上实现实系数对偶。",
+      "ja": "ホッジ星作用素は相補次数の調和形式を対応させ、閉じた向き付けられたリーマン多様体上で実係数の双対性を実現する。"
+    }
+  },
+  {
+    "source": "egregium",
+    "target": "gauss-bonnet",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Intrinsic Gaussian curvature, independent of the embedding, enters the global curvature integral.",
+      "zh": "与嵌入无关的内蕴高斯曲率正是整体曲率积分中的被积函数。",
+      "ja": "埋め込みに依らない内在的なガウス曲率が大域的な曲率積分の被積分関数になる。"
+    }
+  },
+  {
+    "source": "euler-poincare",
+    "target": "gauss-bonnet",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On a closed triangulated surface the same Euler characteristic is computed from cells, homology or total curvature divided by 2π.",
+      "zh": "闭曲面的三角剖分、同调与总曲率除以 2π 都能计算同一欧拉示性数。",
+      "ja": "閉曲面の三角形分割、ホモロジー、全曲率を 2π で割った値から同じオイラー標数が得られる。"
+    }
+  },
+  {
+    "source": "euler-polyhedron",
+    "target": "euler-poincare",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The boundary of a convex polyhedron decomposes the two-sphere into cells with Euler characteristic two.",
+      "zh": "凸多面体边界给出二维球面的胞腔分解，其欧拉示性数为二。",
+      "ja": "凸多面体の境界は二次元球面を胞体に分け、そのオイラー標数は 2 である。"
+    }
+  },
+  {
+    "source": "riemann-roch",
+    "target": "atiyah-singer",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Apply the index formula to the Dolbeault operator on a line bundle over a compact Riemann surface, using Serre duality for the cokernel.",
+      "zh": "在紧黎曼曲面的线丛上应用多尔博算子的指标公式，再用塞尔对偶刻画余核。",
+      "ja": "コンパクトリーマン面の直線束でドルボー作用素の指数公式を適用し、余核にはセール双対性を使う。"
+    }
+  },
+  {
+    "source": "hopf-rinow",
+    "target": "bonnet-myers",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Completeness gives minimizing geodesics and turns the resulting diameter bound into compactness.",
+      "zh": "完备性保证最短测地线存在，也使所得直径界推出紧致性。",
+      "ja": "完備性によって最短測地線が存在し、得られた直径の上界からコンパクト性が従う。"
+    }
+  },
+  {
+    "source": "van-kampen",
+    "target": "mayer-vietoris",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Both reconstruct invariants of a union from open pieces and their overlap, using fundamental groups or homology respectively.",
+      "zh": "二者都从开集和交集重建并集的不变量，分别处理基本群与同调。",
+      "ja": "どちらも開集合と重なりから和集合の不変量を再構成し、それぞれ基本群とホモロジーを扱う。"
+    }
+  },
+  {
+    "source": "radon-convex",
+    "target": "helly-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Radon’s partition gives the inductive step by splitting witness points into two groups with intersecting hulls.",
+      "zh": "拉东划分把见证点分为凸包相交的两组，给出归纳步骤。",
+      "ja": "ラドン分割で証拠となる点を凸包が交わる二群に分けると帰納法の段階が示せる。"
+    }
+  },
+  {
+    "source": "radon-convex",
+    "target": "caratheodory-theorem",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Both exploit affine dependence among d+2 points to rearrange convex combinations.",
+      "zh": "二者都利用 d+2 个点的仿射相关性重新安排凸组合。",
+      "ja": "どちらも d+2 点のアフィン従属性で凸結合を書き換える。"
+    }
+  },
+  {
+    "source": "separation",
+    "target": "support-reconstruction",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Strict separation of an exterior point from the compact convex set exhibits a supporting half-space excluding that point.",
+      "zh": "将外点与紧凸集严格分离可找到排除该点的支撑半空间。",
+      "ja": "外点をコンパクト凸集合から厳密に分離すると、その点を除く支持半空間が得られる。"
+    }
+  },
+  {
+    "source": "euclid-lemma",
+    "target": "fundamental-arithmetic",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A prime in one factorization must divide a prime in the other. Cancel matching primes and repeat.",
+      "zh": "一个分解中的素数必整除另一分解中的某个素数，逐次消去相同素因子即可。",
+      "ja": "一方の素因数が他方のいずれかの素因数を割るので、一致した素因数を順に消去できる。"
+    }
+  },
+  {
+    "source": "bezout-identity",
+    "target": "euclid-lemma",
+    "type": "IMPLIES",
+    "description": {
+      "en": "If p and a are coprime, multiply a Bézout identity for them by b to show p divides b whenever it divides ab.",
+      "zh": "若 p 与 a 互素，将裴蜀等式乘以 b，可从 p 整除 ab 推出它整除 b。",
+      "ja": "p と a が互いに素なら、ベズーの等式に b を掛けて p が ab を割るとき b を割ることを示せる。"
+    }
+  },
+  {
+    "source": "bezout-identity",
+    "target": "crt",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Bézout coefficients supply the modular inverses used to combine residue classes.",
+      "zh": "裴蜀系数给出合并剩余类所需的模逆元。",
+      "ja": "ベズーの係数から剰余類をまとめるための法に関する逆元が得られる。"
+    }
+  },
+  {
+    "source": "fundamental-arithmetic",
+    "target": "euler-product",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Expanding geometric series at the primes counts each positive integer exactly once by unique factorization.",
+      "zh": "将各素数处的几何级数相乘展开，唯一分解保证每个正整数恰好出现一次。",
+      "ja": "各素数の等比級数を展開すると一意分解により各正整数が一度ずつ現れる。"
+    }
+  },
+  {
+    "source": "prime-number",
+    "target": "euclid-primes",
+    "type": "IMPLIES",
+    "description": {
+      "en": "The asymptotic count grows without bound, so no finite list exhausts the primes.",
+      "zh": "素数计数渐近式无界增长，故有限列表不可能列尽素数。",
+      "ja": "素数の個数の漸近式は限りなく増大し、有限個では尽くせない。"
+    }
+  },
+  {
+    "source": "dirichlet-primes",
+    "target": "euclid-primes",
+    "type": "IMPLIES",
+    "description": {
+      "en": "The progression of positive odd numbers alone contains infinitely many primes.",
+      "zh": "仅正奇数这一等差数列就含有无穷多个素数。",
+      "ja": "正の奇数の等差数列だけでも素数が無限にある。"
+    }
+  },
+  {
+    "source": "euler-totient",
+    "target": "fermat-little",
+    "type": "GENERALIZES",
+    "description": {
+      "en": "For prime modulus p, precisely p−1 residue classes are invertible.",
+      "zh": "模数为素数 p 时，恰有 p−1 个可逆剩余类。",
+      "ja": "法が素数 p なら可逆な剰余類はちょうど p−1 個ある。"
+    }
+  },
+  {
+    "source": "lagrange-group",
+    "target": "euler-totient",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "In the group of units modulo n the order of each element divides the group order φ(n).",
+      "zh": "模 n 单位群的每个元素的阶整除群阶 φ(n)。",
+      "ja": "法 n の単元群で各元の位数は群の位数 φ(n) を割り切る。"
+    }
+  },
+  {
+    "source": "sylow",
+    "target": "cauchy-group",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Take an element of a nontrivial Sylow subgroup other than the identity. A suitable power has order p.",
+      "zh": "取非平凡西罗子群中一个非单位元，其适当次幂的阶为 p。",
+      "ja": "自明でないシロー部分群の単位元以外の元は、適当なべきが位数 p になる。"
+    }
+  },
+  {
+    "source": "galois-theorem",
+    "target": "radicals-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The correspondence translates towers of fields into chains of subgroups for testing solvability.",
+      "zh": "伽罗瓦对应把域塔转化为子群列，用来判定可解性。",
+      "ja": "ガロア対応により体の塔を部分群の列に移し、可解性を調べる。"
+    }
+  },
+  {
+    "source": "radicals-theorem",
+    "target": "abel-ruffini",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The generic polynomial of degree n has Galois group Sₙ, which is not solvable for n at least five.",
+      "zh": "一般 n 次多项式的伽罗瓦群是对称群 Sₙ，当 n 至少为五时不可解。",
+      "ja": "一般 n 次多項式のガロア群は対称群 Sₙ で、n が 5 以上なら可解でない。"
+    }
+  },
+  {
+    "source": "first-isomorphism",
+    "target": "rank-nullity",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For linear maps, the quotient by the kernel is isomorphic to the image. Taking dimensions yields rank–nullity.",
+      "zh": "线性映射的定义域对核取商与像同构，对两边取维数得到秩–零度公式。",
+      "ja": "線形写像では核による商空間が像と同型で、次元を取ると次元定理になる。"
+    }
+  },
+  {
+    "source": "spectral",
+    "target": "svd",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "An orthonormal eigenbasis of A* A gives the right singular vectors. Eigenvalues are squared singular values.",
+      "zh": "A* A 的标准正交特征基给出右奇异向量，特征值为奇异值的平方。",
+      "ja": "A* A の正規直交固有基底が右特異ベクトルを与え、固有値は特異値の二乗である。"
+    }
+  },
+  {
+    "source": "svd",
+    "target": "eckart-young",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Truncating the singular value decomposition constructs a best low-rank approximation.",
+      "zh": "截断奇异值分解构造出最优低秩逼近。",
+      "ja": "特異値分解を打ち切ると最良低ランク近似が得られる。"
+    }
+  },
+  {
+    "source": "extreme-value",
+    "target": "rolle-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Unless the function is constant, at least one extremum is attained in the interior, where differentiability forces derivative zero.",
+      "zh": "若函数非常值，至少有一个最值在内部取到，可导性使该点导数为零。",
+      "ja": "定数でなければ少なくとも一方の極値を内部で取り、微分可能性からそこで導関数が零になる。"
+    }
+  },
+  {
+    "source": "rolle-theorem",
+    "target": "mean-value",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Equal endpoint values make the secant slope zero.",
+      "zh": "两端函数值相等时，割线斜率为零。",
+      "ja": "両端の値が等しければ割線の傾きは零になる。"
+    }
+  },
+  {
+    "source": "mean-value",
+    "target": "cauchy-mean",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Taking the second function to be the identity recovers the ordinary mean value formula.",
+      "zh": "令第二个函数为恒等函数即得通常的中值公式。",
+      "ja": "第二の関数に恒等写像を取ると通常の平均値公式になる。"
+    }
+  },
+  {
+    "source": "mean-value",
+    "target": "taylor-theorem",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The degree-zero Taylor expansion with Lagrange remainder is the mean value formula when the derivative is continuous.",
+      "zh": "导数连续时，带拉格朗日余项的零阶泰勒展开即中值公式。",
+      "ja": "導関数が連続なら、ラグランジュ剰余項を持つ零次テイラー展開が平均値公式になる。"
+    }
+  },
+  {
+    "source": "taylor-theorem",
+    "target": "newton-convergence",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Expansion about the iterate estimates the term left after canceling the linear error.",
+      "zh": "在迭代点作展开，可估计抵消一阶误差后剩余的项。",
+      "ja": "反復点で展開して一次誤差を消去した後の項を評価する。"
+    }
+  },
+  {
+    "source": "taylor-theorem",
+    "target": "trapezoid-error",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A second-derivative bound controls the deviation from the secant line on each subinterval.",
+      "zh": "用二阶导数界控制各小区间上函数与割线的偏差。",
+      "ja": "二階導関数の上界で各小区間での割線からのずれを評価する。"
+    }
+  },
+  {
+    "source": "inverse-function",
+    "target": "implicit-function",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Apply local inversion to the map sending (x,y) to (x,F(x,y)).",
+      "zh": "对将 (x,y) 映到 (x,F(x,y)) 的映射应用局部反演。",
+      "ja": "(x,y) を (x,F(x,y)) に送る写像に局所反転を適用する。"
+    }
+  },
+  {
+    "source": "weierstrass-approx",
+    "target": "stone-weierstrass",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "On a compact interval polynomials contain constants and separate points.",
+      "zh": "紧区间上的多项式包含常数且分离点。",
+      "ja": "コンパクト区間上の多項式は定数を含み点を分離する。"
+    }
+  },
+  {
+    "source": "baire-category",
+    "target": "uniform-boundedness",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "A countable closed cover by sets with common pointwise bounds has a member with nonempty interior.",
+      "zh": "按共同逐点上界划分出的可数闭覆盖必有一个成员含内点。",
+      "ja": "共通の各点での上界からなる可算閉被覆には内点を持つ集合がある。"
+    }
+  },
+  {
+    "source": "baire-category",
+    "target": "open-mapping-linear",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The closures of images of expanding balls cover the codomain, so at least one has nonempty interior.",
+      "zh": "逐步放大球的像的闭包覆盖目标空间，至少一个闭包有内点。",
+      "ja": "拡大する球の像の閉包が終域を覆うので、少なくとも一つは内点を持つ。"
+    }
+  },
+  {
+    "source": "open-mapping-linear",
+    "target": "closed-graph",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Projection from the closed graph to the domain is a bounded linear bijection of Banach spaces, so its inverse is bounded.",
+      "zh": "从闭图像到定义域的投影是巴拿赫空间间的有界线性双射，其逆有界。",
+      "ja": "閉グラフから定義域への射影はバナッハ空間の有界線形全単射なので逆も有界である。"
+    }
+  },
+  {
+    "source": "riesz-representation",
+    "target": "lax-milgram",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Represent the bilinear form by a bounded operator and the functional by a vector.",
+      "zh": "用有界算子表示双线性型，用向量表示泛函。",
+      "ja": "双線形形式を有界作用素、汎関数をベクトルで表す。"
+    }
+  },
+  {
+    "source": "holder-inequality",
+    "target": "minkowski-inequality",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For p greater than one, apply Hölder to each summand against the absolute sum raised to p−1.",
+      "zh": "当 p 大于一时，对每个加数与和的绝对值的 p−1 次幂应用赫尔德不等式。",
+      "ja": "p が 1 より大きいとき、各項と和の絶対値の p−1 乗にヘルダーの不等式を使う。"
+    }
+  },
+  {
+    "source": "cauchy-schwarz",
+    "target": "holder-inequality",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For functions in L², the Hölder bound with both exponents two gives the inner-product bound.",
+      "zh": "在平方可积函数空间中，取两个指数均为二的赫尔德不等式即得内积估计。",
+      "ja": "二乗可積分関数には両指数を 2 とするヘルダーの不等式から内積の評価が従う。"
+    }
+  },
+  {
+    "source": "monotone-convergence",
+    "target": "fatou-lemma",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Apply monotone convergence to the increasing sequence of infima over successive tails.",
+      "zh": "对各尾列下确界构成的递增序列应用单调收敛定理。",
+      "ja": "各末尾部分の下限からなる増加列に単調収束定理を使う。"
+    }
+  },
+  {
+    "source": "fatou-lemma",
+    "target": "dominated-convergence",
+    "type": "IMPLIES",
+    "description": {
+      "en": "For real functions apply Fatou to the integrable majorant plus and minus each function to bound both limits.",
+      "zh": "对实函数用控制函数分别加减函数列的各项，再用法图引理夹住上下极限。",
+      "ja": "実関数では優関数に各項を足した列と引いた列にファトゥの補題を適用して上下極限を挟む。"
+    }
+  },
+  {
+    "source": "tonelli-theorem",
+    "target": "fubini-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Apply the nonnegative version separately to positive and negative parts. Absolute integrability makes subtraction legitimate.",
+      "zh": "分别对正负部使用非负情形，绝对可积性保证可以相减。",
+      "ja": "正部分と負部分に非負の場合を別々に適用し、絶対可積分性によって差を取れる。"
+    }
+  },
+  {
+    "source": "cauchy-theorem",
+    "target": "cauchy-integral",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The difference quotient with its removable singularity filled in integrates to zero.",
+      "zh": "补上可去奇点后，差商沿圆周的积分为零。",
+      "ja": "可除特異点を補った差商の周積分は零になる。"
+    }
+  },
+  {
+    "source": "cauchy-integral",
+    "target": "liouville-complex",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Derivative estimates on circles of growing radius force the derivative of a bounded entire function to vanish.",
+      "zh": "在半径不断增大的圆周上估计导数，得有界整函数的导数恒为零。",
+      "ja": "半径を大きくした円上の導関数の評価から、有界整関数の導関数が恒等的に零となる。"
+    }
+  },
+  {
+    "source": "liouville-complex",
+    "target": "fundamental-algebra",
+    "type": "IMPLIES",
+    "description": {
+      "en": "If a nonconstant polynomial had no root, its reciprocal would be a bounded nonconstant entire function.",
+      "zh": "若非常数多项式无根，其倒数将成为有界非常数整函数。",
+      "ja": "定数でない多項式に根がなければ、その逆数は有界で定数でない整関数になってしまう。"
+    }
+  },
+  {
+    "source": "cauchy-integral",
+    "target": "residue-theorem",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The integrand has at most one simple pole, with residue equal to the value being recovered.",
+      "zh": "被积函数至多有一个一阶极点，该处留数即所求函数值。",
+      "ja": "被積分関数の極は高々一つの単純極で、その留数が求めたい関数値になる。"
+    }
+  },
+  {
+    "source": "uniformization",
+    "target": "riemann-mapping",
+    "type": "IMPLIES",
+    "description": {
+      "en": "A proper simply connected plane domain cannot be the sphere by compactness, or the plane because every injective entire function is affine.",
+      "zh": "紧致性排除球面，而单叶整函数必为仿射函数，故真区域也不可能与全平面双全纯等价。",
+      "ja": "コンパクト性から球面が除かれ、単射な整関数はアフィン形なので真の領域は全平面とも双正則同値でない。"
+    }
+  },
+  {
+    "source": "parseval",
+    "target": "basel",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Apply Parseval to the periodic extension of x on the interval from −π to π. Its nonzero Fourier modes have magnitudes 1 over the absolute frequency.",
+      "zh": "对区间 (−π,π) 上函数 x 的周期延拓用帕塞瓦尔等式，其非零频率的系数模为频率绝对值的倒数。",
+      "ja": "区間 (−π,π) の関数 x を周期延長してパーセバルの等式を使う。零以外の周波数では係数の絶対値は周波数の絶対値の逆数である。"
+    }
+  },
+  {
+    "source": "plancherel",
+    "target": "parseval",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Both preserve squared L² norm in frequency space, using a continuous spectrum on the line and discrete coefficients on the circle.",
+      "zh": "二者都在频域保持平方范数，直线情形为连续谱，圆周情形为离散系数。",
+      "ja": "どちらも周波数側で二乗ノルムを保ち、直線では連続スペクトル、円周では離散係数を用いる。"
+    }
+  },
+  {
+    "source": "fourier-inversion",
+    "target": "heat-kernel",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Inverse transformation of the Gaussian multiplier solving the transformed heat equation gives the heat kernel.",
+      "zh": "在频域求解热方程后，反演所得高斯乘子就得到热核。",
+      "ja": "熱方程式を周波数側で解いて得るガウス型乗数を反転すると熱核になる。"
+    }
+  },
+  {
+    "source": "mean-harmonic",
+    "target": "maximum-harmonic",
+    "type": "IMPLIES",
+    "description": {
+      "en": "If an interior maximum equals the ball average, continuity forces the same value throughout nearby balls.",
+      "zh": "若内点最大值等于球平均，连续性迫使附近球内处处取相同值。",
+      "ja": "内点での最大値が球平均に等しければ、連続性から近くの球全体で同じ値になる。"
+    }
+  },
+  {
+    "source": "banach-fixed",
+    "target": "picard-lindelof",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "On a short time interval the integral operator of the initial value problem is a contraction in the uniform norm.",
+      "zh": "时间区间足够短时，初值问题的积分算子在一致范数下为压缩映射。",
+      "ja": "十分短い時間区間では初期値問題の積分作用素が一様ノルムに関して縮小写像になる。"
+    }
+  },
+  {
+    "source": "gronwall",
+    "target": "picard-lindelof",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Apply the integral inequality to the distance between two solutions with the same initial condition to obtain uniqueness.",
+      "zh": "将积分不等式用于同初值两解之差的范数即可证明唯一性。",
+      "ja": "同じ初期値を持つ二解の差のノルムに積分不等式を使うと一意性が従う。"
+    }
+  },
+  {
+    "source": "euler-lagrange",
+    "target": "noether-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Along a stationary trajectory, substitution of the equations of motion turns infinitesimal invariance into a total derivative equal to zero.",
+      "zh": "沿驻值轨道代入运动方程，可将无穷小不变性写成全导数为零。",
+      "ja": "停留軌道に沿って運動方程式を代入すると、無限小不変性が全微分の消滅として表せる。"
+    }
+  },
+  {
+    "source": "liouville-flow",
+    "target": "poincare-recurrence",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "On an invariant phase region of finite volume, a fixed-time Hamiltonian map preserves the measure needed for recurrence.",
+      "zh": "在有限体积的不变相区域上，固定时间的哈密顿映射保持回归定理所需的测度。",
+      "ja": "有限体積の不変な相領域で、一定時間のハミルトン写像は回帰に必要な測度を保つ。"
+    }
+  },
+  {
+    "source": "markov-inequality",
+    "target": "chebyshev-inequality",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Apply Markov to the nonnegative squared deviation from the mean.",
+      "zh": "将马尔可夫不等式用于与均值之差的平方。",
+      "ja": "平均からのずれの二乗にマルコフの不等式を使う。"
+    }
+  },
+  {
+    "source": "chebyshev-inequality",
+    "target": "lln",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For independent identically distributed observations the variance of the sample mean is the individual variance divided by sample size.",
+      "zh": "独立同分布时，样本均值的方差为单次观测方差除以样本量。",
+      "ja": "独立同分布なら標本平均の分散は各観測の分散を標本数で割った値になる。"
+    }
+  },
+  {
+    "source": "strong-law",
+    "target": "lln",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Almost sure convergence implies convergence in probability, and finite variance guarantees integrability.",
+      "zh": "几乎必然收敛蕴含依概率收敛，有限方差也保证可积性。",
+      "ja": "ほとんど確実な収束は確率収束を導き、有限分散は可積分性を保証する。"
+    }
+  },
+  {
+    "source": "clt",
+    "target": "lln",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The weak law locates the sample mean. The central limit theorem describes fluctuations on the inverse square-root scale.",
+      "zh": "弱大数定律给出样本均值的极限，中心极限定理刻画样本量平方根的倒数尺度上的波动。",
+      "ja": "弱法則は標本平均の極限を与え、中心極限定理は標本数の平方根の逆数の尺度での揺らぎを記述する。"
+    }
+  },
+  {
+    "source": "cauchy-schwarz",
+    "target": "fisher-information-bound",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Bound the covariance between estimator and score by the product of their standard deviations.",
+      "zh": "以估计量与得分函数各自的标准差之积控制二者协方差。",
+      "ja": "推定量とスコアの共分散をそれぞれの標準偏差の積で抑える。"
+    }
+  },
+  {
+    "source": "qr-decomposition",
+    "target": "gauss-markov",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For full-column-rank designs QR computes the least-squares estimator by solving a triangular system.",
+      "zh": "对列满秩的设计矩阵，QR 分解将最小二乘估计的计算化为求解三角方程组。",
+      "ja": "列フルランクの計画行列では QR 分解を用い、三角連立方程式から最小二乗推定量を計算できる。"
+    }
+  },
+  {
+    "source": "godel-completeness",
+    "target": "compactness-logic",
+    "type": "IMPLIES",
+    "description": {
+      "en": "If a first-order theory has no model, completeness yields a proof of contradiction from finitely many premises.",
+      "zh": "若一阶理论无模型，完全性给出有限的矛盾证明，只需有限条前提。",
+      "ja": "一階理論がモデルを持たなければ、完全性により有限個の前提しか使わない有限の矛盾の証明がある。"
+    }
+  },
+  {
+    "source": "godel-completeness",
+    "target": "godel-incompleteness",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Completeness concerns consequences true in all models. Incompleteness concerns sentences left undecided by a particular arithmetic theory.",
+      "zh": "完全性讨论在所有模型中成立的后果，不完全性讨论特定算术理论无法判定的语句。",
+      "ja": "完全性はすべてのモデルで成立する帰結に、不完全性は特定の算術理論で決定されない文に関わる。"
+    }
+  },
+  {
+    "source": "pigeonhole",
+    "target": "ramsey-theorem",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Among neighbors and non-neighbors of a chosen vertex, pigeonhole counting gives one large part for the induction.",
+      "zh": "把其余顶点按是否与所选顶点相邻分组，用抽屉原理找到足够大的一组进行归纳。",
+      "ja": "選んだ頂点の隣接点と非隣接点に分け、鳩の巣原理で帰納に十分な大きさの組を取る。"
+    }
+  }
+]

@@ -1,0 +1,3345 @@
+[
+  {
+    "id": "thales",
+    "type": "mathematician",
+    "name": {
+      "en": "Thales of Miletus",
+      "zh": "米利都的泰勒斯",
+      "ja": "ミレトスのタレス"
+    },
+    "description": {
+      "en": "Later Greek accounts link him to geometric reasoning about equal angles and isosceles triangles.",
+      "zh": "古希腊后世文献把等腰三角形底角相等的研究追溯到他。",
+      "ja": "後世のギリシアの記録では、二等辺三角形の底角が等しいことを論じたとされる。"
+    },
+    "aliases": [
+      "thales"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": -585,
+    "life": "c. 624–547 BCE",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Thales/"
+    ]
+  },
+  {
+    "id": "pythagoras",
+    "type": "mathematician",
+    "name": {
+      "en": "Pythagoras of Samos",
+      "zh": "毕达哥拉斯",
+      "ja": "ピタゴラス"
+    },
+    "description": {
+      "en": "His school studied numerical ratios in musical intervals. The right-triangle relation bearing his name was known in earlier cultures.",
+      "zh": "其学派研究音程中的数比。以他命名的直角三角形边长关系在更早的文明中已有记载。",
+      "ja": "その学派は音程と数比を研究した。彼の名を冠する直角三角形の関係は、より古い文明でも知られていた。"
+    },
+    "aliases": [
+      "毕氏",
+      "毕达哥拉斯学派",
+      "pythagoras"
+    ],
+    "fields": [
+      "geometry",
+      "number-theory"
+    ],
+    "year": -530,
+    "life": "c. 570–490 BCE",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Pythagoras/"
+    ]
+  },
+  {
+    "id": "eudoxus",
+    "type": "mathematician",
+    "name": {
+      "en": "Eudoxus of Cnidus",
+      "zh": "欧多克索斯",
+      "ja": "エウドクソス"
+    },
+    "description": {
+      "en": "His theory of ratios accommodates incommensurable magnitudes. He used exhaustion to compare volumes.",
+      "zh": "他的比例理论能处理不可公度量，并用穷竭法比较体积。",
+      "ja": "通約できない量も扱える比例論を築き、取り尽くし法で体積を比較した。"
+    },
+    "aliases": [
+      "eudoxus"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": -365,
+    "life": "c. 408–355 BCE",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/"
+    ]
+  },
+  {
+    "id": "euclid",
+    "type": "mathematician",
+    "name": {
+      "en": "Euclid of Alexandria",
+      "zh": "欧几里得",
+      "ja": "ユークリッド"
+    },
+    "description": {
+      "en": "In the Elements he organized results on figures, proportions and integers into deductive chains from definitions and postulates.",
+      "zh": "他在《几何原本》中从定义和公设出发，把图形、比例和整数的性质组织为演绎体系。",
+      "ja": "『原論』で定義と要請から出発し、図形、比例、整数の性質を演繹的に体系化した。"
+    },
+    "aliases": [
+      "欧几里德",
+      "Euclides",
+      "原本",
+      "euclid"
+    ],
+    "fields": [
+      "geometry",
+      "number-theory"
+    ],
+    "year": -300,
+    "life": "fl. c. 300 BCE",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/"
+    ]
+  },
+  {
+    "id": "archimedes",
+    "type": "mathematician",
+    "name": {
+      "en": "Archimedes of Syracuse",
+      "zh": "阿基米德",
+      "ja": "アルキメデス"
+    },
+    "description": {
+      "en": "He bounded π with inscribed and circumscribed polygons and compared the volumes of a sphere and its enclosing cylinder.",
+      "zh": "他利用内接和外切多边形夹逼圆周率，并比较球与外切圆柱的体积。",
+      "ja": "内接・外接多角形で円周率を挟み込み、球と外接円柱の体積を比較した。"
+    },
+    "aliases": [
+      "archimedes"
+    ],
+    "fields": [
+      "geometry",
+      "analysis",
+      "physics"
+    ],
+    "year": -250,
+    "life": "c. 287–212 BCE",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/"
+    ]
+  },
+  {
+    "id": "eratosthenes",
+    "type": "mathematician",
+    "name": {
+      "en": "Eratosthenes of Cyrene",
+      "zh": "埃拉托色尼",
+      "ja": "エラトステネス"
+    },
+    "description": {
+      "en": "His prime sieve crosses out successive multiples. He also estimated Earth’s circumference from solar angles.",
+      "zh": "以他命名的筛法逐次划去倍数以找出素数。他还利用太阳高度角估算地球周长。",
+      "ja": "倍数を順に消す素数の篩で知られる。太陽の高度を利用して地球の周長も推定した。"
+    },
+    "aliases": [
+      "埃氏筛",
+      "eratosthenes"
+    ],
+    "fields": [
+      "number-theory",
+      "geometry"
+    ],
+    "year": -240,
+    "life": "c. 276–194 BCE",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/"
+    ]
+  },
+  {
+    "id": "apollonius",
+    "type": "mathematician",
+    "name": {
+      "en": "Apollonius of Perga",
+      "zh": "阿波罗尼奥斯",
+      "ja": "アポロニオス"
+    },
+    "description": {
+      "en": "In the Conics he developed a unified geometric treatment of ellipses, parabolas and hyperbolas.",
+      "zh": "他在《圆锥曲线论》中统一研究椭圆、抛物线与双曲线的几何性质。",
+      "ja": "『円錐曲線論』で楕円、放物線、双曲線の幾何学的性質を統一的に扱った。"
+    },
+    "aliases": [
+      "阿波罗尼乌斯",
+      "apollonius"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": -210,
+    "life": "c. 262–190 BCE",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/"
+    ]
+  },
+  {
+    "id": "diophantus",
+    "type": "mathematician",
+    "name": {
+      "en": "Diophantus of Alexandria",
+      "zh": "丢番图",
+      "ja": "ディオファントス"
+    },
+    "description": {
+      "en": "The Arithmetica explores techniques for finding rational solutions of equations with several unknowns.",
+      "zh": "他在《算术》中探讨多元方程的有理解法。",
+      "ja": "『算術』で多変数の方程式の有理数解を求める方法を探った。"
+    },
+    "aliases": [
+      "刁藩都",
+      "diophantus"
+    ],
+    "fields": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 250,
+    "life": "fl. c. 250 CE",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/"
+    ]
+  },
+  {
+    "id": "liu-hui",
+    "type": "mathematician",
+    "name": {
+      "en": "Liu Hui",
+      "zh": "刘徽",
+      "ja": "劉徽"
+    },
+    "description": {
+      "en": "His commentary on the Nine Chapters explains dissection arguments and a polygon algorithm for approximating π.",
+      "zh": "他在《九章算术注》中阐释出入相补原理，用割圆术逼近圆周率。",
+      "ja": "『九章算術』の注で図形の分割と再構成を論じ、多角形を用いて円周率を近似した。"
+    },
+    "aliases": [
+      "Liuhui",
+      "割圆术",
+      "liu hui"
+    ],
+    "fields": [
+      "geometry",
+      "computation"
+    ],
+    "year": 263,
+    "life": "fl. 263 CE",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hui/",
+      "https://math.ecnu.edu.cn/wsysx/zyy35.html"
+    ]
+  },
+  {
+    "id": "hypatia",
+    "type": "mathematician",
+    "name": {
+      "en": "Hypatia of Alexandria",
+      "zh": "希帕提娅",
+      "ja": "ヒュパティア"
+    },
+    "description": {
+      "en": "She taught mathematics and philosophy in Alexandria. Ancient reports attribute commentaries on algebra and conics to her.",
+      "zh": "她在亚历山大里亚讲授数学和哲学。古代文献称她曾撰写代数和圆锥曲线著作的注释。",
+      "ja": "アレクサンドリアで数学と哲学を教えた。古代の記録には代数や円錐曲線の注釈を著したとある。"
+    },
+    "aliases": [
+      "hypatia"
+    ],
+    "fields": [
+      "geometry",
+      "algebra"
+    ],
+    "year": 400,
+    "life": "c. 370–415",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
+    ]
+  },
+  {
+    "id": "zu-chongzhi",
+    "type": "mathematician",
+    "name": {
+      "en": "Zu Chongzhi",
+      "zh": "祖冲之",
+      "ja": "祖沖之"
+    },
+    "description": {
+      "en": "His bounds put π between 3.1415926 and 3.1415927. He also recorded the exceptionally close fraction 355/113.",
+      "zh": "他把圆周率限定在 3.1415926 和 3.1415927 之间，并给出密率 355/113。",
+      "ja": "円周率が 3.1415926 と 3.1415927 の間にあることを求め、近似分数 355/113 も示した。"
+    },
+    "aliases": [
+      "Tsu Ch'ung-chih",
+      "密率",
+      "zu chongzhi"
+    ],
+    "fields": [
+      "computation",
+      "geometry"
+    ],
+    "year": 480,
+    "life": "429–500",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/",
+      "https://math.ecnu.edu.cn/wsysx/zyy35.html"
+    ]
+  },
+  {
+    "id": "aryabhata",
+    "type": "mathematician",
+    "name": {
+      "en": "Āryabhaṭa",
+      "zh": "阿耶波多",
+      "ja": "アーリヤバタ"
+    },
+    "description": {
+      "en": "The Āryabhaṭīya describes sine differences and a procedure for solving linear indeterminate equations.",
+      "zh": "《阿耶波多历数书》记述了正弦差分和一次不定方程的解法。",
+      "ja": "『アーリヤバティーヤ』で正弦の階差や一次不定方程式の解法を記した。"
+    },
+    "aliases": [
+      "Aryabhata",
+      "Aryabhatta",
+      "aryabhata"
+    ],
+    "fields": [
+      "computation",
+      "number-theory"
+    ],
+    "year": 499,
+    "life": "476–c. 550",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/"
+    ]
+  },
+  {
+    "id": "brahmagupta",
+    "type": "mathematician",
+    "name": {
+      "en": "Brahmagupta",
+      "zh": "婆罗摩笈多",
+      "ja": "ブラフマグプタ"
+    },
+    "description": {
+      "en": "He formulated rules for arithmetic with negative numbers and gave an area formula for cyclic quadrilaterals.",
+      "zh": "他阐述负数运算法则，并给出圆内接四边形面积公式。",
+      "ja": "負の数の計算法則を述べ、円に内接する四角形の面積公式を示した。"
+    },
+    "aliases": [
+      "brahmagupta"
+    ],
+    "fields": [
+      "algebra",
+      "geometry",
+      "number-theory"
+    ],
+    "year": 628,
+    "life": "598–c. 670",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+    ]
+  },
+  {
+    "id": "al-khwarizmi",
+    "type": "mathematician",
+    "name": {
+      "en": "Muḥammad ibn Mūsā al-Khwārizmī",
+      "zh": "花拉子米",
+      "ja": "アル＝フワーリズミー"
+    },
+    "description": {
+      "en": "His treatise on algebra classified linear and quadratic equations and explained completing the square geometrically.",
+      "zh": "他的代数著作将一次和二次方程分类，并以几何方式解释配方法。",
+      "ja": "代数学の著作で一次・二次方程式を分類し、平方完成を幾何学的に説明した。"
+    },
+    "aliases": [
+      "Al-Khwarizmi",
+      "阿尔花拉子米",
+      "al khwarizmi"
+    ],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 825,
+    "life": "c. 780–850",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
+    ]
+  },
+  {
+    "id": "al-haytham",
+    "type": "mathematician",
+    "name": {
+      "en": "Ibn al-Haytham",
+      "zh": "伊本·海赛姆",
+      "ja": "イブン・アル＝ハイサム"
+    },
+    "description": {
+      "en": "He studied reflection geometrically, asking where light from a given point must strike a spherical mirror to reach an observer.",
+      "zh": "他用几何方法研究反射，求给定光源的光线经球面镜到达观察者时的反射点。",
+      "ja": "反射を幾何学的に研究し、光源から球面鏡を経て観察者に届く光の反射点を求めた。"
+    },
+    "aliases": [
+      "Alhazen",
+      "al haytham"
+    ],
+    "fields": [
+      "geometry",
+      "physics"
+    ],
+    "year": 1020,
+    "life": "c. 965–1039",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"
+    ]
+  },
+  {
+    "id": "khayyam",
+    "type": "mathematician",
+    "name": {
+      "en": "Omar Khayyam",
+      "zh": "奥马尔·海亚姆",
+      "ja": "ウマル・ハイヤーム"
+    },
+    "description": {
+      "en": "He classified cubic equations and constructed positive solutions using intersections of conic sections.",
+      "zh": "他对三次方程分类，并用圆锥曲线的交点构造正根。",
+      "ja": "三次方程式を分類し、円錐曲線の交点を使って正の解を作図した。"
+    },
+    "aliases": [
+      "Umar Khayyam",
+      "khayyam"
+    ],
+    "fields": [
+      "algebra",
+      "geometry"
+    ],
+    "year": 1070,
+    "life": "1048–1131",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/"
+    ]
+  },
+  {
+    "id": "bhaskara",
+    "type": "mathematician",
+    "name": {
+      "en": "Bhāskara II",
+      "zh": "婆什迦罗二世",
+      "ja": "バースカラ二世"
+    },
+    "description": {
+      "en": "His algebra discusses a cyclic method for solving certain quadratic equations in integers.",
+      "zh": "他的代数著作讨论用循环法求一类二次不定方程的整数解。",
+      "ja": "代数の著作で、ある種の二次不定方程式の整数解を求める循環法を論じた。"
+    },
+    "aliases": [
+      "Bhaskaracharya",
+      "Bhaskara",
+      "bhaskara"
+    ],
+    "fields": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 1150,
+    "life": "1114–c. 1185",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+    ]
+  },
+  {
+    "id": "fibonacci",
+    "type": "mathematician",
+    "name": {
+      "en": "Leonardo of Pisa",
+      "zh": "斐波那契",
+      "ja": "フィボナッチ"
+    },
+    "description": {
+      "en": "Liber abaci explained Hindu-Arabic numerals to European readers and included the rabbit problem that gives his famous recurrence.",
+      "zh": "《算盘书》向欧洲读者介绍印度－阿拉伯数字，其中的兔子问题导出著名的递推数列。",
+      "ja": "『算盤の書』でインド・アラビア数字をヨーロッパに紹介した。兎の問題から有名な漸化式が得られる。"
+    },
+    "aliases": [
+      "Fibonacci",
+      "Leonardo Fibonacci",
+      "斐波纳契",
+      "fibonacci"
+    ],
+    "fields": [
+      "number-theory",
+      "computation"
+    ],
+    "year": 1202,
+    "life": "c. 1170–1250",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/"
+    ]
+  },
+  {
+    "id": "qin-jiushao",
+    "type": "mathematician",
+    "name": {
+      "en": "Qin Jiushao",
+      "zh": "秦九韶",
+      "ja": "秦九韶"
+    },
+    "description": {
+      "en": "The Mathematical Treatise in Nine Sections gives methods for simultaneous congruences and numerical solution of polynomial equations.",
+      "zh": "《数书九章》记载求解同余方程组的大衍求一术和高次方程的数值解法。",
+      "ja": "『数書九章』で連立合同式の解法と高次方程式の数値解法を示した。"
+    },
+    "aliases": [
+      "Ch'in Chiu-shao",
+      "qin jiushao"
+    ],
+    "fields": [
+      "number-theory",
+      "computation"
+    ],
+    "year": 1247,
+    "life": "c. 1202–1261",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/"
+    ]
+  },
+  {
+    "id": "al-tusi",
+    "type": "mathematician",
+    "name": {
+      "en": "Naṣīr al-Dīn al-Ṭūsī",
+      "zh": "纳西尔丁·图西",
+      "ja": "ナスィールッディーン・トゥースィー"
+    },
+    "description": {
+      "en": "He treated plane and spherical trigonometry systematically, including the sine rule for spherical triangles.",
+      "zh": "他系统研究平面与球面三角学，讨论球面三角形的正弦定理。",
+      "ja": "平面と球面の三角法を体系化し、球面三角形の正弦定理を扱った。"
+    },
+    "aliases": [
+      "Nasir al-Din al-Tusi",
+      "al tusi"
+    ],
+    "fields": [
+      "geometry"
+    ],
+    "year": 1260,
+    "life": "1201–1274",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/"
+    ]
+  },
+  {
+    "id": "yang-hui",
+    "type": "mathematician",
+    "name": {
+      "en": "Yang Hui",
+      "zh": "杨辉",
+      "ja": "楊輝"
+    },
+    "description": {
+      "en": "His writings preserved an earlier triangular array of binomial coefficients and explored magic squares.",
+      "zh": "他的著作保存了前人排列二项式系数的三角图，并探讨了幻方的构造。",
+      "ja": "先人による二項係数の三角形の配列を書き残し、魔方陣の作り方も研究した。"
+    },
+    "aliases": [
+      "yang hui"
+    ],
+    "fields": [
+      "combinatorics",
+      "computation"
+    ],
+    "year": 1261,
+    "life": "fl. 1261–1275",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/"
+    ]
+  },
+  {
+    "id": "zhu-shijie",
+    "type": "mathematician",
+    "name": {
+      "en": "Zhu Shijie",
+      "zh": "朱世杰",
+      "ja": "朱世傑"
+    },
+    "description": {
+      "en": "The Jade Mirror of the Four Unknowns explains elimination in polynomial systems involving up to four variables.",
+      "zh": "《四元玉鉴》展示了含至多四个未知数的多项式方程组的消元方法。",
+      "ja": "『四元玉鑑』で四つまでの未知数を含む多項式の連立方程式の消去法を示した。"
+    },
+    "aliases": [
+      "zhu shijie"
+    ],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 1303,
+    "life": "fl. 1299–1303",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Zhu_Shijie/"
+    ]
+  },
+  {
+    "id": "madhava",
+    "type": "mathematician",
+    "name": {
+      "en": "Mādhava of Sangamagrāma",
+      "zh": "桑伽摩格罗摩的马德哈瓦",
+      "ja": "マーダヴァ"
+    },
+    "description": {
+      "en": "Kerala school texts attribute infinite series for trigonometric functions and approximations to π to him.",
+      "zh": "喀拉拉学派的著作把三角函数的无穷级数和圆周率近似法追溯至他。",
+      "ja": "ケーララ学派の文献では三角関数の無限級数と円周率の近似法が彼に帰されている。"
+    },
+    "aliases": [
+      "Madhava",
+      "摩陀婆",
+      "madhava"
+    ],
+    "fields": [
+      "analysis",
+      "computation"
+    ],
+    "year": 1400,
+    "life": "c. 1350–1425",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/"
+    ]
+  },
+  {
+    "id": "kepler",
+    "type": "mathematician",
+    "name": {
+      "en": "Johannes Kepler",
+      "zh": "约翰内斯·开普勒",
+      "ja": "ヨハネス・ケプラー"
+    },
+    "description": {
+      "en": "He identified planetary paths as ellipses with the Sun at a focus and related swept area to elapsed time.",
+      "zh": "他指出行星沿以太阳为一个焦点的椭圆运行，并将扫过的面积与时间联系起来。",
+      "ja": "惑星が太陽を一つの焦点とする楕円を描き、面積速度が一定であることを見いだした。"
+    },
+    "aliases": [
+      "kepler"
+    ],
+    "fields": [
+      "physics",
+      "geometry"
+    ],
+    "year": 1609,
+    "life": "1571–1630",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/"
+    ]
+  },
+  {
+    "id": "fermat",
+    "type": "mathematician",
+    "name": {
+      "en": "Pierre de Fermat",
+      "zh": "皮埃尔·费马",
+      "ja": "ピエール・ド・フェルマー"
+    },
+    "description": {
+      "en": "He used infinite descent to rule out integer solutions and developed coordinate methods for studying curves.",
+      "zh": "他用无穷递降法证明某些方程不存在整数解，并发展了用坐标研究曲线的方法。",
+      "ja": "無限降下法で整数解が存在しないことを示し、座標を用いて曲線を調べる方法を発展させた。"
+    },
+    "aliases": [
+      "fermat"
+    ],
+    "fields": [
+      "number-theory",
+      "geometry",
+      "probability"
+    ],
+    "year": 1636,
+    "life": "c. 1601–1665",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Fermat/"
+    ]
+  },
+  {
+    "id": "descartes",
+    "type": "mathematician",
+    "name": {
+      "en": "René Descartes",
+      "zh": "勒内·笛卡尔",
+      "ja": "ルネ・デカルト"
+    },
+    "description": {
+      "en": "La Géométrie translates construction problems into algebraic equations and classifies curves by degree.",
+      "zh": "《几何学》把作图问题转化为代数方程，并按次数给曲线分类。",
+      "ja": "『幾何学』で作図問題を代数方程式に置き換え、次数によって曲線を分類した。"
+    },
+    "aliases": [
+      "Cartesius",
+      "descartes"
+    ],
+    "fields": [
+      "geometry",
+      "algebra"
+    ],
+    "year": 1637,
+    "life": "1596–1650",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/"
+    ]
+  },
+  {
+    "id": "pascal",
+    "type": "mathematician",
+    "name": {
+      "en": "Blaise Pascal",
+      "zh": "布莱兹·帕斯卡",
+      "ja": "ブレーズ・パスカル"
+    },
+    "description": {
+      "en": "His arithmetic triangle organizes binomial coefficients. He and Fermat discussed how to divide stakes when a game stops early.",
+      "zh": "他用算术三角形整理二项式系数，并与费马讨论赌局中断时如何公平分配赌注。",
+      "ja": "算術三角形で二項係数を整理し、勝負が中断したときの賭け金の分配をフェルマーと論じた。"
+    },
+    "aliases": [
+      "pascal"
+    ],
+    "fields": [
+      "probability",
+      "combinatorics",
+      "geometry"
+    ],
+    "year": 1654,
+    "life": "1623–1662",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/"
+    ]
+  },
+  {
+    "id": "huygens",
+    "type": "mathematician",
+    "name": {
+      "en": "Christiaan Huygens",
+      "zh": "克里斯蒂安·惠更斯",
+      "ja": "クリスティアーン・ホイヘンス"
+    },
+    "description": {
+      "en": "His treatise on games of chance calculates the value of uncertain winnings using mathematical expectation.",
+      "zh": "他在有关机会游戏的论著中用数学期望计算不确定收益的价值。",
+      "ja": "偶然に左右されるゲームの論考で、期待値を用いて不確かな賞金の価値を計算した。"
+    },
+    "aliases": [
+      "huygens"
+    ],
+    "fields": [
+      "probability",
+      "physics"
+    ],
+    "year": 1657,
+    "life": "1629–1695",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Huygens/"
+    ]
+  },
+  {
+    "id": "newton",
+    "type": "mathematician",
+    "name": {
+      "en": "Isaac Newton",
+      "zh": "艾萨克·牛顿",
+      "ja": "アイザック・ニュートン"
+    },
+    "description": {
+      "en": "He developed fluxions to study changing quantities. The Principia applied laws of motion and gravitation to planetary orbits.",
+      "zh": "他发展流数法研究变量，并在《自然哲学的数学原理》中用运动定律和万有引力研究行星轨道。",
+      "ja": "変化する量を扱う流率法を発展させ、『プリンキピア』で運動法則と万有引力を惑星の軌道に適用した。"
+    },
+    "aliases": [
+      "newton"
+    ],
+    "fields": [
+      "physics",
+      "analysis",
+      "dynamics"
+    ],
+    "year": 1666,
+    "life": "1643–1727",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/"
+    ]
+  },
+  {
+    "id": "leibniz",
+    "type": "mathematician",
+    "name": {
+      "en": "Gottfried Wilhelm Leibniz",
+      "zh": "戈特弗里德·威廉·莱布尼茨",
+      "ja": "ゴットフリート・ヴィルヘルム・ライプニッツ"
+    },
+    "description": {
+      "en": "He independently developed calculus and introduced the integral sign ∫ and the differential notation d.",
+      "zh": "他独立发展微积分，引入积分号 ∫ 和微分记号 d。",
+      "ja": "独自に微積分法を発展させ、積分記号 ∫ と微分記号 d を導入した。"
+    },
+    "aliases": [
+      "莱布尼兹",
+      "leibniz"
+    ],
+    "fields": [
+      "analysis",
+      "logic",
+      "computation"
+    ],
+    "year": 1675,
+    "life": "1646–1716",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/"
+    ]
+  },
+  {
+    "id": "seki",
+    "type": "mathematician",
+    "name": {
+      "en": "Seki Takakazu",
+      "zh": "关孝和",
+      "ja": "関孝和"
+    },
+    "description": {
+      "en": "In the Japanese wasan tradition he studied elimination in systems of equations and developed early determinant techniques.",
+      "zh": "他在日本和算传统中研究方程组消元，发展了早期的行列式方法。",
+      "ja": "和算において連立方程式の消去法を研究し、初期の行列式の計算法を開発した。"
+    },
+    "aliases": [
+      "Takakazu Seki",
+      "Seki Kowa",
+      "seki"
+    ],
+    "fields": [
+      "algebra",
+      "computation"
+    ],
+    "year": 1683,
+    "life": "c. 1642–1708",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Seki/"
+    ]
+  },
+  {
+    "id": "bernoulli",
+    "type": "mathematician",
+    "name": {
+      "en": "Jacob Bernoulli",
+      "zh": "雅各布·伯努利",
+      "ja": "ヤコブ・ベルヌーイ"
+    },
+    "description": {
+      "en": "In Ars Conjectandi he proved an early law of large numbers for repeated independent trials with fixed success probability.",
+      "zh": "他在《猜度术》中对成功概率固定的独立重复试验证明了早期的大数定律。",
+      "ja": "『推測術』で成功確率が一定の独立な反復試行について初期の大数の法則を証明した。"
+    },
+    "aliases": [
+      "Jakob Bernoulli",
+      "James Bernoulli",
+      "雅各布·白努利",
+      "bernoulli"
+    ],
+    "fields": [
+      "probability",
+      "analysis"
+    ],
+    "year": 1690,
+    "life": "1655–1705",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/"
+    ]
+  },
+  {
+    "id": "taylor",
+    "type": "mathematician",
+    "name": {
+      "en": "Brook Taylor",
+      "zh": "布鲁克·泰勒",
+      "ja": "ブルック・テイラー"
+    },
+    "description": {
+      "en": "He expressed function increments through successive derivatives in his work on finite differences.",
+      "zh": "他在有限差分研究中利用各阶导数表示函数的增量。",
+      "ja": "有限差分の研究で、関数の増分を各階の導関数で表した。"
+    },
+    "aliases": [
+      "taylor"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1715,
+    "life": "1685–1731",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Taylor/"
+    ]
+  },
+  {
+    "id": "euler",
+    "type": "mathematician",
+    "name": {
+      "en": "Leonhard Euler",
+      "zh": "莱昂哈德·欧拉",
+      "ja": "レオンハルト・オイラー"
+    },
+    "description": {
+      "en": "He linked infinite series to primes through an infinite product. His solution of the Königsberg bridges problem helped launch graph theory.",
+      "zh": "他借助无穷乘积把级数与素数联系起来。他对柯尼斯堡七桥问题的解答开创了图论研究。",
+      "ja": "無限積によって級数と素数を結び付けた。ケーニヒスベルクの橋の問題の解決はグラフ理論の出発点となった。"
+    },
+    "aliases": [
+      "euler"
+    ],
+    "fields": [
+      "analysis",
+      "number-theory",
+      "combinatorics",
+      "physics"
+    ],
+    "year": 1736,
+    "life": "1707–1783",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/"
+    ]
+  },
+  {
+    "id": "daniel-bernoulli",
+    "type": "mathematician",
+    "name": {
+      "en": "Daniel Bernoulli",
+      "zh": "丹尼尔·伯努利",
+      "ja": "ダニエル・ベルヌーイ"
+    },
+    "description": {
+      "en": "Hydrodynamica connects fluid speed with pressure and explains gas pressure through moving particles.",
+      "zh": "《流体动力学》联系流速与压强，并用粒子运动解释气体压强。",
+      "ja": "『流体力学』で流速と圧力を結び付け、気体の圧力を粒子の運動から説明した。"
+    },
+    "aliases": [
+      "daniel bernoulli"
+    ],
+    "fields": [
+      "physics",
+      "probability"
+    ],
+    "year": 1738,
+    "life": "1700–1782",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/"
+    ]
+  },
+  {
+    "id": "bayes",
+    "type": "mathematician",
+    "name": {
+      "en": "Thomas Bayes",
+      "zh": "托马斯·贝叶斯",
+      "ja": "トーマス・ベイズ"
+    },
+    "description": {
+      "en": "His posthumous essay inferred an unknown success probability from counts of successes and failures under a uniform prior.",
+      "zh": "他在身后发表的论文中，按均匀先验从成功和失败的次数推断未知成功概率。",
+      "ja": "死後に発表された論文で、一様な事前分布のもと、成功と失敗の回数から未知の成功確率を推定した。"
+    },
+    "aliases": [
+      "贝叶士",
+      "貝葉斯",
+      "bayes"
+    ],
+    "fields": [
+      "probability",
+      "statistics"
+    ],
+    "year": 1755,
+    "life": "c. 1702–1761",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bayes/"
+    ]
+  },
+  {
+    "id": "lagrange",
+    "type": "mathematician",
+    "name": {
+      "en": "Joseph-Louis Lagrange",
+      "zh": "约瑟夫·路易·拉格朗日",
+      "ja": "ジョゼフ＝ルイ・ラグランジュ"
+    },
+    "description": {
+      "en": "He developed variational calculus and formulated mechanics in generalized coordinates using energy functions.",
+      "zh": "他发展了变分法，并利用能量函数和广义坐标表述力学。",
+      "ja": "変分法を発展させ、エネルギー関数と一般化座標を用いて力学を定式化した。"
+    },
+    "aliases": [
+      "lagrange"
+    ],
+    "fields": [
+      "analysis",
+      "physics",
+      "algebra"
+    ],
+    "year": 1755,
+    "life": "1736–1813",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/"
+    ]
+  },
+  {
+    "id": "laplace",
+    "type": "mathematician",
+    "name": {
+      "en": "Pierre-Simon Laplace",
+      "zh": "皮埃尔·西蒙·拉普拉斯",
+      "ja": "ピエール＝シモン・ラプラス"
+    },
+    "description": {
+      "en": "He used analysis to study perturbations in celestial mechanics and developed methods for inverse probability.",
+      "zh": "他用分析方法研究天体力学中的摄动，并发展了逆概率方法。",
+      "ja": "天体力学の摂動を解析的に調べ、逆確率の手法を発展させた。"
+    },
+    "aliases": [
+      "laplace"
+    ],
+    "fields": [
+      "probability",
+      "physics",
+      "analysis"
+    ],
+    "year": 1774,
+    "life": "1749–1827",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Laplace/"
+    ]
+  },
+  {
+    "id": "legendre",
+    "type": "mathematician",
+    "name": {
+      "en": "Adrien-Marie Legendre",
+      "zh": "阿德里安·马里·勒让德",
+      "ja": "アドリアン＝マリ・ルジャンドル"
+    },
+    "description": {
+      "en": "He studied elliptic integrals and introduced a family of polynomials in his work on gravitational attraction.",
+      "zh": "他研究椭圆积分，并在引力研究中引入一族多项式。",
+      "ja": "楕円積分を研究し、引力の研究で一群の多項式を導入した。"
+    },
+    "aliases": [
+      "勒占德",
+      "legendre"
+    ],
+    "fields": [
+      "analysis",
+      "number-theory",
+      "statistics"
+    ],
+    "year": 1785,
+    "life": "1752–1833",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Legendre/"
+    ]
+  },
+  {
+    "id": "wang-zhenyi",
+    "type": "mathematician",
+    "name": {
+      "en": "Wang Zhenyi",
+      "zh": "王贞仪",
+      "ja": "王貞儀"
+    },
+    "description": {
+      "en": "She wrote on arithmetic to explain multiplication and division and used a physical model to illustrate the geometry of a lunar eclipse.",
+      "zh": "她撰文阐明乘除算法，还借助实物模型解释月食中的几何关系。",
+      "ja": "乗除の計算法を解説する著作を残し、模型で月食の幾何学的な仕組みを説明した。"
+    },
+    "aliases": [
+      "wang zhenyi"
+    ],
+    "fields": [
+      "computation",
+      "geometry"
+    ],
+    "year": 1790,
+    "life": "1768–1797",
+    "importance": 5,
+    "sources": [
+      "https://www.schoolsobservatory.org/learn/history/biographies/wang-zhenyi"
+    ]
+  },
+  {
+    "id": "gauss",
+    "type": "mathematician",
+    "name": {
+      "en": "Carl Friedrich Gauss",
+      "zh": "卡尔·弗里德里希·高斯",
+      "ja": "カール・フリードリヒ・ガウス"
+    },
+    "description": {
+      "en": "He systematized congruences in number theory and proved that Gaussian curvature is determined by a surface’s intrinsic metric.",
+      "zh": "他系统整理了数论中的同余理论，并证明曲面的高斯曲率由内蕴度量决定。",
+      "ja": "数論の合同式を体系化し、曲面のガウス曲率が内在的な計量で決まることを証明した。"
+    },
+    "aliases": [
+      "Gauß",
+      "gauss"
+    ],
+    "fields": [
+      "number-theory",
+      "differential-geometry",
+      "statistics",
+      "analysis"
+    ],
+    "year": 1799,
+    "life": "1777–1855",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/"
+    ]
+  },
+  {
+    "id": "fourier",
+    "type": "mathematician",
+    "name": {
+      "en": "Joseph Fourier",
+      "zh": "约瑟夫·傅里叶",
+      "ja": "ジョゼフ・フーリエ"
+    },
+    "description": {
+      "en": "To solve heat conduction problems he represented temperature profiles as sums of sines and cosines.",
+      "zh": "为求解热传导问题，他将温度分布表示为正弦与余弦函数之和。",
+      "ja": "熱伝導問題を解くため、温度分布を正弦関数と余弦関数の和で表した。"
+    },
+    "aliases": [
+      "Jean-Baptiste Joseph Fourier",
+      "傅立叶",
+      "fourier"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "analysis",
+      "pde",
+      "physics"
+    ],
+    "year": 1807,
+    "life": "1768–1830",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/"
+    ]
+  },
+  {
+    "id": "poisson",
+    "type": "mathematician",
+    "name": {
+      "en": "Siméon Denis Poisson",
+      "zh": "西梅翁·德尼·泊松",
+      "ja": "シメオン・ドニ・ポアソン"
+    },
+    "description": {
+      "en": "He studied the potential equation with a source term and the limiting probabilities of rare events.",
+      "zh": "他研究含源项的势方程及稀有事件的极限概率。",
+      "ja": "源の項を含むポテンシャルの方程式と、まれな事象の極限確率を研究した。"
+    },
+    "aliases": [
+      "poisson"
+    ],
+    "fields": [
+      "pde",
+      "probability",
+      "physics"
+    ],
+    "year": 1813,
+    "life": "1781–1840",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Poisson/"
+    ]
+  },
+  {
+    "id": "cauchy",
+    "type": "mathematician",
+    "name": {
+      "en": "Augustin-Louis Cauchy",
+      "zh": "奥古斯丁·路易·柯西",
+      "ja": "オーギュスタン＝ルイ・コーシー"
+    },
+    "description": {
+      "en": "He developed rigorous criteria for series convergence and integral methods for functions of a complex variable.",
+      "zh": "他发展了级数收敛的严格判据与复变函数的积分方法。",
+      "ja": "級数の収束に関する厳密な判定法と、複素関数の積分法を発展させた。"
+    },
+    "aliases": [
+      "cauchy"
+    ],
+    "fields": [
+      "analysis",
+      "algebra"
+    ],
+    "year": 1821,
+    "life": "1789–1857",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/"
+    ]
+  },
+  {
+    "id": "abel",
+    "type": "mathematician",
+    "name": {
+      "en": "Niels Henrik Abel",
+      "zh": "尼尔斯·亨里克·阿贝尔",
+      "ja": "ニールス・ヘンリック・アーベル"
+    },
+    "description": {
+      "en": "He proved that the general quintic equation cannot be solved by radicals and studied elliptic functions.",
+      "zh": "他证明一般五次方程没有根式解公式，并研究椭圆函数。",
+      "ja": "一般の五次方程式に冪根による解の公式が存在しないことを証明し、楕円関数も研究した。"
+    },
+    "aliases": [
+      "abel"
+    ],
+    "fields": [
+      "algebra",
+      "analysis"
+    ],
+    "year": 1824,
+    "life": "1802–1829",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Abel/"
+    ]
+  },
+  {
+    "id": "green",
+    "type": "mathematician",
+    "name": {
+      "en": "George Green",
+      "zh": "乔治·格林",
+      "ja": "ジョージ・グリーン"
+    },
+    "description": {
+      "en": "His essay on electricity and magnetism introduced integral identities that connect potentials inside a region to data on its boundary.",
+      "zh": "他在电磁学论文中引入积分恒等式，把区域内部的势与边界数据联系起来。",
+      "ja": "電磁気学の論文で積分恒等式を導き、領域内部のポテンシャルと境界のデータを結び付けた。"
+    },
+    "aliases": [
+      "green"
+    ],
+    "fields": [
+      "analysis",
+      "pde",
+      "physics"
+    ],
+    "year": 1828,
+    "life": "1793–1841",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Green/"
+    ]
+  },
+  {
+    "id": "dirichlet",
+    "type": "mathematician",
+    "name": {
+      "en": "Peter Gustav Lejeune Dirichlet",
+      "zh": "彼得·古斯塔夫·勒热讷·狄利克雷",
+      "ja": "ペーター・グスタフ・ルジューヌ・ディリクレ"
+    },
+    "description": {
+      "en": "He established convergence conditions for Fourier series and used analytic methods to find primes in arithmetic progressions.",
+      "zh": "他给出傅里叶级数的收敛条件，并用分析方法研究等差数列中的素数。",
+      "ja": "フーリエ級数の収束条件を与え、解析的手法で等差数列に現れる素数を調べた。"
+    },
+    "aliases": [
+      "狄利克莱",
+      "dirichlet"
+    ],
+    "fields": [
+      "number-theory",
+      "harmonic-analysis",
+      "pde"
+    ],
+    "year": 1829,
+    "life": "1805–1859",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Dirichlet/"
+    ]
+  },
+  {
+    "id": "jacobi",
+    "type": "mathematician",
+    "name": {
+      "en": "Carl Gustav Jacob Jacobi",
+      "zh": "卡尔·古斯塔夫·雅可比",
+      "ja": "カール・グスタフ・ヤコビ"
+    },
+    "description": {
+      "en": "He developed the theory of elliptic functions using theta functions and advanced the study of canonical equations in mechanics.",
+      "zh": "他用 θ 函数发展椭圆函数论，并推进了力学正则方程的研究。",
+      "ja": "テータ関数を使って楕円関数論を発展させ、力学の正準方程式の研究を進めた。"
+    },
+    "aliases": [
+      "jacobi"
+    ],
+    "fields": [
+      "analysis",
+      "physics"
+    ],
+    "year": 1829,
+    "life": "1804–1851",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Jacobi/"
+    ]
+  },
+  {
+    "id": "galois",
+    "type": "mathematician",
+    "name": {
+      "en": "Évariste Galois",
+      "zh": "埃瓦里斯特·伽罗瓦",
+      "ja": "エヴァリスト・ガロア"
+    },
+    "description": {
+      "en": "He studied permutations of polynomial roots to determine when equations can be solved by radicals.",
+      "zh": "他研究多项式根的置换，借此判断方程何时可用根式求解。",
+      "ja": "多項式の根の置換を調べ、方程式がいつ冪根で解けるかを判定した。"
+    },
+    "aliases": [
+      "伽罗华",
+      "伽儸瓦",
+      "galois"
+    ],
+    "fields": [
+      "algebra"
+    ],
+    "year": 1831,
+    "life": "1811–1832",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/"
+    ]
+  },
+  {
+    "id": "george-stokes",
+    "type": "mathematician",
+    "name": {
+      "en": "George Gabriel Stokes",
+      "zh": "乔治·加布里埃尔·斯托克斯",
+      "ja": "ジョージ・ガブリエル・ストークス"
+    },
+    "description": {
+      "en": "He derived equations for viscous fluids and studied the drag on a sphere moving slowly through a fluid.",
+      "zh": "他推导了黏性流体的运动方程，并研究球体在流体中缓慢运动时所受的阻力。",
+      "ja": "粘性流体の運動方程式を導き、流体中をゆっくり動く球の抵抗を調べた。"
+    },
+    "aliases": [
+      "george stokes"
+    ],
+    "fields": [
+      "physics",
+      "pde",
+      "analysis"
+    ],
+    "year": 1845,
+    "life": "1819–1903",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Stokes/"
+    ]
+  },
+  {
+    "id": "boole",
+    "type": "mathematician",
+    "name": {
+      "en": "George Boole",
+      "zh": "乔治·布尔",
+      "ja": "ジョージ・ブール"
+    },
+    "description": {
+      "en": "He represented logical reasoning by algebraic operations on classes, laying foundations for Boolean algebra.",
+      "zh": "他用类的代数运算表示逻辑推理，奠定了布尔代数的基础。",
+      "ja": "類の代数的な演算で論理的推論を表し、ブール代数の基礎を築いた。"
+    },
+    "aliases": [
+      "boole"
+    ],
+    "fields": [
+      "logic",
+      "algebra"
+    ],
+    "year": 1847,
+    "life": "1815–1864",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
+    ]
+  },
+  {
+    "id": "bonnet",
+    "type": "mathematician",
+    "name": {
+      "en": "Pierre Ossian Bonnet",
+      "zh": "皮埃尔·奥西安·博内",
+      "ja": "ピエール・オシアン・ボネ"
+    },
+    "description": {
+      "en": "He extended work on total curvature to surface regions with curved boundaries, bringing geodesic curvature into the formula.",
+      "zh": "他将全曲率研究拓展到带曲线边界的曲面区域，在公式中引入测地曲率项。",
+      "ja": "曲線を境界にもつ曲面の領域へ全曲率の研究を広げ、公式に測地曲率の項を取り入れた。"
+    },
+    "aliases": [
+      "博内特",
+      "博涅",
+      "bonnet"
+    ],
+    "fields": [
+      "differential-geometry"
+    ],
+    "year": 1848,
+    "life": "1819–1892",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bonnet/"
+    ]
+  },
+  {
+    "id": "chebyshev",
+    "type": "mathematician",
+    "name": {
+      "en": "Pafnuty Chebyshev",
+      "zh": "帕夫努蒂·切比雪夫",
+      "ja": "パフヌティ・チェビシェフ"
+    },
+    "description": {
+      "en": "He bounded the number of primes below a given threshold and studied polynomials that minimize maximum approximation error.",
+      "zh": "他估计给定上界内的素数个数，研究使最大逼近误差最小的多项式。",
+      "ja": "与えられた数以下の素数の個数を評価し、最大近似誤差を最小にする多項式を研究した。"
+    },
+    "aliases": [
+      "Tchebycheff",
+      "切比雪夫",
+      "chebyshev"
+    ],
+    "fields": [
+      "number-theory",
+      "probability",
+      "analysis"
+    ],
+    "year": 1850,
+    "life": "1821–1894",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Chebyshev/"
+    ]
+  },
+  {
+    "id": "riemann",
+    "type": "mathematician",
+    "name": {
+      "en": "Georg Friedrich Bernhard Riemann",
+      "zh": "格奥尔格·弗里德里希·伯恩哈德·黎曼",
+      "ja": "ゲオルク・フリードリヒ・ベルンハルト・リーマン"
+    },
+    "description": {
+      "en": "He used surfaces to study multivalued complex functions, generalized metrics to higher dimensions and linked zeta zeros to the distribution of primes.",
+      "zh": "他用曲面研究多值复函数，把度量推广到高维空间，并将 ζ 函数的零点与素数分布联系起来。",
+      "ja": "曲面を用いて多価の複素関数を調べ、計量を高次元に拡張し、ゼータ関数の零点と素数分布を結び付けた。"
+    },
+    "aliases": [
+      "Bernhard Riemann",
+      "黎曼",
+      "リーマン",
+      "riemann"
+    ],
+    "fields": [
+      "differential-geometry",
+      "geometry",
+      "analysis",
+      "number-theory"
+    ],
+    "year": 1851,
+    "life": "1826–1866",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/"
+    ]
+  },
+  {
+    "id": "weierstrass",
+    "type": "mathematician",
+    "name": {
+      "en": "Karl Weierstrass",
+      "zh": "卡尔·魏尔斯特拉斯",
+      "ja": "カール・ワイエルシュトラス"
+    },
+    "description": {
+      "en": "He built a theory of analytic functions from power series and exhibited a continuous function that is nowhere differentiable.",
+      "zh": "他从幂级数出发建立解析函数理论，并给出处处连续却处处不可微的函数。",
+      "ja": "冪級数から解析関数論を構築し、至る所で連続だがどこでも微分できない関数を示した。"
+    },
+    "aliases": [
+      "Weierstraß",
+      "维尔斯特拉斯",
+      "weierstrass"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1854,
+    "life": "1815–1897",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/"
+    ]
+  },
+  {
+    "id": "dedekind",
+    "type": "mathematician",
+    "name": {
+      "en": "Richard Dedekind",
+      "zh": "理查德·戴德金",
+      "ja": "リヒャルト・デデキント"
+    },
+    "description": {
+      "en": "He constructed real numbers by cuts of the rationals and developed ideal theory for algebraic number fields.",
+      "zh": "他用有理数集的分割构造实数，并发展了代数数域的理想理论。",
+      "ja": "有理数の切断によって実数を構成し、代数体のイデアル論を発展させた。"
+    },
+    "aliases": [
+      "dedekind"
+    ],
+    "fields": [
+      "number-theory",
+      "algebra",
+      "logic"
+    ],
+    "year": 1858,
+    "life": "1831–1916",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Dedekind/"
+    ]
+  },
+  {
+    "id": "maxwell",
+    "type": "mathematician",
+    "name": {
+      "en": "James Clerk Maxwell",
+      "zh": "詹姆斯·克拉克·麦克斯韦",
+      "ja": "ジェームズ・クラーク・マクスウェル"
+    },
+    "description": {
+      "en": "He proposed a velocity distribution for gas molecules and formulated field equations unifying electricity and magnetism.",
+      "zh": "他提出气体分子的速度分布，并用场方程统一电学与磁学。",
+      "ja": "気体分子の速度分布を提案し、電気と磁気を統一する場の方程式を定式化した。"
+    },
+    "aliases": [
+      "maxwell"
+    ],
+    "fields": [
+      "physics",
+      "probability",
+      "pde"
+    ],
+    "year": 1860,
+    "life": "1831–1879",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Maxwell/"
+    ]
+  },
+  {
+    "id": "lie",
+    "type": "mathematician",
+    "name": {
+      "en": "Sophus Lie",
+      "zh": "索菲斯·李",
+      "ja": "ソフス・リー"
+    },
+    "description": {
+      "en": "He studied continuous transformation groups through their infinitesimal generators to understand symmetries of differential equations.",
+      "zh": "他从无穷小生成元研究连续变换群，以揭示微分方程的对称性。",
+      "ja": "無限小生成元を使って連続変換群を研究し、微分方程式の対称性を調べた。"
+    },
+    "aliases": [
+      "Marius Sophus Lie",
+      "lie"
+    ],
+    "fields": [
+      "algebra",
+      "differential-geometry",
+      "pde"
+    ],
+    "year": 1870,
+    "life": "1842–1899",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Lie/"
+    ]
+  },
+  {
+    "id": "klein",
+    "type": "mathematician",
+    "name": {
+      "en": "Felix Klein",
+      "zh": "费利克斯·克莱因",
+      "ja": "フェリックス・クライン"
+    },
+    "description": {
+      "en": "The Erlangen program classifies geometries by transformation groups and the properties they preserve.",
+      "zh": "他在埃尔朗根纲领中按照变换群及其保持不变的性质对几何学分类。",
+      "ja": "エルランゲン・プログラムで、変換群とその不変量に基づいて幾何学を分類した。"
+    },
+    "aliases": [
+      "klein"
+    ],
+    "fields": [
+      "geometry",
+      "algebra",
+      "topology"
+    ],
+    "year": 1872,
+    "life": "1849–1925",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Klein/"
+    ]
+  },
+  {
+    "id": "boltzmann",
+    "type": "mathematician",
+    "name": {
+      "en": "Ludwig Boltzmann",
+      "zh": "路德维希·玻尔兹曼",
+      "ja": "ルートヴィヒ・ボルツマン"
+    },
+    "description": {
+      "en": "He proposed a kinetic equation for the evolution of a dilute gas’s particle distribution under transport and collisions.",
+      "zh": "他提出动理学方程，描述稀薄气体的粒子分布在输运与碰撞下如何演化。",
+      "ja": "輸送と衝突による希薄気体の粒子分布の時間発展を記述する運動論的方程式を提案した。"
+    },
+    "aliases": [
+      "玻耳兹曼",
+      "boltzmann"
+    ],
+    "fields": [
+      "physics",
+      "pde",
+      "probability"
+    ],
+    "year": 1872,
+    "life": "1844–1906",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/"
+    ]
+  },
+  {
+    "id": "cantor",
+    "type": "mathematician",
+    "name": {
+      "en": "Georg Cantor",
+      "zh": "格奥尔格·康托尔",
+      "ja": "ゲオルク・カントール"
+    },
+    "description": {
+      "en": "He compared infinite sets through bijections and proved that the real numbers cannot be enumerated by the natural numbers.",
+      "zh": "他用双射比较无穷集合的大小，证明实数无法用自然数逐个列举。",
+      "ja": "全単射により無限集合の大きさを比較し、実数全体を自然数で列挙できないことを証明した。"
+    },
+    "aliases": [
+      "康托",
+      "cantor"
+    ],
+    "fields": [
+      "logic",
+      "analysis"
+    ],
+    "year": 1874,
+    "life": "1845–1918",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Cantor/"
+    ]
+  },
+  {
+    "id": "sonya",
+    "type": "mathematician",
+    "name": {
+      "en": "Sofia Kovalevskaya",
+      "zh": "索菲娅·柯瓦列夫斯卡娅",
+      "ja": "ソフィア・コワレフスカヤ"
+    },
+    "description": {
+      "en": "She proved local existence and uniqueness for analytic Cauchy problems under noncharacteristic conditions and found an integrable spinning top.",
+      "zh": "她在非特征条件下证明解析柯西问题的局部存在唯一性，并发现一个可积的陀螺模型。",
+      "ja": "非特性的な条件で解析的コーシー問題の局所解の存在と一意性を証明し、可積分なこまの例を発見した。"
+    },
+    "aliases": [
+      "Sofya Kovalevskaya",
+      "Kovalevsky",
+      "Kowalevski",
+      "柯瓦列夫斯基",
+      "sonya"
+    ],
+    "fields": [
+      "pde",
+      "dynamics",
+      "physics"
+    ],
+    "year": 1874,
+    "life": "1850–1891",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Kovalevskaya/"
+    ]
+  },
+  {
+    "id": "laguerre",
+    "type": "mathematician",
+    "name": {
+      "en": "Edmond Laguerre",
+      "zh": "埃德蒙·拉盖尔",
+      "ja": "エドモン・ラゲール"
+    },
+    "description": {
+      "en": "His work on approximation led to the polynomials orthogonal on the positive half-line with exponential weight.",
+      "zh": "他的逼近研究引出在正半轴上关于指数权正交的多项式。",
+      "ja": "近似の研究から、正の半直線で指数関数を重みとする直交多項式を導いた。"
+    },
+    "aliases": [
+      "laguerre"
+    ],
+    "fields": [
+      "analysis",
+      "computation"
+    ],
+    "year": 1879,
+    "life": "1834–1886",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Laguerre/"
+    ]
+  },
+  {
+    "id": "poincare",
+    "type": "mathematician",
+    "name": {
+      "en": "Henri Poincaré",
+      "zh": "亨利·庞加莱",
+      "ja": "アンリ・ポアンカレ"
+    },
+    "description": {
+      "en": "He introduced the fundamental group in topology and studied the qualitative behavior of trajectories in celestial mechanics.",
+      "zh": "他在拓扑学中引入基本群，并在天体力学中研究轨道的定性行为。",
+      "ja": "位相幾何学に基本群を導入し、天体力学で軌道の定性的な振る舞いを調べた。"
+    },
+    "aliases": [
+      "Jules Henri Poincare",
+      "彭加勒",
+      "poincare"
+    ],
+    "fields": [
+      "topology",
+      "dynamics",
+      "physics"
+    ],
+    "year": 1881,
+    "life": "1854–1912",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/"
+    ]
+  },
+  {
+    "id": "galton",
+    "type": "mathematician",
+    "name": {
+      "en": "Francis Galton",
+      "zh": "弗朗西斯·高尔顿",
+      "ja": "フランシス・ゴルトン"
+    },
+    "description": {
+      "en": "His study of family heights led to regression toward the mean. His statistical work was also tied to his advocacy of eugenics.",
+      "zh": "他从家族身高数据中发现向均值回归的现象。他的统计研究也与他倡导的优生学相关。",
+      "ja": "親子の身長の研究から平均への回帰を見いだした。統計の研究は彼が提唱した優生学とも結び付いていた。"
+    },
+    "aliases": [
+      "加尔顿",
+      "galton"
+    ],
+    "fields": [
+      "statistics"
+    ],
+    "year": 1886,
+    "life": "1822–1911",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Galton/"
+    ]
+  },
+  {
+    "id": "hilbert",
+    "type": "mathematician",
+    "name": {
+      "en": "David Hilbert",
+      "zh": "大卫·希尔伯特",
+      "ja": "ダフィット・ヒルベルト"
+    },
+    "description": {
+      "en": "He axiomatized Euclidean geometry, studied integral equations and presented a list of problems that shaped twentieth-century research.",
+      "zh": "他为欧氏几何建立公理体系，研究积分方程，并提出影响二十世纪研究方向的一系列数学问题。",
+      "ja": "ユークリッド幾何を公理化し、積分方程式を研究した。提起した一連の問題は二十世紀の数学研究に影響を与えた。"
+    },
+    "aliases": [
+      "希尔贝特",
+      "hilbert"
+    ],
+    "fields": [
+      "logic",
+      "geometry",
+      "analysis",
+      "algebra"
+    ],
+    "year": 1888,
+    "life": "1862–1943",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hilbert/"
+    ]
+  },
+  {
+    "id": "cartan",
+    "type": "mathematician",
+    "name": {
+      "en": "Élie Cartan",
+      "zh": "埃利·嘉当",
+      "ja": "エリ・カルタン"
+    },
+    "description": {
+      "en": "He classified complex simple Lie algebras and developed the method of moving frames to study local geometry.",
+      "zh": "他对复单李代数进行分类，并发展活动标架法研究局部几何。",
+      "ja": "複素単純リー代数を分類し、局所幾何を研究する動標構の方法を発展させた。"
+    },
+    "aliases": [
+      "Elie Cartan",
+      "卡当",
+      "cartan"
+    ],
+    "fields": [
+      "differential-geometry",
+      "algebra"
+    ],
+    "year": 1894,
+    "life": "1869–1951",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Cartan/"
+    ]
+  },
+  {
+    "id": "minkowski",
+    "type": "mathematician",
+    "name": {
+      "en": "Hermann Minkowski",
+      "zh": "赫尔曼·闵可夫斯基",
+      "ja": "ヘルマン・ミンコフスキー"
+    },
+    "description": {
+      "en": "His geometry of numbers studies lattice points in convex bodies. He also cast special relativity in four-dimensional spacetime.",
+      "zh": "他的数的几何研究凸体中的格点。他还用四维时空表述狭义相对论。",
+      "ja": "数の幾何学で凸体内の格子点を調べた。特殊相対論を四次元時空で表現した。"
+    },
+    "aliases": [
+      "闵科夫斯基",
+      "minkowski"
+    ],
+    "fields": [
+      "convex-geometry",
+      "number-theory",
+      "physics"
+    ],
+    "year": 1896,
+    "life": "1864–1909",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Minkowski/"
+    ]
+  },
+  {
+    "id": "lebesgue",
+    "type": "mathematician",
+    "name": {
+      "en": "Henri Lebesgue",
+      "zh": "亨利·勒贝格",
+      "ja": "アンリ・ルベーグ"
+    },
+    "description": {
+      "en": "His integral uses the measures of sets where a function takes values in specified ranges, extending the Riemann integral.",
+      "zh": "他的积分利用函数值落入指定区间的点集的测度，推广了黎曼积分。",
+      "ja": "関数値が指定した範囲に入る点の集合の測度を使い、リーマン積分を拡張した。"
+    },
+    "aliases": [
+      "勒伯格",
+      "lebesgue"
+    ],
+    "fields": [
+      "analysis",
+      "probability"
+    ],
+    "year": 1902,
+    "life": "1875–1941",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Lebesgue/"
+    ]
+  },
+  {
+    "id": "markov",
+    "type": "mathematician",
+    "name": {
+      "en": "Andrey Andreyevich Markov",
+      "zh": "安德烈·安德烈耶维奇·马尔可夫",
+      "ja": "アンドレイ・アンドレエヴィチ・マルコフ"
+    },
+    "description": {
+      "en": "He extended limit laws to dependent trials in which the next state is sampled according to the current state.",
+      "zh": "他将极限定律推广到相依试验，其中下一状态的分布由当前状态决定。",
+      "ja": "次の状態の分布が現在の状態で決まる従属試行へ、極限定理を拡張した。"
+    },
+    "aliases": [
+      "Andrei Markov",
+      "马尔科夫",
+      "markov"
+    ],
+    "fields": [
+      "probability",
+      "analysis"
+    ],
+    "year": 1906,
+    "life": "1856–1922",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Markov/"
+    ]
+  },
+  {
+    "id": "fubini",
+    "type": "mathematician",
+    "name": {
+      "en": "Guido Fubini",
+      "zh": "圭多·富比尼",
+      "ja": "グイード・フビニ"
+    },
+    "description": {
+      "en": "He established conditions for evaluating a multiple integral by successive one-variable integrations in either order.",
+      "zh": "他给出可在不同次序下用累次积分计算重积分的条件。",
+      "ja": "重積分を変数ごとの反復積分に直し、積分順序を交換できる条件を調べた。"
+    },
+    "aliases": [
+      "福比尼",
+      "fubini"
+    ],
+    "fields": [
+      "analysis",
+      "geometry"
+    ],
+    "year": 1907,
+    "life": "1879–1943",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Fubini/"
+    ]
+  },
+  {
+    "id": "brouwer",
+    "type": "mathematician",
+    "name": {
+      "en": "Luitzen Egbertus Jan Brouwer",
+      "zh": "勒伊岑·布劳威尔",
+      "ja": "ラウツェン・ブラウワー"
+    },
+    "description": {
+      "en": "He established a fixed point theorem for continuous self-maps of a closed ball and founded mathematical intuitionism.",
+      "zh": "他证明闭球连续自映射的不动点定理，并创立数学直觉主义。",
+      "ja": "閉球体の連続な自己写像に関する不動点定理を証明し、数学的直観主義を創始した。"
+    },
+    "aliases": [
+      "L. E. J. Brouwer",
+      "布劳尔",
+      "brouwer"
+    ],
+    "fields": [
+      "topology",
+      "logic"
+    ],
+    "year": 1911,
+    "life": "1881–1966",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Brouwer/"
+    ]
+  },
+  {
+    "id": "caratheodory",
+    "type": "mathematician",
+    "name": {
+      "en": "Constantin Carathéodory",
+      "zh": "康斯坦丁·卡拉泰奥多里",
+      "ja": "コンスタンティン・カラテオドリ"
+    },
+    "description": {
+      "en": "He bounded how many points are needed in a convex combination and gave a test for measurability using outer measure.",
+      "zh": "他给出表示凸组合所需点数的上界，并利用外测度提出可测性判据。",
+      "ja": "凸結合に必要な点の個数の上限を示し、外測度を用いた可測性の判定条件を与えた。"
+    },
+    "aliases": [
+      "Caratheodory",
+      "卡拉西奥多里",
+      "caratheodory"
+    ],
+    "fields": [
+      "convex-geometry",
+      "analysis"
+    ],
+    "year": 1911,
+    "life": "1873–1950",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Caratheodory/"
+    ]
+  },
+  {
+    "id": "ramanujan",
+    "type": "mathematician",
+    "name": {
+      "en": "Srinivasa Ramanujan",
+      "zh": "斯里尼瓦瑟·拉马努金",
+      "ja": "シュリニヴァーサ・ラマヌジャン"
+    },
+    "description": {
+      "en": "He discovered congruences for partition numbers and, with G. H. Hardy, derived their asymptotic growth.",
+      "zh": "他发现整数分拆数的同余性质，并与哈代推导分拆数的渐近增长公式。",
+      "ja": "整数の分割数の合同式を発見し、ハーディとともに分割数の漸近公式を導いた。"
+    },
+    "aliases": [
+      "拉玛努金",
+      "ramanujan"
+    ],
+    "fields": [
+      "number-theory",
+      "analysis",
+      "combinatorics"
+    ],
+    "year": 1913,
+    "life": "1887–1920",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/"
+    ]
+  },
+  {
+    "id": "radon",
+    "type": "mathematician",
+    "name": {
+      "en": "Johann Radon",
+      "zh": "约翰·拉东",
+      "ja": "ヨハン・ラドン"
+    },
+    "description": {
+      "en": "He studied densities of measures and showed how to reconstruct functions from integrals over lines or hyperplanes.",
+      "zh": "他研究测度的密度，并给出从直线或超平面上的积分重建函数的方法。",
+      "ja": "測度の密度を調べ、直線や超平面に沿う積分から関数を復元する方法を示した。"
+    },
+    "aliases": [
+      "拉冬",
+      "radon"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1913,
+    "life": "1887–1956",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Radon/"
+    ]
+  },
+  {
+    "id": "hausdorff",
+    "type": "mathematician",
+    "name": {
+      "en": "Felix Hausdorff",
+      "zh": "费利克斯·豪斯多夫",
+      "ja": "フェリックス・ハウスドルフ"
+    },
+    "description": {
+      "en": "He formalized separation of points by disjoint neighborhoods and developed a notion of dimension based on metric coverings.",
+      "zh": "他用互不相交的邻域刻画点的分离性，并从度量覆盖出发发展维数理论。",
+      "ja": "互いに素な近傍による点の分離を定式化し、距離空間の被覆から次元の概念を発展させた。"
+    },
+    "aliases": [
+      "豪斯道夫",
+      "hausdorff"
+    ],
+    "fields": [
+      "topology",
+      "analysis",
+      "logic"
+    ],
+    "year": 1914,
+    "life": "1868–1942",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hausdorff/"
+    ]
+  },
+  {
+    "id": "noether",
+    "type": "mathematician",
+    "name": {
+      "en": "Emmy Noether",
+      "zh": "埃米·诺特",
+      "ja": "エミー・ネーター"
+    },
+    "description": {
+      "en": "She related continuous symmetries of variational problems to conservation laws and recast ideal theory through chain conditions.",
+      "zh": "她把变分问题的连续对称性与守恒律联系起来，又通过链条件重构理想理论。",
+      "ja": "変分問題の連続対称性と保存則を結び付け、鎖条件を用いてイデアル論を再構築した。"
+    },
+    "aliases": [
+      "Amalie Emmy Noether",
+      "艾米·诺特",
+      "noether"
+    ],
+    "fields": [
+      "algebra",
+      "physics"
+    ],
+    "year": 1918,
+    "life": "1882–1935",
+    "importance": 9,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/"
+    ]
+  },
+  {
+    "id": "banach",
+    "type": "mathematician",
+    "name": {
+      "en": "Stefan Banach",
+      "zh": "斯特凡·巴拿赫",
+      "ja": "ステファン・バナッハ"
+    },
+    "description": {
+      "en": "He developed the theory of complete normed spaces and showed how iteration finds a fixed point of a contraction.",
+      "zh": "他发展完备赋范空间理论，并说明如何通过迭代找到压缩映射的不动点。",
+      "ja": "完備なノルム空間の理論を発展させ、反復によって縮小写像の不動点を求める方法を示した。"
+    },
+    "aliases": [
+      "巴纳赫",
+      "banach"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1922,
+    "life": "1892–1945",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Banach/"
+    ]
+  },
+  {
+    "id": "hahn",
+    "type": "mathematician",
+    "name": {
+      "en": "Hans Hahn",
+      "zh": "汉斯·哈恩",
+      "ja": "ハンス・ハーン"
+    },
+    "description": {
+      "en": "His extension theorem gives conditions for extending a linear functional while preserving a prescribed bound.",
+      "zh": "他的延拓定理给出在线性泛函延拓时保持指定界的条件。",
+      "ja": "線形汎関数を所定の上界を保ったまま延長する条件を与えた。"
+    },
+    "aliases": [
+      "哈恩",
+      "hahn"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1927,
+    "life": "1879–1934",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hahn/"
+    ]
+  },
+  {
+    "id": "von-neumann",
+    "type": "mathematician",
+    "name": {
+      "en": "John von Neumann",
+      "zh": "约翰·冯·诺伊曼",
+      "ja": "ジョン・フォン・ノイマン"
+    },
+    "description": {
+      "en": "He formulated quantum mechanics with operators on Hilbert space and proved the minimax theorem for finite two-player zero-sum games.",
+      "zh": "他用希尔伯特空间上的算子表述量子力学，并证明有限双人零和博弈的极小极大定理。",
+      "ja": "ヒルベルト空間の作用素で量子力学を定式化し、有限二人零和ゲームのミニマックス定理を証明した。"
+    },
+    "aliases": [
+      "Neumann János",
+      "冯诺依曼",
+      "von neumann"
+    ],
+    "fields": [
+      "analysis",
+      "physics",
+      "computation"
+    ],
+    "year": 1928,
+    "life": "1903–1957",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Von_Neumann/"
+    ]
+  },
+  {
+    "id": "nikodym",
+    "type": "mathematician",
+    "name": {
+      "en": "Otton Nikodym",
+      "zh": "奥顿·尼科迪姆",
+      "ja": "オットン・ニコディム"
+    },
+    "description": {
+      "en": "He extended Radon’s work on representing absolutely continuous measures by densities to abstract measure spaces.",
+      "zh": "他把拉东关于用密度表示绝对连续测度的工作推广到抽象测度空间。",
+      "ja": "絶対連続な測度を密度で表すラドンの研究を、抽象的な測度空間へ拡張した。"
+    },
+    "aliases": [
+      "尼科狄姆",
+      "nikodym"
+    ],
+    "fields": [
+      "analysis"
+    ],
+    "year": 1930,
+    "life": "1887–1974",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Nikodym/"
+    ]
+  },
+  {
+    "id": "hodge",
+    "type": "mathematician",
+    "name": {
+      "en": "William Vallance Douglas Hodge",
+      "zh": "威廉·瓦兰斯·道格拉斯·霍奇",
+      "ja": "ウィリアム・ヴァランス・ダグラス・ホッジ"
+    },
+    "description": {
+      "en": "He developed harmonic forms as representatives of cohomology classes and related their decomposition to the geometry of complex varieties.",
+      "zh": "他发展用调和形式代表上同调类的理论，并将其分解与复代数簇的几何联系起来。",
+      "ja": "調和形式によってコホモロジー類を表す理論を築き、その分解を複素代数多様体の幾何と結び付けた。"
+    },
+    "aliases": [
+      "霍吉",
+      "霍奇",
+      "hodge"
+    ],
+    "fields": [
+      "differential-geometry",
+      "algebraic-geometry",
+      "topology"
+    ],
+    "year": 1930,
+    "life": "1903–1975",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hodge/"
+    ]
+  },
+  {
+    "id": "godel",
+    "type": "mathematician",
+    "name": {
+      "en": "Kurt Gödel",
+      "zh": "库尔特·哥德尔",
+      "ja": "クルト・ゲーデル"
+    },
+    "description": {
+      "en": "He proved completeness for first-order logic and discovered limits to what consistent, effectively axiomatized theories containing enough arithmetic can prove.",
+      "zh": "他证明一阶逻辑的完备性，并揭示含足够算术的一致、可有效公理化理论的证明能力有内在局限。",
+      "ja": "一階論理の完全性を証明し、十分な算術を含み無矛盾で実効的に公理化できる理論の証明能力に限界を示した。"
+    },
+    "aliases": [
+      "Goedel",
+      "godel"
+    ],
+    "fields": [
+      "logic"
+    ],
+    "year": 1930,
+    "life": "1906–1978",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Godel/"
+    ]
+  },
+  {
+    "id": "de-rham",
+    "type": "mathematician",
+    "name": {
+      "en": "Georges de Rham",
+      "zh": "乔治·德拉姆",
+      "ja": "ジョルジュ・ド・ラーム"
+    },
+    "description": {
+      "en": "He showed how integrating closed differential forms over cycles recovers real cohomology on smooth manifolds.",
+      "zh": "他说明沿闭链积分闭微分形式如何恢复光滑流形的实系数上同调。",
+      "ja": "閉微分形式をサイクル上で積分することで、滑らかな多様体の実係数コホモロジーが得られることを示した。"
+    },
+    "aliases": [
+      "德拉姆",
+      "德·拉姆",
+      "de rham"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1931,
+    "life": "1903–1990",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/De_Rham/"
+    ]
+  },
+  {
+    "id": "kolmogorov",
+    "type": "mathematician",
+    "name": {
+      "en": "Andrey Nikolaevich Kolmogorov",
+      "zh": "安德烈·尼古拉耶维奇·柯尔莫哥洛夫",
+      "ja": "アンドレイ・ニコラエヴィチ・コルモゴロフ"
+    },
+    "description": {
+      "en": "He axiomatized probability in terms of measures and developed equations governing transition probabilities of Markov processes.",
+      "zh": "他用测度论建立概率公理体系，并研究支配马尔可夫过程转移概率的方程。",
+      "ja": "測度を用いて確率論を公理化し、マルコフ過程の推移確率を記述する方程式を発展させた。"
+    },
+    "aliases": [
+      "Andrei Kolmogorov",
+      "科尔莫戈罗夫",
+      "kolmogorov"
+    ],
+    "fields": [
+      "probability",
+      "dynamics",
+      "statistics"
+    ],
+    "year": 1933,
+    "life": "1903–1987",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Kolmogorov/"
+    ]
+  },
+  {
+    "id": "stone",
+    "type": "mathematician",
+    "name": {
+      "en": "Marshall Harvey Stone",
+      "zh": "马歇尔·哈维·斯通",
+      "ja": "マーシャル・ハーヴィー・ストーン"
+    },
+    "description": {
+      "en": "He represented Boolean algebras by sets and generalized polynomial approximation to algebras of continuous functions.",
+      "zh": "他研究布尔代数的集合表示，并把多项式逼近推广到连续函数代数。",
+      "ja": "ブール代数を集合で表現し、多項式による近似を連続関数の代数へと一般化した。"
+    },
+    "aliases": [
+      "stone"
+    ],
+    "fields": [
+      "analysis",
+      "topology",
+      "logic"
+    ],
+    "year": 1936,
+    "life": "1903–1989",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Stone/"
+    ]
+  },
+  {
+    "id": "turing",
+    "type": "mathematician",
+    "name": {
+      "en": "Alan Mathison Turing",
+      "zh": "艾伦·麦席森·图灵",
+      "ja": "アラン・マシスン・チューリング"
+    },
+    "description": {
+      "en": "He defined a machine model of computation and used it to show that no algorithm can decide every instance of first-order logical validity.",
+      "zh": "他提出计算的机器模型，并据此证明不存在能判定所有一阶逻辑公式是否有效的算法。",
+      "ja": "計算の機械モデルを定義し、一階論理の妥当性をすべて判定できるアルゴリズムが存在しないことを示した。"
+    },
+    "aliases": [
+      "turing"
+    ],
+    "fields": [
+      "computation",
+      "logic"
+    ],
+    "year": 1936,
+    "life": "1912–1954",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/"
+    ]
+  },
+  {
+    "id": "sobolev",
+    "type": "mathematician",
+    "name": {
+      "en": "Sergei Sobolev",
+      "zh": "谢尔盖·索伯列夫",
+      "ja": "セルゲイ・ソボレフ"
+    },
+    "description": {
+      "en": "He used generalized derivatives to study weak solutions of partial differential equations and proved embedding estimates for function spaces.",
+      "zh": "他用广义导数研究偏微分方程的弱解，并证明函数空间的嵌入估计。",
+      "ja": "広義導関数を用いて偏微分方程式の弱解を研究し、関数空間の埋め込みに関する評価を証明した。"
+    },
+    "aliases": [
+      "索博列夫",
+      "sobolev"
+    ],
+    "fields": [
+      "pde",
+      "analysis"
+    ],
+    "year": 1936,
+    "life": "1908–1989",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Sobolev/"
+    ]
+  },
+  {
+    "id": "hua",
+    "type": "mathematician",
+    "name": {
+      "en": "Hua Luogeng",
+      "zh": "华罗庚",
+      "ja": "華羅庚"
+    },
+    "description": {
+      "en": "He developed estimates for exponential sums in additive number theory and studied functions of several complex variables.",
+      "zh": "他在堆垒数论中发展指数和估计，并研究多复变函数。",
+      "ja": "加法的整数論で指数和の評価を発展させ、多変数複素関数も研究した。"
+    },
+    "aliases": [
+      "Hua Loo-Keng",
+      "Lo-Keng Hua",
+      "hua"
+    ],
+    "fields": [
+      "number-theory",
+      "analysis",
+      "computation"
+    ],
+    "year": 1938,
+    "life": "1910–1985",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hua/"
+    ]
+  },
+  {
+    "id": "weil",
+    "type": "mathematician",
+    "name": {
+      "en": "André Weil",
+      "zh": "安德烈·韦伊",
+      "ja": "アンドレ・ヴェイユ"
+    },
+    "description": {
+      "en": "He proved the Riemann hypothesis for curves over finite fields and formulated conjectures on point counts in higher dimensions.",
+      "zh": "他证明有限域上曲线的黎曼猜想，并对高维代数簇的有理点计数提出猜想。",
+      "ja": "有限体上の曲線に対するリーマン予想を証明し、高次元の代数多様体の点の個数について予想を立てた。"
+    },
+    "aliases": [
+      "韦尔",
+      "weil"
+    ],
+    "fields": [
+      "algebraic-geometry",
+      "number-theory"
+    ],
+    "year": 1940,
+    "life": "1906–1998",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Weil/"
+    ]
+  },
+  {
+    "id": "chern",
+    "type": "mathematician",
+    "name": {
+      "en": "Shiing-Shen Chern",
+      "zh": "陈省身",
+      "ja": "陳省身"
+    },
+    "description": {
+      "en": "He gave an intrinsic proof of the higher-dimensional Gauss–Bonnet theorem and introduced characteristic classes for complex vector bundles.",
+      "zh": "他给出高维高斯－博内定理的内蕴证明，并为复向量丛引入陈示性类。",
+      "ja": "高次元のガウス・ボンネ定理の内在的証明を与え、複素ベクトル束の特性類を導入した。"
+    },
+    "aliases": [
+      "Chen Xingshen",
+      "chern"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1944,
+    "life": "1911–2004",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Chern/"
+    ]
+  },
+  {
+    "id": "wu",
+    "type": "mathematician",
+    "name": {
+      "en": "Wu Wen-Tsun",
+      "zh": "吴文俊",
+      "ja": "呉文俊"
+    },
+    "description": {
+      "en": "He studied characteristic classes of manifolds and later developed algebraic methods for automated proof of geometry theorems.",
+      "zh": "他研究流形的示性类，后来发展了自动证明几何定理的代数方法。",
+      "ja": "多様体の特性類を研究し、後に幾何定理の自動証明のための代数的手法を発展させた。"
+    },
+    "aliases": [
+      "Wu Wenjun",
+      "Wen-Tsun Wu",
+      "wu"
+    ],
+    "fields": [
+      "topology",
+      "computation",
+      "algebra"
+    ],
+    "year": 1950,
+    "life": "1919–2017",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Wu_Wen-Tsun/"
+    ]
+  },
+  {
+    "id": "serre",
+    "type": "mathematician",
+    "name": {
+      "en": "Jean-Pierre Serre",
+      "zh": "让－皮埃尔·塞尔",
+      "ja": "ジャン＝ピエール・セール"
+    },
+    "description": {
+      "en": "His work on fibrations helped compute homotopy groups. He applied sheaf cohomology to algebraic geometry.",
+      "zh": "他的纤维化研究推动了同伦群的计算。他还把层上同调应用到代数几何。",
+      "ja": "ファイブレーションの研究でホモトピー群の計算を進め、層コホモロジーを代数幾何学に応用した。"
+    },
+    "aliases": [
+      "serre"
+    ],
+    "fields": [
+      "topology",
+      "algebraic-geometry",
+      "number-theory"
+    ],
+    "year": 1951,
+    "life": "1926–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Serre/"
+    ]
+  },
+  {
+    "id": "lax",
+    "type": "mathematician",
+    "name": {
+      "en": "Peter David Lax",
+      "zh": "彼得·戴维·拉克斯",
+      "ja": "ピーター・デイヴィッド・ラックス"
+    },
+    "description": {
+      "en": "He investigated shock waves in hyperbolic conservation laws and developed numerical methods for partial differential equations.",
+      "zh": "他研究双曲守恒律中的激波，并发展偏微分方程的数值解法。",
+      "ja": "双曲型保存則の衝撃波を研究し、偏微分方程式の数値解法を発展させた。"
+    },
+    "aliases": [
+      "Peter D. Lax",
+      "lax"
+    ],
+    "fields": [
+      "pde",
+      "computation",
+      "analysis"
+    ],
+    "year": 1954,
+    "life": "1926–2025",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Lax_Peter/",
+      "https://abelprize.no/article/2025/peter-lax-abel-prize-laureate-dies-99"
+    ]
+  },
+  {
+    "id": "milnor",
+    "type": "mathematician",
+    "name": {
+      "en": "John Willard Milnor",
+      "zh": "约翰·米尔诺",
+      "ja": "ジョン・ミルナー"
+    },
+    "description": {
+      "en": "He constructed smooth manifolds homeomorphic but not diffeomorphic to the standard seven-dimensional sphere.",
+      "zh": "他构造了与标准七维球面同胚却不微分同胚的光滑流形。",
+      "ja": "標準的な七次元球面と同相だが微分同相でない滑らかな多様体を構成した。"
+    },
+    "aliases": [
+      "John Milnor",
+      "milnor"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry",
+      "dynamics"
+    ],
+    "year": 1956,
+    "life": "1931–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Milnor/"
+    ]
+  },
+  {
+    "id": "wang",
+    "type": "mathematician",
+    "name": {
+      "en": "Wang Yuan",
+      "zh": "王元",
+      "ja": "王元"
+    },
+    "description": {
+      "en": "He studied almost-prime variants of Goldbach’s problem and, with Hua Luogeng, developed number-theoretic methods for numerical integration.",
+      "zh": "他研究哥德巴赫问题的殆素数变体，并与华罗庚发展数值积分的数论方法。",
+      "ja": "ゴールドバッハ問題の概素数による変種を研究し、華羅庚とともに数論を使った数値積分法を発展させた。"
+    },
+    "aliases": [
+      "Yuan Wang",
+      "wang"
+    ],
+    "fields": [
+      "number-theory",
+      "computation"
+    ],
+    "year": 1957,
+    "life": "1930–2021",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Wang_Yuan/"
+    ]
+  },
+  {
+    "id": "grothendieck",
+    "type": "mathematician",
+    "name": {
+      "en": "Alexander Grothendieck",
+      "zh": "亚历山大·格罗滕迪克",
+      "ja": "アレクサンドル・グロタンディーク"
+    },
+    "description": {
+      "en": "He recast algebraic geometry in the language of schemes and developed cohomological methods to study arithmetic questions.",
+      "zh": "他用概形语言重构代数几何，并发展研究算术问题的上同调方法。",
+      "ja": "スキームの言葉で代数幾何学を再構築し、数論の問題に取り組むためのコホモロジーの手法を発展させた。"
+    },
+    "aliases": [
+      "Alexandre Grothendieck",
+      "格罗滕代克",
+      "grothendieck"
+    ],
+    "fields": [
+      "algebraic-geometry",
+      "algebra"
+    ],
+    "year": 1957,
+    "life": "1928–2014",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Grothendieck/"
+    ]
+  },
+  {
+    "id": "bott",
+    "type": "mathematician",
+    "name": {
+      "en": "Raoul Bott",
+      "zh": "拉乌尔·博特",
+      "ja": "ラウル・ボット"
+    },
+    "description": {
+      "en": "He discovered periodicity in the stable homotopy groups of classical groups, a structural feature of topological K-theory.",
+      "zh": "他发现经典群的稳定同伦群具有周期性，这是拓扑 K 理论中的重要结构。",
+      "ja": "古典群の安定ホモトピー群に周期性を見いだした。この性質は位相的 K 理論の構造に現れる。"
+    },
+    "aliases": [
+      "bott"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry"
+    ],
+    "year": 1959,
+    "life": "1923–2005",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Bott/"
+    ]
+  },
+  {
+    "id": "smale",
+    "type": "mathematician",
+    "name": {
+      "en": "Stephen Smale",
+      "zh": "斯蒂芬·斯梅尔",
+      "ja": "スティーヴン・スメイル"
+    },
+    "description": {
+      "en": "He proved the generalized Poincaré conjecture in dimensions at least five and introduced the horseshoe map in dynamics.",
+      "zh": "他证明五维及以上的广义庞加莱猜想，并在动力系统中引入马蹄映射。",
+      "ja": "五次元以上の一般化ポアンカレ予想を証明し、力学系に馬蹄形写像を導入した。"
+    },
+    "aliases": [
+      "Steve Smale",
+      "smale"
+    ],
+    "fields": [
+      "topology",
+      "dynamics"
+    ],
+    "year": 1961,
+    "life": "1930–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Smale/"
+    ]
+  },
+  {
+    "id": "atiyah",
+    "type": "mathematician",
+    "name": {
+      "en": "Michael Francis Atiyah",
+      "zh": "迈克尔·弗朗西斯·阿蒂亚",
+      "ja": "マイケル・フランシス・アティヤ"
+    },
+    "description": {
+      "en": "He developed topological K-theory with Hirzebruch and related the index of an elliptic operator to topology with Singer.",
+      "zh": "他与希策布鲁赫发展拓扑 K 理论，并与辛格建立椭圆算子的指标与拓扑之间的联系。",
+      "ja": "ヒルツェブルフと位相的 K 理論を発展させ、シンガーとともに楕円型作用素の指数を位相幾何学と結び付けた。"
+    },
+    "aliases": [
+      "Michael Atiyah",
+      "atiyah"
+    ],
+    "fields": [
+      "topology",
+      "differential-geometry",
+      "analysis"
+    ],
+    "year": 1961,
+    "life": "1929–2019",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Atiyah/"
+    ]
+  },
+  {
+    "id": "singer",
+    "type": "mathematician",
+    "name": {
+      "en": "Isadore Manuel Singer",
+      "zh": "伊萨多尔·曼纽尔·辛格",
+      "ja": "イサドア・マニュエル・シンガー"
+    },
+    "description": {
+      "en": "His joint theorem with Atiyah computes the analytic index of an elliptic operator on a closed manifold from its topological data.",
+      "zh": "他与阿蒂亚的定理利用拓扑数据计算闭流形上椭圆算子的解析指标。",
+      "ja": "アティヤとの共同定理により、閉多様体上の楕円型作用素の解析的指数を位相的データから計算できる。"
+    },
+    "aliases": [
+      "Isadore Singer",
+      "singer"
+    ],
+    "fields": [
+      "analysis",
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1963,
+    "life": "1924–2021",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Singer/"
+    ]
+  },
+  {
+    "id": "chen",
+    "type": "mathematician",
+    "name": {
+      "en": "Chen Jingrun",
+      "zh": "陈景润",
+      "ja": "陳景潤"
+    },
+    "description": {
+      "en": "He proved that every sufficiently large even integer is the sum of a prime and an integer with at most two prime factors counted with multiplicity.",
+      "zh": "他证明每个充分大的偶数均可写成一个素数与一个至多含两个素因子（计重数）的整数之和。",
+      "ja": "十分大きな偶数は、素数と、重複を含めて素因数が高々二つの整数との和で表せることを証明した。"
+    },
+    "aliases": [
+      "Jingrun Chen",
+      "陈氏定理",
+      "chen"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 1966,
+    "life": "1933–1996",
+    "importance": 5,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Chen_Jingrun/"
+    ]
+  },
+  {
+    "id": "yau",
+    "type": "mathematician",
+    "name": {
+      "en": "Shing-Tung Yau",
+      "zh": "丘成桐",
+      "ja": "丘成桐"
+    },
+    "description": {
+      "en": "He solved the Calabi conjecture by studying a complex Monge–Ampère equation, establishing existence of Kähler metrics with prescribed Ricci form in the appropriate class.",
+      "zh": "他通过研究复蒙日－安培方程解决卡拉比猜想，证明在适当的上同调条件下具有指定里奇形式的凯勒度量存在。",
+      "ja": "複素モンジュ・アンペール方程式を研究してカラビ予想を解決し、適切なコホモロジー条件のもと指定したリッチ形式をもつケーラー計量の存在を示した。"
+    },
+    "aliases": [
+      "Qiu Chengtong",
+      "Yau Shing Tung",
+      "yau"
+    ],
+    "fields": [
+      "differential-geometry",
+      "pde",
+      "algebraic-geometry"
+    ],
+    "year": 1976,
+    "life": "1949–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Yau/"
+    ]
+  },
+  {
+    "id": "gromov",
+    "type": "mathematician",
+    "name": {
+      "en": "Mikhail Gromov",
+      "zh": "米哈伊尔·格罗莫夫",
+      "ja": "ミハイル・グロモフ"
+    },
+    "description": {
+      "en": "He developed ways of comparing metric spaces and used large-scale geometry to study the growth of finitely generated groups.",
+      "zh": "他发展比较度量空间的方法，并运用大尺度几何研究有限生成群的增长。",
+      "ja": "距離空間を比較する方法を発展させ、大域的な幾何を用いて有限生成群の増大度を調べた。"
+    },
+    "aliases": [
+      "Mikhael Gromov",
+      "Misha Gromov",
+      "gromov"
+    ],
+    "fields": [
+      "geometry",
+      "differential-geometry",
+      "topology"
+    ],
+    "year": 1981,
+    "life": "1943–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Gromov/"
+    ]
+  },
+  {
+    "id": "hamilton",
+    "type": "mathematician",
+    "name": {
+      "en": "Richard Streit Hamilton",
+      "zh": "理查德·斯特赖特·哈密尔顿",
+      "ja": "リチャード・ストレイト・ハミルトン"
+    },
+    "description": {
+      "en": "He introduced Ricci flow to evolve a Riemannian metric by its Ricci curvature and applied it to three-manifolds with positive Ricci curvature.",
+      "zh": "他引入里奇流，让黎曼度量按里奇曲率演化，并将其用于里奇曲率为正的三维流形。",
+      "ja": "リッチ曲率に従ってリーマン計量を変形するリッチフローを導入し、リッチ曲率が正の三次元多様体に応用した。"
+    },
+    "aliases": [
+      "Richard Hamilton",
+      "汉密尔顿",
+      "hamilton"
+    ],
+    "fields": [
+      "differential-geometry",
+      "pde"
+    ],
+    "year": 1982,
+    "life": "1943–2024",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hamilton_Richard/"
+    ]
+  },
+  {
+    "id": "donaldson",
+    "type": "mathematician",
+    "name": {
+      "en": "Simon Kirwan Donaldson",
+      "zh": "西蒙·唐纳森",
+      "ja": "サイモン・ドナルドソン"
+    },
+    "description": {
+      "en": "He used moduli spaces of solutions to gauge equations to constrain the intersection forms of smooth four-manifolds.",
+      "zh": "他借助规范方程解的模空间研究光滑四维流形的交叉型所受的限制。",
+      "ja": "ゲージ方程式の解のモジュライ空間を用い、滑らかな四次元多様体の交叉形式に制約を与えた。"
+    },
+    "aliases": [
+      "Simon Donaldson",
+      "唐纳德森",
+      "donaldson"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology",
+      "physics"
+    ],
+    "year": 1983,
+    "life": "1957–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Donaldson/",
+      "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1986.1/ICM1986.1.ocr.pdf#page=145"
+    ]
+  },
+  {
+    "id": "meyer",
+    "type": "mathematician",
+    "name": {
+      "en": "Yves Meyer",
+      "zh": "伊夫·迈耶",
+      "ja": "イヴ・メイエ"
+    },
+    "description": {
+      "en": "He constructed smooth orthonormal wavelets, making it possible to analyze signals at many scales and locations.",
+      "zh": "他构造光滑正交归一小波，使信号能在多种尺度与位置上得到分析。",
+      "ja": "滑らかな正規直交ウェーブレットを構成し、さまざまな尺度と位置で信号を解析できるようにした。"
+    },
+    "aliases": [
+      "Yves François Meyer",
+      "梅耶",
+      "meyer"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "analysis"
+    ],
+    "year": 1985,
+    "life": "1939–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Meyer_Yves/"
+    ]
+  },
+  {
+    "id": "witten",
+    "type": "mathematician",
+    "name": {
+      "en": "Edward Witten",
+      "zh": "爱德华·威滕",
+      "ja": "エドワード・ウィッテン"
+    },
+    "description": {
+      "en": "He interpreted the Jones polynomial of a knot using three-dimensional Chern–Simons quantum field theory.",
+      "zh": "他用三维陈－西蒙斯量子场论解释纽结的琼斯多项式。",
+      "ja": "三次元チャーン・サイモンズ量子場理論を用いて、結び目のジョーンズ多項式を解釈した。"
+    },
+    "aliases": [
+      "维滕",
+      "witten"
+    ],
+    "fields": [
+      "physics",
+      "topology",
+      "geometry"
+    ],
+    "year": 1988,
+    "life": "1951–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Witten/"
+    ]
+  },
+  {
+    "id": "wiles",
+    "type": "mathematician",
+    "name": {
+      "en": "Andrew Wiles",
+      "zh": "安德鲁·怀尔斯",
+      "ja": "アンドリュー・ワイルズ"
+    },
+    "description": {
+      "en": "His proof of modularity for semistable elliptic curves over the rationals, completed with Richard Taylor’s help, yielded Fermat’s last theorem.",
+      "zh": "他在理查德·泰勒协助下完成有理数域上半稳定椭圆曲线模性的证明，由此推出费马大定理。",
+      "ja": "リチャード・テイラーの協力を得て有理数体上の半安定楕円曲線のモジュラー性を証明し、フェルマーの最終定理を導いた。"
+    },
+    "aliases": [
+      "wiles"
+    ],
+    "fields": [
+      "number-theory",
+      "algebraic-geometry"
+    ],
+    "year": 1994,
+    "life": "1953–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Wiles/"
+    ]
+  },
+  {
+    "id": "perelman",
+    "type": "mathematician",
+    "name": {
+      "en": "Grigori Perelman",
+      "zh": "格里戈里·佩雷尔曼",
+      "ja": "グリゴリー・ペレルマン"
+    },
+    "description": {
+      "en": "Building on Hamilton’s Ricci flow program, he proved the geometrization conjecture for three-manifolds, including the Poincaré conjecture.",
+      "zh": "他在哈密尔顿里奇流纲领的基础上证明三维流形的几何化猜想，从而解决庞加莱猜想。",
+      "ja": "ハミルトンのリッチフローの研究を土台に、ポアンカレ予想を含む三次元多様体の幾何化予想を証明した。"
+    },
+    "aliases": [
+      "Grigory Perelman",
+      "佩雷尔曼",
+      "perelman"
+    ],
+    "fields": [
+      "differential-geometry",
+      "topology",
+      "pde"
+    ],
+    "year": 2002,
+    "life": "1966–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Perelman/"
+    ]
+  },
+  {
+    "id": "tao",
+    "type": "mathematician",
+    "name": {
+      "en": "Terence Tao",
+      "zh": "陶哲轩",
+      "ja": "テレンス・タオ"
+    },
+    "description": {
+      "en": "He studies harmonic analysis and nonlinear equations. With Ben Green he proved that primes contain arbitrarily long arithmetic progressions.",
+      "zh": "他研究调和分析与非线性方程，并与本·格林证明素数中存在任意长的等差数列。",
+      "ja": "調和解析や非線形方程式を研究し、ベン・グリーンと素数の中にいくらでも長い等差数列が存在することを証明した。"
+    },
+    "aliases": [
+      "Terry Tao",
+      "陶哲軒",
+      "tao"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "number-theory",
+      "pde",
+      "combinatorics"
+    ],
+    "year": 2004,
+    "life": "1975–",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Tao/",
+      "https://arxiv.org/abs/math/0404188"
+    ]
+  },
+  {
+    "id": "mirzakhani",
+    "type": "mathematician",
+    "name": {
+      "en": "Maryam Mirzakhani",
+      "zh": "玛丽亚姆·米尔扎哈尼",
+      "ja": "マリアム・ミルザハニ"
+    },
+    "description": {
+      "en": "She linked counts of simple closed geodesics on hyperbolic surfaces to the geometry and volumes of moduli spaces.",
+      "zh": "她将双曲曲面上简单闭测地线的计数与模空间的几何及体积联系起来。",
+      "ja": "双曲曲面上の単純閉測地線の数え上げを、モジュライ空間の幾何と体積に結び付けた。"
+    },
+    "aliases": [
+      "米尔扎哈尼",
+      "mirzakhani"
+    ],
+    "fields": [
+      "geometry",
+      "differential-geometry",
+      "dynamics"
+    ],
+    "year": 2004,
+    "life": "1977–2017",
+    "importance": 7,
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Mirzakhani/",
+      "https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM2014.1/ICM2014.1.pdf#page=88"
+    ]
+  },
+  {
+    "id": "scholze",
+    "type": "mathematician",
+    "name": {
+      "en": "Peter Scholze",
+      "zh": "彼得·朔尔策",
+      "ja": "ペーター・ショルツェ"
+    },
+    "description": {
+      "en": "He introduced perfectoid spaces, using tilting to relate geometric problems in mixed characteristic to ones in positive characteristic.",
+      "zh": "他引入 perfectoid 空间，借助倾斜构造联系混合特征与正特征下的几何问题。",
+      "ja": "パーフェクトイド空間を導入し、ティルトによって混標数の幾何の問題を正標数の問題に結び付けた。"
+    },
+    "aliases": [
+      "舒尔策",
+      "肖尔策",
+      "perfectoid",
+      "scholze"
+    ],
+    "fields": [
+      "algebraic-geometry",
+      "number-theory"
+    ],
+    "year": 2012,
+    "life": "1987–",
+    "importance": 7,
+    "sources": [
+      "https://www.mpim-bonn.mpg.de/node/8491/",
+      "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2018/scholze-final.pdf"
+    ]
+  },
+  {
+    "id": "maynard",
+    "type": "mathematician",
+    "name": {
+      "en": "James Maynard",
+      "zh": "詹姆斯·梅纳德",
+      "ja": "ジェームズ・メイナード"
+    },
+    "description": {
+      "en": "His sieve method finds arbitrarily large clusters of primes in intervals whose length depends only on the desired cluster size.",
+      "zh": "他的筛法证明对任意给定个数，都能在长度仅依赖于这个数的区间内找到这么多个素数。",
+      "ja": "篩法により、指定した個数だけで長さが決まる区間の中に、その個数の素数を見つけられることを示した。"
+    },
+    "aliases": [
+      "梅纳德",
+      "梅纳德筛",
+      "maynard"
+    ],
+    "fields": [
+      "number-theory"
+    ],
+    "year": 2013,
+    "life": "1987–",
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/1311.4600",
+      "https://www.mathunion.org/fileadmin/IMU/Prizes/Fields/2022/JamesMaynardCV.pdf"
+    ]
+  },
+  {
+    "id": "deng",
+    "type": "mathematician",
+    "name": {
+      "en": "Yu Deng",
+      "zh": "邓煜",
+      "ja": "鄧煜"
+    },
+    "description": {
+      "en": "He studies kinetic limits of microscopic systems. With Zaher Hani and Xiao Ma he derived the Boltzmann equation from hard-sphere dynamics in a dilute-gas limit.",
+      "zh": "他研究微观系统的动理学极限，与 Zaher Hani 和马骁合作，从硬球动力学在稀薄气体极限下推导玻尔兹曼方程。",
+      "ja": "微視的系の運動論的極限を研究し、Zaher Hani、馬驍とともに希薄気体の極限で剛体球の力学からボルツマン方程式を導出した。"
+    },
+    "aliases": [
+      "Deng Yu",
+      "deng"
+    ],
+    "fields": [
+      "pde",
+      "physics",
+      "probability"
+    ],
+    "year": 2021,
+    "life": "1989–",
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/2408.07818",
+      "https://www.phy.pku.edu.cn/info/1668/17832.htm",
+      "https://cernet.edu.cn/rd/wang_luo_yan_jiu_yu_fa_zhan/202608/t20260803_2762176.shtml"
+    ]
+  },
+  {
+    "id": "hong-wang",
+    "type": "mathematician",
+    "name": {
+      "en": "Hong Wang",
+      "zh": "王虹",
+      "ja": "王虹"
+    },
+    "description": {
+      "en": "She studies harmonic analysis and geometric measure theory. With Joshua Zahl she proved that every Kakeya set in three-dimensional Euclidean space has Hausdorff dimension three.",
+      "zh": "她研究调和分析与几何测度论，和约书亚·扎尔证明三维欧氏空间中每个挂谷集的豪斯多夫维数都是三。",
+      "ja": "調和解析と幾何学的測度論を研究し、ジョシュア・ザールとともに三次元ユークリッド空間の掛谷集合のハウスドルフ次元が三であることを証明した。"
+    },
+    "aliases": [
+      "Wang Hong",
+      "hong wang"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "geometry"
+    ],
+    "year": 2024,
+    "life": "1991–",
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/2502.17655",
+      "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2026",
+      "https://cernet.edu.cn/rd/wang_luo_yan_jiu_yu_fa_zhan/202608/t20260803_2762176.shtml"
+    ]
+  },
+  {
+    "id": "zahl",
+    "type": "mathematician",
+    "name": {
+      "en": "Joshua Zahl",
+      "zh": "约书亚·扎尔",
+      "ja": "ジョシュア・ザール"
+    },
+    "description": {
+      "en": "He studies geometric problems in harmonic analysis and combinatorics. With Hong Wang he estimated the volume of unions of thin tubes to resolve the three-dimensional Kakeya set conjecture.",
+      "zh": "他研究调和分析与组合数学中的几何问题，与王虹通过估计细管并集的体积解决三维挂谷集猜想。",
+      "ja": "調和解析と組合せ論の幾何学的問題を研究し、王虹とともに細い管の和集合の体積を評価して三次元の掛谷集合予想を解決した。"
+    },
+    "aliases": [
+      "zahl"
+    ],
+    "fields": [
+      "harmonic-analysis",
+      "combinatorics",
+      "geometry"
+    ],
+    "year": 2024,
+    "life": "1986–",
+    "importance": 7,
+    "sources": [
+      "https://arxiv.org/abs/2502.17655",
+      "https://en.nankai.edu.cn/2026/0121/c22795a589372/page.htm",
+      "https://nkuef.nankai.edu.cn/info/1012/8906.htm"
+    ]
+  }
+]

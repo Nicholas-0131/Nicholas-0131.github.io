@@ -1,0 +1,1002 @@
+[
+  {
+    "source": "euclidean-geometry",
+    "target": "non-euclidean-geometry",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Changing the parallel postulate leads to different geometries, including the hyperbolic plane.",
+      "zh": "改变平行公设会产生不同几何，双曲平面就是一例。",
+      "ja": "平行線公理を変えると、双曲平面など異なる幾何が現れる。"
+    }
+  },
+  {
+    "source": "non-euclidean-geometry",
+    "target": "riemannian-geometry",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The hyperbolic plane is modeled by a Riemannian metric of constant negative curvature.",
+      "zh": "双曲平面可由具有常负曲率的黎曼度量描述。",
+      "ja": "双曲平面は負の定曲率を持つリーマン計量で表せる。"
+    }
+  },
+  {
+    "source": "euclidean-geometry",
+    "target": "riemannian-geometry",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The standard inner product gives Euclidean space a flat Riemannian metric.",
+      "zh": "标准内积赋予欧氏空间平坦的黎曼度量。",
+      "ja": "標準内積はユークリッド空間に平坦なリーマン計量を与える。"
+    }
+  },
+  {
+    "source": "riemannian-metric",
+    "target": "riemannian-geometry",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Specifying the metric determines the lengths that Riemannian geometry studies.",
+      "zh": "指定度量就确定了黎曼几何所研究的长度。",
+      "ja": "計量を指定するとリーマン幾何で研究する長さが定まる。"
+    }
+  },
+  {
+    "source": "manifold",
+    "target": "tangent-space",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Smooth coordinates turn curve velocities into tangent vectors at each point.",
+      "zh": "光滑坐标把曲线的速度表示为各点的切向量。",
+      "ja": "滑らかな座標で各点の曲線の速度を接ベクトルとして表す。"
+    }
+  },
+  {
+    "source": "tangent-space",
+    "target": "cotangent-space",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Dualizing the tangent space gives the cotangent space.",
+      "zh": "切空间取对偶得到余切空间。",
+      "ja": "接空間の双対が余接空間である。"
+    }
+  },
+  {
+    "source": "cotangent-space",
+    "target": "forms",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A k-form takes values in the kth exterior power of each cotangent space.",
+      "zh": "k 次微分形式在每点取值于余切空间的第 k 次外幂。",
+      "ja": "k 次微分形式は各点の余接空間の第 k 外べきに値を取る。"
+    }
+  },
+  {
+    "source": "forms",
+    "target": "exterior-derivative",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Exterior differentiation sends smooth k-forms to smooth (k+1)-forms.",
+      "zh": "外微分将光滑 k 次形式映到光滑 k+1 次形式。",
+      "ja": "外微分は滑らかな k 次形式を滑らかな k+1 次形式に写す。"
+    }
+  },
+  {
+    "source": "forms",
+    "target": "tensor",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "At a point a k-form is an alternating covariant k-tensor.",
+      "zh": "在一点处，k 次形式是交替的 k 阶协变张量。",
+      "ja": "一点での k 次形式は交代的な k 階共変テンソルである。"
+    }
+  },
+  {
+    "source": "manifold",
+    "target": "oriented-manifold",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "An orientation distinguishes two classes of ordered bases consistently from point to point.",
+      "zh": "定向在各点一致地区分有序基的两类取向。",
+      "ja": "向き付けによって各点で順序付き基底の二つの向きを整合的に区別する。"
+    }
+  },
+  {
+    "source": "exterior-derivative",
+    "target": "de-rham-cohomology",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Because d squared is zero, exact forms lie inside closed forms, so the quotient is defined.",
+      "zh": "外微分的平方为零，所以恰当形式都是闭形式，可以取商。",
+      "ja": "外微分の二乗が零なので完全形式は閉形式に含まれ、商を取れる。"
+    }
+  },
+  {
+    "source": "de-rham-cohomology",
+    "target": "cohomology",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The de Rham complex computes cohomology using forms as cochains.",
+      "zh": "德拉姆复形以微分形式为上链来计算上同调。",
+      "ja": "ド・ラーム複体では微分形式を余鎖としてコホモロジーを計算する。"
+    }
+  },
+  {
+    "source": "de-rham-cohomology",
+    "target": "hodge-theory",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On closed oriented Riemannian manifolds, harmonic forms realize de Rham classes.",
+      "zh": "闭定向黎曼流形上的调和形式代表德拉姆上同调类。",
+      "ja": "向き付けられた閉リーマン多様体上では調和形式がド・ラーム類を代表する。"
+    }
+  },
+  {
+    "source": "de-rham-cohomology",
+    "target": "integration-pairing",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Changing a closed form by an exact form leaves its integral over a cycle unchanged.",
+      "zh": "给闭形式加上恰当形式，不改变它沿闭链的积分。",
+      "ja": "閉形式に完全形式を加えてもサイクル上の積分は変わらない。"
+    }
+  },
+  {
+    "source": "homology",
+    "target": "integration-pairing",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Homologous cycles give equal integrals for every closed form.",
+      "zh": "同调的闭链上，任一闭形式的积分相同。",
+      "ja": "ホモロジー類の等しいサイクル上で閉形式の積分は等しい。"
+    }
+  },
+  {
+    "source": "homology",
+    "target": "cohomology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Applying the dual functor to chains yields cochains with a coboundary operator.",
+      "zh": "链群对偶化得到上链群，边界算子对应上边界算子。",
+      "ja": "鎖群を双対化すると余鎖群が得られ、境界作用素に余境界作用素が対応する。"
+    }
+  },
+  {
+    "source": "homology",
+    "target": "euler-characteristic",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For finite cell complexes one may replace cell counts by homology ranks in the alternating sum.",
+      "zh": "有限胞腔复形的交错和中，胞腔数可以换成同调群的秩。",
+      "ja": "有限胞体複体の交代和では胞体の数をホモロジー群の階数に置き換えられる。"
+    }
+  },
+  {
+    "source": "homotopy",
+    "target": "fundamental-group",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Based homotopy defines the equivalence relation on loops.",
+      "zh": "保持基点的同伦定义了回路之间的等价关系。",
+      "ja": "基点を固定するホモトピーがループの同値関係を定める。"
+    }
+  },
+  {
+    "source": "fundamental-group",
+    "target": "homology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For a path-connected space, abelianizing the fundamental group yields first integral homology.",
+      "zh": "道路连通空间的基本群阿贝尔化，得到一阶整系数同调群。",
+      "ja": "弧状連結空間の基本群をアーベル化すると整数係数一次ホモロジー群が得られる。"
+    }
+  },
+  {
+    "source": "covering-space",
+    "target": "fundamental-group",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Lifting loops to a covering space helps distinguish homotopy classes.",
+      "zh": "将回路提升到覆盖空间有助于区分同伦类。",
+      "ja": "被覆空間へのループの持ち上げによりホモトピー類を区別できる。"
+    }
+  },
+  {
+    "source": "mobius-strip",
+    "target": "oriented-manifold",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A circuit around the core reverses local orientation, obstructing a global orientation.",
+      "zh": "沿中心圆走一圈会反转局部定向，阻碍全局定向。",
+      "ja": "中心円を一周すると局所的な向きが反転し、大域的な向き付けができない。"
+    }
+  },
+  {
+    "source": "mobius-strip",
+    "target": "homotopy",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The strip deformation retracts onto its central circle.",
+      "zh": "这条带可形变收缩到其中心圆。",
+      "ja": "帯は中心円へ変形レトラクトする。"
+    }
+  },
+  {
+    "source": "vector-bundle",
+    "target": "characteristic-class",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Characteristic classes detect twisting information in vector bundles.",
+      "zh": "示性类可以探测向量丛的扭转信息。",
+      "ja": "特性類でベクトル束のねじれを検出できる。"
+    }
+  },
+  {
+    "source": "characteristic-class",
+    "target": "cohomology",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A Chern class of a complex vector bundle lies in even-degree integral cohomology.",
+      "zh": "复向量丛的陈类属于偶数次整系数上同调。",
+      "ja": "複素ベクトル束のチャーン類は偶数次の整数係数コホモロジーに属する。"
+    }
+  },
+  {
+    "source": "tangent-space",
+    "target": "vector-bundle",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "All tangent spaces together form the tangent bundle of a smooth manifold.",
+      "zh": "光滑流形的全部切空间合在一起构成切丛。",
+      "ja": "滑らかな多様体の各点の接空間を合わせると接束になる。"
+    }
+  },
+  {
+    "source": "tangent-space",
+    "target": "riemannian-metric",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A metric specifies a positive definite inner product on every tangent space.",
+      "zh": "度量为每个切空间指定一个正定内积。",
+      "ja": "計量は各点の接空間に正定値内積を指定する。"
+    }
+  },
+  {
+    "source": "riemannian-metric",
+    "target": "connection",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A metric uniquely determines its torsion-free metric-compatible Levi-Civita connection.",
+      "zh": "度量唯一确定与它相容且无挠的列维–奇维塔联络。",
+      "ja": "計量に適合し捩率が零のレヴィ・チヴィタ接続は一意に定まる。"
+    }
+  },
+  {
+    "source": "connection",
+    "target": "geodesic",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The covariant derivative of geodesic velocity along the curve vanishes.",
+      "zh": "测地线的速度沿该曲线的协变导数为零。",
+      "ja": "測地線の速度の曲線に沿う共変微分は零である。"
+    }
+  },
+  {
+    "source": "connection",
+    "target": "curvature",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The curvature tensor measures the failure of covariant derivatives to commute in coordinate directions.",
+      "zh": "曲率张量刻画沿坐标方向的协变导数不交换的程度。",
+      "ja": "曲率テンソルは座標方向の共変微分の交換可能性からのずれを測る。"
+    }
+  },
+  {
+    "source": "curvature",
+    "target": "ricci-curvature",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Tracing the Riemann curvature tensor produces the Ricci tensor.",
+      "zh": "对黎曼曲率张量作适当缩并得到里奇张量。",
+      "ja": "リーマン曲率テンソルを縮約するとリッチテンソルを得る。"
+    }
+  },
+  {
+    "source": "ricci-curvature",
+    "target": "ricci-flow",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The Ricci tensor drives the evolution of the metric in Ricci flow.",
+      "zh": "里奇张量决定里奇流中度量的演化。",
+      "ja": "リッチフローではリッチテンソルが計量の変化を決める。"
+    }
+  },
+  {
+    "source": "riemannian-metric",
+    "target": "laplace-beltrami",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The metric determines both the gradient and the Riemannian volume used in divergence.",
+      "zh": "度量决定梯度以及散度运算所用的黎曼体积。",
+      "ja": "計量は勾配と、発散に使うリーマン体積を定める。"
+    }
+  },
+  {
+    "source": "laplace-beltrami",
+    "target": "poisson-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "On a Riemannian manifold the Poisson equation uses the Laplace–Beltrami operator.",
+      "zh": "在黎曼流形上，泊松方程使用拉普拉斯–贝尔特拉米算子。",
+      "ja": "リーマン多様体上のポアソン方程式にはラプラス・ベルトラミ作用素を用いる。"
+    }
+  },
+  {
+    "source": "lie-group",
+    "target": "lie-algebra",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Left-invariant vector fields give the tangent space at the identity a Lie bracket.",
+      "zh": "左不变向量场使单位元处的切空间带有李括号。",
+      "ja": "左不変ベクトル場により単位元での接空間にリー括弧積が入る。"
+    }
+  },
+  {
+    "source": "lie-group",
+    "target": "group",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Lie groups additionally require compatible smooth structure.",
+      "zh": "李群还要求群运算与光滑结构相容。",
+      "ja": "リー群には群演算に適合する滑らかな構造が加わる。"
+    }
+  },
+  {
+    "source": "lie-group",
+    "target": "yang-mills",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The compact simple gauge groups in the problem are Lie groups.",
+      "zh": "问题中的紧单规范群是李群。",
+      "ja": "この問題のコンパクト単純ゲージ群はリー群である。"
+    }
+  },
+  {
+    "source": "hodge-theory",
+    "target": "hodge-conjecture",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The conjecture singles out rational cohomology classes of Hodge type (p,p).",
+      "zh": "该猜想考察霍奇型为 (p,p) 的有理上同调类。",
+      "ja": "予想の対象はホッジ型 (p,p) の有理コホモロジー類である。"
+    }
+  },
+  {
+    "source": "convex-body",
+    "target": "support-function",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The supporting half-spaces given by the support function recover the body by intersection.",
+      "zh": "支撑函数确定的支撑半空间相交，恢复原凸体。",
+      "ja": "支持関数で定まる支持半空間の共通部分がもとの凸体になる。"
+    }
+  },
+  {
+    "source": "support-function",
+    "target": "width",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Adding support values in opposite unit directions gives the width.",
+      "zh": "相反单位方向上的支撑函数值相加得到宽度。",
+      "ja": "逆向きの二つの単位方向で支持関数を足すと幅になる。"
+    }
+  },
+  {
+    "source": "support-function",
+    "target": "minkowski-sum",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Minkowski addition becomes ordinary addition of support functions.",
+      "zh": "闵可夫斯基加法对应于支撑函数的普通加法。",
+      "ja": "ミンコフスキー和の支持関数は各支持関数の和である。"
+    }
+  },
+  {
+    "source": "width",
+    "target": "convex-kakeya",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For a compact convex body, minimum width at least one is equivalent to containing a unit segment in every direction, by considering its difference body.",
+      "zh": "对紧凸体，考察差体可知最小宽度至少为一等价于每个方向都含单位线段。",
+      "ja": "コンパクトな凸体では差体を考えると、最小幅が一以上という条件は全方向の単位線分を含むことと同値である。"
+    }
+  },
+  {
+    "source": "convex-hull",
+    "target": "convex-kakeya",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "For a bounded family of chosen segments, its closed convex hull is the smallest closed convex cover.",
+      "zh": "对选定的有界线段族，其闭凸包是最小的闭凸覆盖。",
+      "ja": "選んだ線分族が有界ならば、その閉凸包が最小の閉凸被覆になる。"
+    }
+  },
+  {
+    "source": "convex-kakeya",
+    "target": "convex-kakeya-3d",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The spatial variant replaces planar area by volume and considers directions on a sphere.",
+      "zh": "空间版本把平面面积换成体积，在球面上取方向。",
+      "ja": "空間版では平面の面積を体積に置き換え、球面上で方向を考える。"
+    }
+  },
+  {
+    "source": "convex-kakeya",
+    "target": "kakeya-set",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The planar optimization restricts admissible Kakeya sets to convex ones.",
+      "zh": "平面优化问题将候选挂谷集限制为凸集。",
+      "ja": "平面の最適化では候補を凸な掛谷集合に限る。"
+    }
+  },
+  {
+    "source": "kakeya-set",
+    "target": "kakeya",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The dimension question concerns sets containing a segment in each direction.",
+      "zh": "维数问题研究各方向都含线段的集合。",
+      "ja": "次元問題は各方向の線分を含む集合を扱う。"
+    }
+  },
+  {
+    "source": "hausdorff-dimension",
+    "target": "kakeya",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The conjecture compares the Hausdorff dimension with the ambient dimension.",
+      "zh": "猜想比较豪斯多夫维数和环境空间的维数。",
+      "ja": "ハウスドルフ次元を周囲の空間の次元と比較する。"
+    }
+  },
+  {
+    "source": "kakeya-3d",
+    "target": "kakeya",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The three-dimensional result addresses the case n=3 only.",
+      "zh": "三维结论处理的是 n=3 的情形。",
+      "ja": "三次元の結果が扱うのは n=3 の場合である。"
+    }
+  },
+  {
+    "source": "kakeya-maximal",
+    "target": "kakeya",
+    "type": "IMPLIES",
+    "description": {
+      "en": "The conjectured maximal estimates at every small scale imply full Hausdorff dimension.",
+      "zh": "猜想中的各小尺度极大估计推出满豪斯多夫维数。",
+      "ja": "各小スケールで予想される極大評価から、ハウスドルフ次元が空間次元に一致すると従う。"
+    }
+  },
+  {
+    "source": "kakeya-finite",
+    "target": "kakeya",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The finite-field analogue replaces unit segments by lines and dimension bounds by counting bounds.",
+      "zh": "有限域类比以直线代替单位线段，以计数下界代替维数下界。",
+      "ja": "有限体での類似問題では単位線分を直線に、次元の下限を個数の下限に置き換える。"
+    }
+  },
+  {
+    "source": "newtonian-mechanics",
+    "target": "kinetic-theory",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Newtonian particle trajectories provide a microscopic model for gas kinetics.",
+      "zh": "牛顿力学中的粒子轨道为气体动理学提供微观模型。",
+      "ja": "ニュートン力学の粒子軌道が気体分子運動論の微視的モデルになる。"
+    }
+  },
+  {
+    "source": "kinetic-theory",
+    "target": "boltzmann-equation",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The Boltzmann equation models binary collisions in dilute-gas kinetics.",
+      "zh": "玻尔兹曼方程模拟稀薄气体动理学中的二体碰撞。",
+      "ja": "ボルツマン方程式は希薄気体の二体衝突をモデル化する。"
+    }
+  },
+  {
+    "source": "boltzmann-equation",
+    "target": "fluid-equations",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "With suitable scaling and hypotheses, hydrodynamic limits connect molecular transport to fluid equations.",
+      "zh": "在适当标度和假设下，流体动力学极限把分子输运与流体方程联系起来。",
+      "ja": "適切なスケーリングと仮定の下、流体力学的極限が分子輸送と流体方程式を結ぶ。"
+    }
+  },
+  {
+    "source": "fluid-equations",
+    "target": "navier-stokes",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "The regularity problem concerns a viscous incompressible fluid model.",
+      "zh": "正则性问题研究的是黏性不可压缩流体模型。",
+      "ja": "正則性問題は粘性のある非圧縮性流体のモデルを扱う。"
+    }
+  },
+  {
+    "source": "random-variable",
+    "target": "sample-mean",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The sample mean averages the observed random variables.",
+      "zh": "样本均值对观测的随机变量取平均。",
+      "ja": "標本平均は観測した確率変数の平均である。"
+    }
+  },
+  {
+    "source": "measure-theory",
+    "target": "lebesgue-integral",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Measures assign the weights in integrals of simple functions.",
+      "zh": "测度给出简单函数积分所用的权重。",
+      "ja": "測度は単関数の積分の重みを与える。"
+    }
+  },
+  {
+    "source": "lebesgue-integral",
+    "target": "expectation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Expectation is integration with respect to probability measure.",
+      "zh": "期望就是关于概率测度的积分。",
+      "ja": "期待値は確率測度に関する積分である。"
+    }
+  },
+  {
+    "source": "measure",
+    "target": "probability-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A measure with total mass one provides the probability law on a measurable space.",
+      "zh": "总质量为一的测度在可测空间上给出概率。",
+      "ja": "全体の測度が一ならば可測空間上の確率を定める。"
+    }
+  },
+  {
+    "source": "fourier-series",
+    "target": "fourier-transform",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "On the line, continuous frequencies replace the discrete harmonics of a periodic function.",
+      "zh": "实线上的连续频率对应周期函数的离散谐波。",
+      "ja": "実直線上の連続周波数が周期関数の離散的な調波に対応する。"
+    }
+  },
+  {
+    "source": "fourier-series",
+    "target": "heat-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "On a circle each Fourier mode decays at a rate proportional to its squared frequency.",
+      "zh": "圆周上各傅里叶模式的衰减率正比于频率的平方。",
+      "ja": "円周上で各フーリエモードの減衰率は周波数の二乗に比例する。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "galois-theory",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Galois theory studies extensions through their field automorphisms.",
+      "zh": "伽罗瓦理论通过域自同构研究扩张。",
+      "ja": "ガロア理論は体の自己同型を通して拡大を調べる。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "radicals",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Adjoining a radical is a particular field extension.",
+      "zh": "添加一个根式给出一种特殊的域扩张。",
+      "ja": "べき根の添加は体拡大の一種である。"
+    }
+  },
+  {
+    "source": "galois-theory",
+    "target": "radicals",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "In characteristic zero the Galois group determines solvability by radicals.",
+      "zh": "特征零时，伽罗瓦群决定多项式是否根式可解。",
+      "ja": "標数零ではガロア群によってべき根で解けるかが決まる。"
+    }
+  },
+  {
+    "source": "zeta",
+    "target": "riemann-hypothesis",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The hypothesis locates the nontrivial zeros of this function.",
+      "zh": "猜想给出了这个函数的非平凡零点的位置。",
+      "ja": "予想はこの関数の非自明な零点の位置を述べる。"
+    }
+  },
+  {
+    "source": "elliptic-curve",
+    "target": "bsd",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The conjecture relates the rational-point group of an elliptic curve to its L-function.",
+      "zh": "猜想把椭圆曲线的有理点群与其 L 函数联系起来。",
+      "ja": "予想は楕円曲線の有理点群とその L 関数を結ぶ。"
+    }
+  },
+  {
+    "source": "goldbach",
+    "target": "weak-goldbach",
+    "type": "IMPLIES",
+    "description": {
+      "en": "Subtract three from any odd integer at least seven, then apply binary Goldbach to the remaining even integer.",
+      "zh": "从至少为七的奇数减去三，剩下的偶数可应用二元哥德巴赫猜想。",
+      "ja": "七以上の奇数から三を引き、残る偶数に二元のゴールドバッハ予想を適用する。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "twin-primes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Both endpoints of the gap of two must be prime.",
+      "zh": "间距为二的两端都须是素数。",
+      "ja": "差が二の両端がともに素数でなければならない。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "goldbach",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The two summands must both be prime.",
+      "zh": "两个加数都须是素数。",
+      "ja": "二つの加数はともに素数である。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "legendre-primes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The conjecture seeks primes between successive squares.",
+      "zh": "猜想在相邻平方数间寻找素数。",
+      "ja": "連続する平方数の間に素数を探す。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "quadratic-primes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Only primes one above a square count here.",
+      "zh": "只考虑比平方数大一的素数。",
+      "ja": "平方数より一大きい素数に限る。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "mersenne-primes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "A composite exponent forces the Mersenne number to factor.",
+      "zh": "合数指数使相应梅森数可分解。",
+      "ja": "指数が合成数ならメルセンヌ数も因数分解できる。"
+    }
+  },
+  {
+    "source": "prime",
+    "target": "fermat-primes",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The problem tests primality in a doubly exponential sequence.",
+      "zh": "该问题考察双指数数列中的素数。",
+      "ja": "二重指数的に増える数列の素数を調べる。"
+    }
+  },
+  {
+    "source": "odd-perfect",
+    "target": "mersenne-primes",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Mersenne primes classify even perfect numbers, leaving the odd case separate.",
+      "zh": "梅森素数给出偶完全数的分类，奇数情形仍须另论。",
+      "ja": "偶数の完全数はメルセンヌ素数で分類でき、奇数は別問題となる。"
+    }
+  },
+  {
+    "source": "congruence",
+    "target": "collatz",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Parity selects a branch at each iteration.",
+      "zh": "每次迭代按模二的余数选择分支。",
+      "ja": "各反復で二を法とする剰余が分岐を決める。"
+    }
+  },
+  {
+    "source": "cardinality",
+    "target": "continuum-hypothesis",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "The hypothesis asks whether the continuum is the next cardinal after countable infinity.",
+      "zh": "它问连续统的基数是否紧接在可数无穷之后。",
+      "ja": "連続体の濃度は可算無限の直後の濃度かを問う。"
+    }
+  },
+  {
+    "source": "set",
+    "target": "cardinality",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Bijections compare the sizes of sets.",
+      "zh": "用双射比较集合的大小。",
+      "ja": "全単射によって集合の大きさを比較する。"
+    }
+  },
+  {
+    "source": "algorithm",
+    "target": "hilbert-tenth",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A single algorithm for all integer polynomial equations is impossible.",
+      "zh": "不存在适用于所有整系数多项式方程的整数解判定算法。",
+      "ja": "整数係数多項式方程式すべてに使える整数解判定算法は存在しない。"
+    }
+  },
+  {
+    "source": "turing-machine",
+    "target": "p-vs-np",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Polynomial time can be defined by counting machine steps.",
+      "zh": "多项式时间可以用图灵机步数定义。",
+      "ja": "機械の動作回数で多項式時間を定義できる。"
+    }
+  },
+  {
+    "source": "turing-machine",
+    "target": "algorithm",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A Turing machine models an effective procedure.",
+      "zh": "图灵机为有效计算过程提供模型。",
+      "ja": "チューリング機械は実効的手続きのモデルである。"
+    }
+  },
+  {
+    "source": "holomorphic",
+    "target": "bieberbach-conjecture",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Injectivity gives a sharp coefficient bound for normalized holomorphic functions.",
+      "zh": "单射条件给出规范化全纯函数的最优系数界。",
+      "ja": "単射性により正規化された正則関数の係数に最良の上界が得られる。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "cube-duplication",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The cube root of two has degree three, incompatible with quadratic construction towers.",
+      "zh": "二的立方根次数为三，与尺规作图的二次扩张塔不相容。",
+      "ja": "二の立方根の次数は三で、作図で得られる二次拡大の塔に入らない。"
+    }
+  },
+  {
+    "source": "field-extension",
+    "target": "angle-trisection",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "The cosine of twenty degrees has degree three over the rationals.",
+      "zh": "二十度的余弦在有理数域上的次数为三。",
+      "ja": "二十度の余弦の有理数体上の次数は三である。"
+    }
+  },
+  {
+    "source": "probability-space",
+    "target": "random-variable",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Random variables are measurable maps on a probability space.",
+      "zh": "随机变量是概率空间上的可测映射。",
+      "ja": "確率変数は確率空間上の可測写像である。"
+    }
+  },
+  {
+    "source": "random-variable",
+    "target": "stochastic-process",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Each time index selects one random variable.",
+      "zh": "每个时刻对应一个随机变量。",
+      "ja": "各時刻に一つの確率変数が対応する。"
+    }
+  },
+  {
+    "source": "martingale",
+    "target": "stochastic-process",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Conditional means constrain how a martingale evolves.",
+      "zh": "鞅的演化受条件期望约束。",
+      "ja": "マルチンゲールの変化は条件付き期待値で制約される。"
+    }
+  },
+  {
+    "source": "markov-chain",
+    "target": "stochastic-process",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "The Markov property governs conditional transitions.",
+      "zh": "马尔可夫性约束条件转移概率。",
+      "ja": "マルコフ性が条件付き遷移確率を規定する。"
+    }
+  },
+  {
+    "source": "brownian-motion",
+    "target": "martingale",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Standard Brownian motion is a martingale in its natural filtration.",
+      "zh": "标准布朗运动关于其自然滤过是鞅。",
+      "ja": "標準ブラウン運動は自然なフィルトレーションに関してマルチンゲールである。"
+    }
+  },
+  {
+    "source": "normal-distribution",
+    "target": "brownian-motion",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Brownian increments have Gaussian laws.",
+      "zh": "布朗运动的增量服从高斯分布。",
+      "ja": "ブラウン運動の増分はガウス分布に従う。"
+    }
+  },
+  {
+    "source": "expectation",
+    "target": "variance",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Variance averages squared deviations from expectation.",
+      "zh": "方差是偏离期望的平方的均值。",
+      "ja": "分散は期待値からの偏差の二乗の平均である。"
+    }
+  },
+  {
+    "source": "least-squares",
+    "target": "maximum-likelihood",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Independent centered Gaussian errors with common fixed variance yield least squares by likelihood maximization.",
+      "zh": "误差独立、服从均值为零且方差相同并固定的正态分布时，极大似然法给出最小二乘法。",
+      "ja": "誤差が独立で平均零かつ共通の固定分散を持つ正規分布ならば、最尤法は最小二乗法に一致する。"
+    }
+  },
+  {
+    "source": "hilbert-space",
+    "target": "banach-space",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "An inner product induces the complete norm.",
+      "zh": "内积诱导出完备的范数。",
+      "ja": "内積が完備なノルムを定める。"
+    }
+  },
+  {
+    "source": "lp-space",
+    "target": "hilbert-space",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "For p=2 the integral inner product makes the space Hilbert.",
+      "zh": "当 p=2 时，积分内积使该空间成为希尔伯特空间。",
+      "ja": "p=2 では積分で定めた内積によりヒルベルト空間になる。"
+    }
+  },
+  {
+    "source": "distribution",
+    "target": "sobolev-space",
+    "type": "PREREQUISITE_OF",
+    "description": {
+      "en": "Weak derivatives are understood in the distributional sense.",
+      "zh": "弱导数按广义函数意义解释。",
+      "ja": "弱導関数は超関数の意味で解釈する。"
+    }
+  },
+  {
+    "source": "convolution",
+    "target": "fourier-transform",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Fourier transformation turns convolution of integrable functions into multiplication.",
+      "zh": "傅里叶变换将可积函数的卷积变成乘积。",
+      "ja": "フーリエ変換は可積分関数の畳み込みを積に変える。"
+    }
+  },
+  {
+    "source": "newton-method",
+    "target": "fixed-point",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A simple zero is a fixed point of the Newton iteration.",
+      "zh": "单零点是牛顿迭代的不动点。",
+      "ja": "単純零点はニュートン反復の不動点である。"
+    }
+  },
+  {
+    "source": "finite-difference",
+    "target": "heat-equation",
+    "type": "APPLIED_TO",
+    "description": {
+      "en": "Neighboring temperature differences approximate spatial derivatives on a grid.",
+      "zh": "网格上相邻温度之差可近似空间导数。",
+      "ja": "格子上で隣接する温度の差から空間微分を近似する。"
+    }
+  },
+  {
+    "source": "tree",
+    "target": "graph",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Trees are precisely connected acyclic graphs.",
+      "zh": "树就是连通无圈图。",
+      "ja": "木は連結で閉路のないグラフである。"
+    }
+  },
+  {
+    "source": "planar-graph",
+    "target": "graph",
+    "type": "SPECIAL_CASE_OF",
+    "description": {
+      "en": "Planarity requires a crossing-free drawing.",
+      "zh": "可平面性要求图能无交叉地画出。",
+      "ja": "平面性には交差のない描画が必要である。"
+    }
+  },
+  {
+    "source": "permutation",
+    "target": "group",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "All permutations of a set form its symmetric group.",
+      "zh": "集合的所有置换组成它的对称群。",
+      "ja": "集合の置換全体はその対称群をなす。"
+    }
+  },
+  {
+    "source": "matrix",
+    "target": "linear-map",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "A choice of bases gives a matrix for a finite-dimensional linear map.",
+      "zh": "选基后，有限维线性映射可用矩阵表示。",
+      "ja": "基底を選ぶと有限次元の線形写像を行列で表せる。"
+    }
+  },
+  {
+    "source": "ideal",
+    "target": "variety",
+    "type": "RELATED_TO",
+    "description": {
+      "en": "Common zeros depend only on the ideal generated by the given polynomials.",
+      "zh": "公共零点集只依赖这些多项式生成的理想。",
+      "ja": "共通零点集合は与えた多項式の生成するイデアルだけで決まる。"
+    }
+  }
+]
