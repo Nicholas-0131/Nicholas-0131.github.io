@@ -10,6 +10,10 @@
   const txt=s=>esc(tr(s))
   const symbol=s=>window.katex?katex.renderToString(s,{throwOnError:false,strict:'ignore',trust:false,maxExpand:500,maxSize:15}):esc(s)
   const math=value=>C.parts(tr(value)).map((s,i)=>i%2?symbol(C.mathSource(s)):esc(s).replaceAll('\n','<br>')).join('')
+  const readableMath=value=>C.parts(tr(value)).map((part,index)=>{
+    const source=index%2&&ProofAIResult.readableFormula(part)
+    return source?symbol(source):esc(part).replaceAll('\n','<br>')
+  }).join('')
   const btn=(act,key,icon,css='',attr='')=>`<button type="button" data-act="${act}" class="pl-btn ${css}" title="${esc(t(key))}" aria-label="${esc(t(key))}" ${attr}>${icon?icons(icon):''}${css.includes('square')?'':`<span>${esc(t(key))}</span>`}</button>`
   const field=(key,html)=>`<label class="pl-field"><span>${t(key)}</span>${html}</label>`
   const options=(array,value)=>array.map(([v,label])=>`<option value="${esc(v)}" ${v===value?'selected':''}>${esc(label)}</option>`).join('')
@@ -184,12 +188,49 @@
     // Recheck availability for the next click without sending the draft.
     if(!online())checkService()
   }
+  // Keep the original claim distinct from the repaired theorem. Only an
+  // explicit mathematical counterexample may enter this view.
+  function showRepair(review,original,graphOpen=false) {
+    const change=review.correction
+    const example=review.conditional?'widerExample':'refuteOriginal'
+    const render=value=>review.plain?readableMath(value):math(value)
+    const section=(key,html)=>'<section><h3>'+t(key)+'</h3>'+html+'</section>'
+    const text=value=>'<p>'+render(value)+'</p>'
+    const proof=change.nodes?outline(change.nodes):text(change.proof)
+    const body='<div class="pl-repair">'+section('typed','<p>'+esc(original).replaceAll('\n','<br>')+'</p>')+
+      (review.conditional?'<p class="pl-scope">'+t('scopeNote')+'</p>':'')+
+      section(example,(review.counterexample?'<div class="pl-equation">'+symbol(review.counterexample)+'</div>':'')+
+        text(review.explanation||review.message))+
+      section('howToFix',text(change.change))+
+      section('fixedClaim',text(change.statement))+
+      section('fixedProof',proof)+'</div>'
+    const answer=[original,review.conditional?t('scopeNote'):'',t(example),review.counterexample,
+      tr(review.explanation||review.message),t('howToFix'),tr(change.change),t('fixedClaim'),
+      tr(change.statement),t('fixedProof'),change.nodes?C.order(change.nodes).map(n=>
+        [tr(n.title),tr(n.text),n.latex,tr(n.detail)].filter(Boolean).join('\n')).join('\n\n'):tr(change.proof)]
+        .filter(Boolean).join('\n\n')
+    const openGraph=change.nodes?btn('viewRepair','scopeGraph','tree','wide'):''
+    modal(t(review.conditional?'scopeTitle':'repairTitle'),body+
+      (review.verdict?muted(t('aiCaution')):muted(t('ruleReference')))+openGraph,'copy',async()=>{
+        await copy(answer)
+        return false
+      })
+    const view=dialog.querySelector('[data-act=viewRepair]')
+    if(view)view.onclick=e=>{
+      e.stopPropagation()
+      dialog.close()
+      if(!graphOpen)adopt({...change,source:'rules'},original,'')
+    }
+  }
   function verdict(reply,reference) {
+    if(reply.verdict==='counterexample'&&reply.correction)
+      return showRepair(reply,[given,draft].filter(Boolean).join('\n'))
     const heading={counterexample:'aiCounter',unresolved:'unresolved',explanation:'aiReading'}[reply.verdict]
-    const content=reply.plain?esc(reply.message).replaceAll('\n','<br>'):math(reply.message)
+    const content=reply.plain?readableMath(reply.message):math(reply.message)
     const comparison=reference?'<h3>'+t('ruleReference')+'</h3><p>'+math(reference.statement)+'</p>'+
       outline(reference.nodes)+'<h3>'+t('aiDraft')+'</h3>':''
-    modal(t(heading),comparison+'<div class="pl-copy">'+content+'</div>'+muted(t('aiCaution'))+
+    modal(t(heading),comparison+'<div class="pl-copy">'+content+'</div>'+
+      (reply.verdict==='counterexample'?muted(t('aiCounterOnly')):'')+muted(t('aiCaution'))+
       btn('revise','revise','','wide'),'copy',async()=>{
         await copy(reply.message)
         return false
@@ -215,7 +256,9 @@
         request.interpretation=tr(statement)
         request.brief=true
       }
-      const reply=await ProofAI.submit(action,request,job.signal)
+      const reply=action==='prove'?await ProofAI.prove(request,job.signal,()=>{
+        if(dialog.open&&!job.signal.aborted)$('dialog-title').textContent=t('partRetry')
+      }):await ProofAI.submit(action,request,job.signal)
       if(job.signal.aborted||!dialog.open)return
       if(reply.verdict==='unresolved')return localProof(data.problem,data.given,'',reply)
       if(reply.verdict==='explanation')return verdict(reply,statement&&interpretedClaim(data.problem,data.given))
@@ -223,7 +266,6 @@
       success(reply)
     } catch(e) {
       if(job.signal.aborted||!dialog.open)return
-      // One submission per click. Recovery never sends another paid request.
       if(action==='prove')return localProof(data.problem,data.given,e.message)
       const reason=['aiQuota','aiBusy','aiInput'].includes(e.message)?e.message:'aiUpstream'
       modal(t('aiFailed'),'<p>'+esc(t(reason))+'</p>'+btn('close','close','','wide'))
@@ -281,6 +323,7 @@
       return open()
     }
     if(result.counterexample) {
+      if(result.correction)return showRepair(result,[assumptions,value].filter(Boolean).join('\n'))
       modal(t('unresolved'),`<p>${t('counter')}</p><div class="pl-equation">${symbol(result.counterexample)}</div>`+
         (result.explanation?'<p>'+math(result.explanation)+'</p>':'')+(quota?muted(t('aiQuota')):''))
       return
@@ -305,9 +348,24 @@
     if(mode==='tree'){
       if(aiState===null)return
       const assumptions=given.trim()
+      // Two complete, independently worked repairs are available instantly.
+      // A different hypothesis or a method restriction must go to the tutor.
+      if(!assumptions&&!ProofSolver.restricted(prefs)){
+        const known=window.proveManifold?.(value)||window.proveIntegral?.(value)
+        if(known?.review)return showRepair(known.review,value)
+        if(known?.counterexample&&known.correction)return showRepair(known,value)
+      }
       if(!online())return localProof(value,assumptions)
       const statement=interpretedClaim(value,assumptions)?.statement
       const data={problem:value,given:assumptions,preferences:parameters(prefs)}
+      const parts=window.ProofSections?.split(value)
+      if(parts?.length>1&&window.ProofPartView){
+        const job=aiJob=new AbortController()
+        try {
+          return ProofPartView.open({...data,language:lang},parts,job.signal,
+            {dialog,modal,t,esc,math,readableMath,copy,outline,muted,error})
+        }catch(e){stopAI();throw e}
+      }
       return askAI('prove',data,result=>{
         dialog.close()
         if(statement)result.statement=statement
@@ -477,6 +535,13 @@
   }
 
   function readWhole() {
+    if(current.request&&!ProofSolver.restricted(current.prefs||{})){
+      const original=window.proveManifold(current.request)
+      const review=original?.review||(original?.correction?original:null)
+      if(review&&Array.isArray(current.problem)&&
+        [original.statement,review.correction.statement].some(a=>a?.every((s,i)=>s===current.problem[i])))
+        return showRepair(review,current.request,true)
+    }
     const problem='<p>'+math(current.problem)+'</p>'
     const reference=current.source==='ai'&&current.request&&
       interpretedClaim(current.request,'',current.prefs)

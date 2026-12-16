@@ -17,7 +17,7 @@
       .replace(/聯通|連通|联通/g,'连通').replace(/拓撲/g,'拓扑').replace(/拓扑流行/g,'拓扑流形')
       .replace(/[‐‑–−]/g,'-').replace(/\\(?:operatorname|mathrm|text)\{(homeo|autohomeo)\}/g,'$1')
       .replace(/\\exists(?![a-z])/g,'∃')
-      .replace(/同胚映射/g,'同胚').replace(/[:：](?!m→)/g,'')
+      .replace(/自动胚/g,'自同胚').replace(/同胚映射/g,'同胚').replace(/[:：](?!m→)/g,'')
       .replace(/^(?:the)?homogeneityof(.+)$/,'$1ishomogeneous')
 
     const without=/(?:且|并且)?(?:没有|不带|无)边界的?|境界(?:の|が)ない|without(?:a)?boundary|boundary-?less|∂m=∅/
@@ -32,10 +32,11 @@
     s=s.replace(hypothesis,'').replace(/^(?:那么|则|then)?(?:在?m)?(?:上|中)?/,'')
     if(/^(?:的?(?:齐性|齐次性|同质性)|(?:都?是|为|具有)(?:一个)?(?:齐性|齐次|同质)(?:的|空间|流形|性)?|(?:is|are)homogeneous|の等質性|は等質(?:空間)?である)$/.test(s))return boundary
 
+    if(/^(?:任意|任何)两(?:个)?点(?:之间|间)(?:都|一定)?存在(?:一个)?(?:转移)?自同胚(?:就是转移自同胚)?$/.test(s))return boundary
     // Require a point-moving homeomorphism, with no extra conditions.
     // The variables may be renamed, but must agree throughout the question.
     s=s.replace(/^(?:和|及|与|且|的|の|and)?(?:对于?|给定|取|任取|for|let)?(?:任意の|任意的?|任何|任|每|随意|any|all|every|∀)?(?:两点|二点|2点|两个点|twopoints|points|pairsofpoints|pairofpoints)?/,'')
-    const pair=/^(p[和与及]?q|x[和与及]?y|pandq|xandy|pとq|xとy)(?:∈m|inm|[是为]m(?:上|中)的?任意两点)?(?:之间|に対し(?:て)?|について|を取る)?/.exec(s)
+    const pair=/^(p[和与及]?q|x[和与及]?y|pandq|xandy|pとq|xとy)(?:∈m|inm|[是为]m(?:上|中)的?任意两点)?(?:之间|间|に対し(?:て)?|について|を取る)?/.exec(s)
     if(pair)s=s.slice(pair[0].length)
     // Normalize the existence phrase only after both the hypothesis and the
     // optional point pair. Negations and uniqueness claims must not match.
@@ -57,13 +58,15 @@
   window.proveManifold=function(problem) {
     const boundary=readClaim(problem)
     if(!boundary)return null
-    if(boundary==='allowed')return {
+    const review=boundary==='none'?null:{
+      conditional:boundary==='implicit',
       counterexample:'M=[0,1],\\qquad p=0,\\quad q=\\tfrac12',
       explanation:tri('闭区间是连通的带边界一维流形。去掉 $0$ 后，$(0,1]$ 连通。去掉 $1/2$ 后，剩下两个不相交的非空开集 $[0,1/2)$ 和 $(1/2,1]$。若有这样的同胚，限制到去点后的空间仍是同胚，这与连通性不同矛盾。|The closed interval is a connected one-dimensional manifold with boundary. Deleting $0$ leaves the connected interval $(0,1]$. Deleting $1/2$ leaves two disjoint nonempty open pieces, $[0,1/2)$ and $(1/2,1]$. A homeomorphism taking $0$ to $1/2$ would restrict to a homeomorphism between these complements, contradicting preservation of connectedness.|閉区間は境界をもつ連結な一次元多様体である。$0$ を除いた $(0,1]$ は連結だが、$1/2$ を除くと二つの空でない開集合 $[0,1/2)$ と $(1/2,1]$ に分かれる。$0$ を $1/2$ に移す同相写像があれば、制限により両者の補集合は同相になり、連結性の違いに矛盾する。')
     }
     const subject=tri('拓扑学|Topology|位相幾何学')
     const title=tri('连通流形的齐性|Homogeneity of connected manifolds|連結多様体の等質性')
     const statement=tri('设 $M$ 是连通的无边界拓扑流形。对任意两点 $p,q\\in M$，证明存在自同胚 $f:M\\to M$ 使得 $f(p)=q$。|Let $M$ be a connected topological manifold without boundary. For any $p,q\\in M$, prove that there is a self-homeomorphism $f:M\\to M$ with $f(p)=q$.|境界のない連結な位相多様体 $M$ の任意の二点 $p,q$ に対し、$f(p)=q$ を満たす自己同相写像 $f:M\\to M$ が存在することを示せ。')
+    const corrected=statement.slice()
     if(boundary==='implicit') {
       const note=tri('（题目未注明边界，这里按无边界流形理解。）| Here “manifold” follows the convention of having no boundary.|（境界の指定がないので、多様体は境界をもたないものとする。）')
       statement.forEach((s,i)=>statement[i]=s+note[i])
@@ -108,6 +111,16 @@
       '\\begin{gathered}O(p)=M\\\\ \\exists f\\in\\operatorname{Homeo}(M),\\quad f(p)=q\\end{gathered}',
       '轨道 $O(p)$ 含有 $p$，且它和补集都是开集。由 $M$ 连通，补集只能为空。于是 $q\\in O(p)$，所求同胚存在。|The orbit $O(p)$ contains $p$, and both it and its complement are open. Connectedness of $M$ forces the complement to be empty. Thus $q\\in O(p)$, giving the required homeomorphism.|$O(p)$ は $p$ を含み、それ自身も補集合も開集合である。$M$ は連結だから補集合は空である。従って $q\\in O(p)$ となり、求める同相写像が存在する。',
       '这就把坐标球内的局部构造推广到了任意两点。|The local construction inside a coordinate ball thus suffices for any two points.|こうして座標球内の局所的な構成から任意の二点についての主張が従う。')
-    return {title,subject,statement,nodes}
+    const result={title,subject,statement,nodes}
+    if(review){
+      review.correction={
+        statement:corrected,
+        change:tri('明确要求流形没有边界，保留连通性和任意两点的结论。这样每一点附近都能取完整的欧氏坐标球。|Require the connected manifold to have no boundary. Keep the conclusion for arbitrary points. Every point now has a full Euclidean coordinate ball around it.|連結性と任意の二点に関する結論を保ち、境界がないことを明記する。これで各点の周りにユークリッド空間の座標球を取れる。'),
+        nodes,title,subject
+      }
+      if(boundary==='allowed')return review
+      result.review=review
+    }
+    return result
   }
 })()

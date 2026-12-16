@@ -5,6 +5,45 @@
   --shadow:0 5px 25px #17346109,0 1px 3px #17346108;
   --content-width:1240px;
 }
+/* The menu and toolbar stay in view while an answer is being read. */
+dialog.pl:has(.pl-part-view) {width:min(930px,96vw);max-height:94dvh}
+.pl-part-view {display:flex;flex-direction:column;gap:12px;min-width:0}
+.pl-part-meta,.pl-part-foot {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pl-part-meta {color:var(--inkblue);font-weight:500;font-variant-numeric:tabular-nums;min-height:37px}
+.pl-part-grid {display:grid;grid-template-columns:155px minmax(0,1fr);height:clamp(235px,calc(91dvh - 235px),730px);border-block:1px solid var(--line)}
+.pl-part-grid nav {display:flex;flex-direction:column;align-items:stretch;gap:4px;overflow:auto;padding:14px 12px 14px 0;border-right:1px solid var(--line)}
+.pl-part-grid button[data-part] {display:flex;gap:12px;align-items:center;justify-content:space-between;text-align:left;min-height:41px;flex:none;border-radius:7px;padding:0 13px;font-weight:500;white-space:nowrap}
+.pl-part-grid button[data-part]:hover {background:var(--desk)}
+.pl-part-grid button[aria-pressed=true] {color:var(--inkblue);background:var(--wash)}
+.pl-part-grid button[data-part]:focus-visible {outline-offset:-2px}
+.pl-part-grid button i {width:7px;height:7px;background:var(--line);border-radius:50%}
+.pl-part-grid [data-state=done] i {background:#269373}
+.pl-part-grid [data-state=active] i {background:var(--blue);box-shadow:0 0 0 3px var(--wash)}
+.pl-part-grid [data-state=failed] i {background:var(--danger)}
+.pl-part-reader {overflow:auto;overscroll-behavior:contain;line-height:1.85;font-size:16px;padding:16px 14px 20px 24px;scrollbar-gutter:stable}
+.pl-part-reader details {font-size:14px;color:var(--dim)}
+.pl-part-reader details p,.pl-part-prompt {white-space:pre-wrap}
+.pl-part-reader summary {cursor:pointer;color:var(--inkblue);width:fit-content}
+.pl-part-reader section {margin:16px 0 20px}
+.pl-part-reader section+section {border-top:1px solid var(--line);padding-top:16px}
+.pl-part-reader h3 {color:var(--inkblue);font-size:17px}
+.pl-part-prompt {font-size:14px;color:var(--dim);margin:4px 0 12px}
+.pl-part-reader h4 {font-size:15px;margin-top:14px}
+.pl-part-note {background:var(--wash);font-size:14px;padding:10px 14px;border-radius:8px;margin-top:12px}
+.pl-part-state {font-size:14px;color:var(--dim);display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.pl-part-state progress {width:85px;accent-color:var(--blue)}
+.pl-part-error {color:var(--danger);font-size:14px;margin-bottom:8px}
+.pl-part-answer .katex-display,.pl-part-answer p,.pl-repair p {max-width:100%;overflow-x:auto}
+.pl-part-answer .katex-display {margin:.7em 0}
+@media(max-width:700px){
+  .pl-part-grid {grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+  .pl-part-grid nav {flex-direction:row;gap:2px;padding:7px 0;border:0;border-bottom:1px solid var(--line)}
+  .pl-part-grid button[data-part] {min-height:36px;gap:6px;font-size:13px;padding:0 8px}
+  .pl-part-reader {padding:12px 4px;font-size:15px;scrollbar-gutter:auto}
+  .pl-part-meta {font-size:13px}
+  .pl-part-foot {flex-wrap:wrap}
+  .pl-part-view {gap:7px}
+}
 html[data-theme=dark] {
   --paper:#111b2c; --desk:#0b1220; --ink:#e4ebf6; --dim:#a1b1c9; --line:#2b3a52;
   --blue:#92b6ff; --inkblue:#c1d6ff; --wash:#1b3051; --danger:#f19887;
@@ -127,6 +166,16 @@ dialog.pl::backdrop {background:#081b3d5e;backdrop-filter:blur(3px)}
 .pl-field {gap:5px;font-weight:500;font-size:13px}
 .pl-field :is(textarea,input,select) {font-weight:400;font-size:14px}
 .pl-body {margin-top:16px}
+dialog.pl:has(.pl-repair) {width:min(670px,95vw)}
+.pl-repair {font-size:1rem;line-height:1.8;overflow-wrap:anywhere}
+.pl-repair section {padding:14px 0;border-bottom:1px solid var(--line)}
+.pl-repair section:first-child {padding-top:0}
+.pl-repair h3 {margin-bottom:6px;color:var(--inkblue)}
+.pl-repair section:first-child p {font-size:.92rem;color:var(--dim)}
+.pl-repair .pl-scope {padding:12px 14px;background:var(--wash);border-radius:8px;margin-top:12px}
+.pl-repair .pl-equation {overflow-x:auto}
+.pl-repair .katex-display {margin:8px 0;overflow:auto hidden}
+.pl-repair .pl-list li:first-child {border-top:none}
 .pl-pair {display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pl fieldset {max-height:155px;border:1px solid var(--line);border-radius:7px;padding:9px 12px;overflow:auto;min-width:0}
 .pl fieldset label {display:block;padding:3px;overflow-wrap:anywhere}

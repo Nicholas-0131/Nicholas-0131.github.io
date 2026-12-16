@@ -103,10 +103,28 @@
       title:prose(step.title, 200), text, latex, detail:prose(step.detail, 4000, true)
     })
   }
+  function statementResult(answer,verdict) {
+    const message=field(answer.message,16000)
+    const reply={verdict,message}
+    if(verdict==='counterexample'&&answer.correction){
+      try {
+        const {statement,change,proof}=answer.correction
+        reply.correction={statement:field(statement,4000),change:field(change,4000),proof:field(proof,16000)}
+      } catch { /* An incomplete repair cannot be presented as a proof. */ }
+    }
+    try {
+      prose(message,16000)
+      for (const value of Object.values(reply.correction||{}))prose(value,16000)
+    } catch { reply.plain=true }
+    return reply
+  }
   function parse(answer) {
     const verdict = field(answer?.verdict, 24).toLowerCase()
-    if (verdict === 'unresolved' || verdict === 'counterexample')
-      return {verdict, message:prose(answer.message, 4000)}
+    if (verdict === 'unresolved' || verdict === 'counterexample'){
+      const result=statementResult(answer,verdict)
+      check(!result.plain,'unsafe')
+      return result
+    }
     check(verdict === 'proof' && Array.isArray(answer.steps) && answer.steps.length >= 2 && answer.steps.length <= limit)
     const title = prose(answer.title, 300)
     const subject = prose(answer.subject, 120, true)
@@ -132,12 +150,17 @@
       }).join('\n\n')
     } else {
       check(['explanation','unresolved','counterexample'].includes(verdict))
-      message=field(answer.message,16000)
+      return statementResult(answer,verdict)
     }
     check(message.length<=64000)
     let plain=false
     try { prose(message,64000) } catch { plain=true }
     return {verdict:verdict==='proof'?'explanation':verdict,message,plain}
   }
-  window.ProofAIResult = {parse,forReading}
+  // In reading-only views, one bad formula should not hide the other ones.
+  // Never route these fragments to an export or a proof graph.
+  function readableFormula(raw){
+    try{return formula(C.mathSource(raw))}catch{return null}
+  }
+  window.ProofAIResult = {parse,forReading,readableFormula}
 })()

@@ -20,6 +20,8 @@
 
 从个人主页点击 [证明工坊](https://prooflab.nicholasshu.com/?lang=zh)，在输入框写下命题并点「生成证明」。默认使用 DeepSeek Flash，访客无需登录、安装软件或选择模型。可点「阅读完整证明」查看全文，也可以点某一步查看理由和追问。打开内置示例和查看已保存项目不消耗额度。练习时请求 AI 提示会计入额度。
 
+- 多问题默认展示完整解答，支持在目录中切换小问、暂停和复制。支持两层连续编号，最多 12 个小问。每问分别发送完整题干、当前小问和能放入上下文的前文解答。查看或切换已生成的答案不消耗请求。在此页面中再次提交相同题目和设置，会保留上一份分问解答中已完成的部分，刷新页面后不再保留。
+- 假命题会尽量给出原命题的反例、一种修正方法和相应证明。若只有反例可用，会明确说明。对于已核对的流形边界和变上限积分题，页面可直接显示内置结果。遇到网络中断、超时或回答不完整，生成时会自动精简重试至多一次。每问和每次实际重试均占用在线额度。限额用完时停止发送。
 - 生成时会向 DeepSeek 发送原始命题、条件、偏好和界面语言。识别出的常用数学写法会作为可选释义单独发送。没有匹配内置题型的命题也会发给模型。追问还会发送相关证明步骤和问题。请避免输入个人信息。生成证明图前会检查依赖结构及公式。若模型给出文字解答，或步骤无法组成合格的图，页面会保留可读回答，供阅读和复制。AI 草稿仍需核对数学推理。
 - 证明和追问共享全站每天 100 次在线请求的额度，北京时间零点重置。每个地址每分钟最多 6 次。发往模型的请求即使取消或失败也预留一次。后台只为限流记录请求时间和当日地址摘要。证明库按浏览器和域名保存。如果之前使用[个人主页旧地址](https://nicholasshu.com/prooflab.html?lang=zh)或[原托管地址](https://nicholas-prooflab.youngflute8193.chatgpt.site/?lang=zh)，可以在那里导出 JSON，再在新域名导入。
 - 如果在线服务暂不可用，程序会自动尝试内置推导，保留原题且不会自动重复扣费。选择「更多例题」可查看三语示例。内置推导只覆盖部分命题和写法。
@@ -38,7 +40,9 @@
 
 发布时一起保留 `prooflab.html`、`prooflab/` 下的 JS、CSS 和 `solutions/`、共享 `style.css`、`script.js` 以及 `universe/vendor/` 的 KaTeX 资源、字体与许可证。原有 HTML 页眉也需一并更新。样例题设在 `prooflab/examples.js`，各题参考证明在 `prooflab/solutions/`。每个节点的 `from` 数组列出共同所需的前提 ID，边始终从前提指向推论。不同证法可通过复制项目分别保存。
 
-运行 `node --test prooflab/server/deepseek-test.mjs` 和 `node prooflab/ai-result-test.cjs` 检查接口与回复解析。测试使用模拟数据。运行 `node prooflab/validate.mjs` 检查数学数据、三语、自动推导、图和导出。可选的 `node prooflab/browser-test.cjs` 端到端测试需要 Playwright 和 Chromium。可通过 `CHROME` 指定浏览器路径，设置 `PROOFLAB_URL` 为本机的完整页面地址可同时测试 HTTP 访问。浏览器测试会拦截外部请求并检查本地文件和网站访问两种方式。
+如需将网页和解题接口一起迁移至独立服务器，可使用[独立部署说明](prooflab/server/standalone/README.md)。生成的部署包不含密钥和运行数据。正式切换前须协调新旧服务的每日计数。
+
+运行 `node --test prooflab/server/deepseek-test.mjs` 和 `node prooflab/ai-result-test.cjs` 检查接口与回复解析。测试使用模拟数据。运行 `node prooflab/sections-test.cjs` 和 `node prooflab/integral-test.cjs` 检查小问拆分与积分反例。运行 `node prooflab/validate.mjs` 检查数学数据、三语、自动推导、图和导出。可选的 `node prooflab/browser-test.cjs` 端到端测试需要 Playwright 和 Chromium。可通过 `CHROME` 指定浏览器路径，设置 `PROOFLAB_URL` 为本机的完整页面地址可同时测试 HTTP 访问。浏览器测试会拦截外部请求并检查本地文件和网站访问两种方式。
 
 ## 公开数学工作台
 

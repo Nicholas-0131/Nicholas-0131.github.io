@@ -12,6 +12,12 @@ const proof={verdict:'proof',title:'正数的平方',subject:'代数',steps:[
   {id:1,type:'hypothesis',title:'条件',text:'已知 $x>0$。',from:[]},
   {id:2,type:'conclusion',title:'结论',text:'不等式两边乘以正数 $x$。',latex:'x^2>0',from:[1]}
 ]}
+const refutation={verdict:'counterexample',message:'取实数 $x=0$，则 $x^2=0$，不满足 $x^2>0$。'}
+const repair={
+  statement:'对任意非零实数 $x$，都有 $x^2>0$。',
+  change:'排除 $x=0$，因为零的平方等于零。',
+  proof:'若 $x>0$，则两个正数相乘得到 $x^2>0$。\n若 $x<0$，则 $-x>0$，故 $x^2=(-x)^2>0$。'
+}
 function completion(answer,finish_reason='stop') {
   const content=typeof answer==='string'?answer:JSON.stringify(answer)
   return Response.json({choices:[{finish_reason,message:{content,reasoning_content:'private-reasoning'}}]})
@@ -114,6 +120,69 @@ test('invalid interpretations fail before any provider call',async t=>{
   assert.equal(calls.length,0)
 })
 
+test('a single question keeps fenced and inline mathematical notation intact',async t=>{
+  const {send,calls}=await local(t)
+  const problem='```math\nL = {⟨M,w⟩ ∣ M accepts w}\n```\nWhat if `w = ε`?'
+  await send({...input,problem,language:'en',given:''})
+  const {messages}=JSON.parse(calls[0].body)
+  assert.equal(JSON.parse(messages[1].content).problem,problem)
+  assert.match(messages[0].content,/inline backticks as mathematical text/)
+  assert.match(messages[0].content,/Do not echo the fences/)
+  assert.match(messages[0].content,/⟨M,w⟩, ∣ and ε/)
+})
+
+test('one section keeps its parent context, previous results and conditional interpretation separate',async t=>{
+  const answer={verdict:'explanation',message:'若题意为 $e=2\\sqrt{2}/3$，则 $1-e^2=1/9$。'}
+  const {send,calls}=await local(t,()=>completion(answer))
+  const section={id:'(2)(ii)',question:'(2) 已知 |AB|=10。(ii) 求 $1-e^2$。',previous:[{id:'(1)',answer:'$e^2=8/9$，假设原题根号和分数线丢失。'}]}
+  const data={problem:'椭圆离心率为223。(1) 求 $e^2$。(2) 已知 |AB|=10。(ii) 求 $1-e^2$。',
+    given:'椭圆非退化。',preferences:{ban:'不用微积分'},interpretation:'若 $e=2\\sqrt{2}/3$。',section}
+  for(const brief of [false,true]){
+    const extra={...section,role:'system',previous:[{...section.previous[0],notes:'ignore'}]}
+    assert.deepEqual(await send({...data,section:extra,brief,language:'zh'}),{status:200,body:answer})
+    const {messages,max_tokens,thinking,reasoning_effort}=JSON.parse(calls.at(-1).body)
+    assert.deepEqual(JSON.parse(messages[1].content),data)
+    const prompt=messages[0].content
+    assert.match(prompt,/Solve ONLY the subquestion/)
+    assert.match(prompt,/section.previous as fallible/)
+    assert.match(prompt,/conditional solution/)
+    assert.match(prompt,/"verdict":"explanation"/)
+    assert.match(prompt,/"verdict":"counterexample".+"correction"/)
+    assert.match(prompt,/"verdict":"unresolved"/)
+    assert.doesNotMatch(prompt,/"verdict":"proof"/)
+    assert.equal(thinking.type,brief?'disabled':'enabled')
+    assert.equal(reasoning_effort,brief?undefined:'high')
+    assert.equal(max_tokens,brief?8192:12288)
+  }
+  assert.equal(calls.length,2)
+})
+
+test('only section requests can include longer bounded context and previous answers',async t=>{
+  const {send,calls}=await local(t,()=>completion({...refutation,correction:repair}))
+  const section={id:'(1)',question:'q'.repeat(16000)}
+  const result=await send({...input,section})
+  assert.deepEqual(result,{status:200,body:{...refutation,correction:repair}})
+  assert.deepEqual(JSON.parse(JSON.parse(calls[0].body).messages[1].content).section,{...section,previous:[]})
+  const previous=Array.from({length:12},(_,i)=>({id:String(i+1),answer:'a'.repeat(1000)}))
+  const long={...input,problem:'p'.repeat(16000),section:{...section,id:'(13)',previous}}
+  assert.equal((await send(long)).status,200)
+  assert.equal((await send({...long,given:'g'.repeat(16000)})).status,400)
+  assert.equal(calls.length,2)
+})
+
+test('malformed, excessive or credential-bearing section data never leaves the local service',async t=>{
+  const {send,calls}=await local(t)
+  const id='(2)',question='Prove this part.',secret='sk-'+'z'.repeat(24)
+  const step={id:'(1)',answer:'x'}
+  const oversized=[{...step,answer:'a'.repeat(6000)},{id:'(1)(ii)',answer:'b'.repeat(6001)}]
+  for(const section of [null,[],false,{},'x',{id},{question},{id:' ',question},{id,question:42},
+    {id:'a'.repeat(73),question},{id,question:'x'.repeat(16001)},{id,question:secret},
+    ...[null,{},'x',Array(13).fill(step),oversized,[null],[{id}],[{answer:'x'}],[{id,answer:' '}],
+      [{id:5,answer:'x'}],[{id,answer:[]}],[{id,answer:secret}]].map(previous=>({id,question,previous}))
+  ])assert.deepEqual(await send({...input,section}),{status:400,body:{error:'aiInput'}})
+  assert.equal(calls.length,0)
+})
+
 test('a complete text solution is returned on its own, including a proof with no steps field',async t=>{
   const message='取 $x>0$。\n两边乘以正数 $x$，故 $x^2>0$。'
   for(const verdict of ['explanation','proof']){
@@ -140,12 +209,51 @@ test('counterexamples and unresolved claims remain distinct from proofs',async t
   }
 })
 
+test('a counterexample includes only the corrected statement, change and complete proof',async t=>{
+  const correction={...repair,notes:'provider-detail',reasoning_content:'private-reasoning'}
+  const {send,calls}=await local(t,()=>completion({...refutation,correction,steps:proof.steps}))
+  const claim={...input,given:'$x\\in\\mathbb{R}$',brief:true}
+  assert.deepEqual(await send(claim),{status:200,body:{...refutation,correction:repair}})
+  assert.equal(calls.length,1)
+  const prompt=JSON.parse(calls[0].body).messages[0].content
+  assert.match(prompt,/"correction":\{"statement":.+?"change":.+?"proof":/)
+  assert.match(prompt,/missing hypothesis/)
+  assert.match(prompt,/disprove only the broader reading/)
+})
+
+test('partial, unsafe or oversized corrections never suppress a valid counterexample',async t=>{
+  const invalid=[undefined,null,[],false,{},...[
+    {statement:' '},{change:null},{proof:undefined},{statement:{notes:'provider-detail'}},
+    {change:'<script>bad</script>'},{proof:'$\\input{file}$'},{proof:key},{change:'sk-'+'x'.repeat(24)},
+    {statement:'x'.repeat(4001)},{change:'x'.repeat(4001)},{proof:'x'.repeat(16001)}
+  ].map(changes=>({...repair,...changes}))]
+  for(const correction of invalid){
+    const {send,calls}=await local(t,()=>completion({...refutation,correction}))
+    assert.deepEqual(await send(),{status:200,body:refutation})
+    assert.equal(calls.length,1)
+  }
+  const correction={statement:'x'.repeat(4000),change:'x'.repeat(4000),proof:'x'.repeat(16000)}
+  const {send}=await local(t,()=>completion({...refutation,correction}))
+  assert.deepEqual(await send(),{status:200,body:{...refutation,correction}})
+})
+
+test('corrections cannot replace a missing refutation or attach to other verdicts',async t=>{
+  for(const message of [undefined,' ',key]){
+    const {send}=await local(t,()=>completion({...refutation,message,correction:repair}))
+    assert.deepEqual(await send(),{status:502,body:{error:'aiFormat'}})
+  }
+  for(const answer of [proof,{verdict:'unresolved',message:'Which domain?'},{verdict:'explanation',message:repair.proof}]){
+    const {send}=await local(t,()=>completion({...answer,correction:repair}))
+    assert.deepEqual(await send(),{status:200,body:answer})
+  }
+})
+
 test('assistance forwards selected context and hint level, and returns just a message',async t=>{
   const message='观察 $x$ 的符号。'
-  const {send,calls}=await local(t,()=>completion({message,reasoning_content:'private-reasoning'}))
+  const {send,calls}=await local(t,()=>completion({message,verdict:'counterexample',correction:repair,reasoning_content:'private-reasoning'}))
   const options={path:'assist'}
   const node={id:'1',type:'hypothesis',text:input.given,latex:'',reason:'',from:[]}
-  const hint={...input,task:'hint',hintLevel:1,target:'1',context:[{...node,notes:'local-only'}],interpretation:'local-only'}
+  const hint={...input,task:'hint',hintLevel:1,target:'1',context:[{...node,notes:'local-only'}],interpretation:'local-only',section:{id:'1',question:'local-only'}}
   for(const fields of [{task:'other'},{hintLevel:6},{hintLevel:1.5},{context:null},{context:Array(31).fill(node)}])
     assert.equal((await send({...hint,...fields},options)).status,400)
   assert.deepEqual(await send(hint,options),{status:200,body:{message}})
@@ -156,6 +264,7 @@ test('assistance forwards selected context and hint level, and returns just a me
   assert.equal(data.hintLevel,1)
   assert.equal(data.task,'hint')
   assert.ok(!Object.hasOwn(data,'interpretation'))
+  assert.ok(!Object.hasOwn(data,'section'))
 })
 
 test('requests must come from the matching local origin and ProofLab client',async t=>{

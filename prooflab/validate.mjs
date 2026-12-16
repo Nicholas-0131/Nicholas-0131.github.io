@@ -147,9 +147,11 @@ console.log('ProofLab checks passed for graph operations, imports, exports, ' +
 
 // An input statement by itself must produce a proof, never a disconnected goal.
 globalThis.window.katex=katex
-for(const name of ['rules-classic','rules-algebra','rules-analysis','rules-quadratic','rules-group','rules-matrix','rules-identity','rules-logic','rules-sets','derham-input','rules-derham','rules-manifold','solver'])require('./'+name+'.js')
+for(const name of ['rules-classic','rules-algebra','rules-analysis','rules-quadratic','rules-group','rules-matrix','rules-identity','rules-logic','rules-sets','derham-input','rules-derham','rules-manifold','rules-integral','solver'])require('./'+name+'.js')
 const solver=window.ProofSolver
 for(const problem of [
+  '设M是连通的拓扑流形，证明任意两点p,q之间存在自动胚f使f(p)=q',
+  '连通的拓扑流形任何两个点之间一定存在自动胚，就是转移自动胚',
   ...solver.samples.flatMap(([,inputs])=>inputs),
   '设M是一个联通拓扑流行，证明任何两点p，q之间一定存在autohomeo满足f(p)=q',
   '设 M 为连通的拓扑流形，对任两点 p 与 q，都存在 auto-homeomorphism f 使 f(p)=q。',
@@ -197,6 +199,10 @@ for(const [part,replacement] of [
   ['f(p)=q','f(q)=q'],['f(p)=q','f(p)=q且f(q)=p']
 ])assert.equal(solver.local(mixedClaim.replace(part,replacement)),null,replacement)
 const boundary=solver.local('对于连通带边界拓扑流形M和任何两点p,q证明存在同胚使得f(p)=q')
+assert(understood.review.conditional)
+assert.equal(boundary.conditional,false)
+assert(boundary.correction.nodes.length>2)
+assert(!solver.local(mixedClaim.replace('拓扑流行','无边界拓扑流形')).review)
 assert(boundary.counterexample.includes('[0,1]'))
 checkText(boundary.explanation,'manifold with boundary')
 render(boundary.counterexample)

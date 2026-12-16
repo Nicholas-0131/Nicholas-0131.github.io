@@ -42,6 +42,8 @@ async function check(browser, url) {
   const manifold='设M是一个联通拓扑流行，证明任何两点p，q之间一定存在autohomeo满足f(p)=q'
   await find('#pl-input').fill(manifold)
   await click('start')
+  assert.match(await find('dialog').innerText(),/允许边界时的反例[\s\S]*闭区间[\s\S]*修正后的证明/)
+  await click('viewRepair')
   await find('.pfc-node').waitFor()
   assert.match(await find('#pl-left').innerText(),/无边界|无边|不带边界/)
   await click('whole')
@@ -52,6 +54,11 @@ async function check(browser, url) {
   await find('#pl-input').fill('对于连通带边界拓扑流形M和任何两点p,q证明存在同胚使得f(p)=q')
   await click('start')
   assert.match(await find('dialog').innerText(),/闭区间/)
+  await click('close')
+  await find('#pl-input').fill('如果 f 在从0到1上的导函数连续的，它在0到1上积分是0，那么证明存在一个0到1之间的数，使得0到C的积分也是0。')
+  await click('start')
+  assert.match(await find('dialog').innerText(),/原命题的反例[\s\S]*怎样修正[\s\S]*修正后的证明[\s\S]*介值定理/)
+  assert.equal(await page.locator('dialog .katex-error').count(),0)
   await click('close')
   const deRham='H^0\\_{dR}(Z)无穷维'
   await find('#pl-input').fill(deRham)

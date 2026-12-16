@@ -46,5 +46,17 @@
       catch {return window.ProofAIResult.forReading(body)}
     }catch{throw Error('aiGraph')}
   }
-  window.ProofAI={status,submit}
+  // A second, shorter attempt is reserved for transient or incomplete replies.
+  // Never repeat a mathematical verdict, a quota denial or a cancelled request.
+  async function prove(data,signal,onRetry){
+    try {return await submit('prove',data,signal)}
+    catch(err){
+      if(signal.aborted||!['aiNetwork','aiTimeout','aiFormat','aiGraph','aiLength','aiEmpty'].includes(err.message))throw err
+      onRetry?.()
+      await new Promise(resolve=>setTimeout(resolve,850))
+      if(signal.aborted)throw Error('cancel')
+      return submit('prove',{...data,brief:true},signal)
+    }
+  }
+  window.ProofAI={status,submit,prove}
 })()

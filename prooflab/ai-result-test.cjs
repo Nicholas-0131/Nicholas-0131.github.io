@@ -70,6 +70,13 @@ function checkUnsafe() {
   }
 }
 checkUnsafe()
+const repair={verdict:'counterexample',message:'取 $x=0$。',correction:{statement:'$x^2\\ge 0$',change:'允许等号',proof:'平方非负。'}}
+assert.deepEqual(parse(repair),repair)
+for(const proof of [null,'',42,'a'.repeat(16001)])
+  assert.deepEqual(parse({...repair,correction:{...repair.correction,proof}}),{verdict:repair.verdict,message:repair.message})
+const badRepair={...repair,correction:{...repair.correction,proof:'$\\input{file}$'}}
+assert.throws(()=>parse(badRepair))
+assert(forReading(badRepair).plain)
 const readable=forReading({verdict:'proof',steps:[{title:'A',text:'$x$ is real.'},{text:'This conclusion remains readable.',from:['bad']}]})
 assert.equal(readable.verdict,'explanation')
 assert(readable.message.includes('conclusion remains readable.'))

@@ -22,7 +22,7 @@ module.exports=async function checkAI(browser,url){
       await new Promise(resolve=>setTimeout(resolve,400))
       return r.fulfill({json:proof}).catch(()=>{})
     }
-    return r.fulfill(next)
+    return r.fulfill(Array.isArray(next)?next.shift():next)
   })
   const $=selector=>page.locator(selector).first()
   const click=action=>$('[data-act="'+action+'"]:visible').click()
@@ -72,7 +72,7 @@ module.exports=async function checkAI(browser,url){
     await text('#pl-left','本地推导')
     assert.equal(calls.length,3)
     await click('home')
-    for(const [original,term] of [['H^0\\_{dR}(Z)无穷维','整数集'],['对于联通拓扑流行M和任何两点p,q证明存在同胚使得f(p)=q','无边界']]){
+    for(const [original,term] of [['H^0\\_{dR}(Z)无穷维','整数集'],['对于连通无边界拓扑流形M和任何两点p,q证明存在同胚使得f(p)=q','无边界']]){
       const before=calls.length
       await $('#pl-input').fill(original)
       await click('start')
@@ -88,12 +88,11 @@ module.exports=async function checkAI(browser,url){
     await $('#pl-input').fill(originalClaim)
     const countBefore=calls.length
     await click('start')
+    await text('dialog','允许边界时的反例')
+    assert.equal(calls.length,countBefore)
+    assert((await $('dialog').textContent()).includes(originalClaim))
+    await click('viewRepair')
     await text('#pl-left','无边界')
-    assert.equal(calls.length,countBefore+1)
-    assert.equal(calls.at(-1).brief,true)
-    assert.equal(calls.at(-1).problem,originalClaim)
-    assert.match(calls.at(-1).interpretation,/无边界.*自同胚.*f\(p\)=q/)
-    assert((await $('#pl-left').textContent()).includes(originalClaim))
     await click('whole')
     await text('dialog','每条轨道都是开集')
     await click('close')
@@ -114,6 +113,11 @@ module.exports=async function checkAI(browser,url){
     await click('home')
     const question='证明这是一道未被内置规则覆盖的测试题'
     await $('#pl-input').fill(question)
+    next={json:{verdict:'counterexample',message:'这个例子满足假设。',correction:{statement:'修正命题',change:'补上缺少的条件',proof:'这是修正证明。'}}}
+    await click('start')
+    await text('dialog','这是修正证明。')
+    assert.match(await $('dialog').innerText(),/原命题的反例[\s\S]*补上缺少的条件[\s\S]*修正命题/)
+    await click('close')
     for(const response of [
       {verdict:'proof',title:'说明',steps:[
         {title:'前提',text:'取实数 $x$。',type:'hypothesis',id:'a',from:[]},
@@ -150,7 +154,7 @@ module.exports=async function checkAI(browser,url){
     next={status:502,json:{error:'aiFormat'}}
     await click('start')
     await text('#pl-left','本地推导')
-    assert.equal(calls.length,previous+1)
+    assert.equal(calls.length,previous+2)
     await click('home')
     await $('#pl-input').fill(question)
     next='hold'
@@ -162,6 +166,74 @@ module.exports=async function checkAI(browser,url){
     await page.waitForTimeout(550)
     assert.equal(await $('#pl-input').inputValue(),question)
     assert.equal(await page.locator('.pfc-node').count(),0)
+    const halting="设\n```math\nH={⟨M,w⟩∣图灵机 M 在输入 w 上停机}\n```\n\n是停机问题。证明语言\n```math\nL={⟨M⟩∣图灵机 M 在空串 ε 上停机}\n```\n\n是不可判定的。"
+    await $('#pl-input').fill(halting)
+    next=[{status:502,json:{error:'aiEmpty'}},{json:{verdict:'explanation',message:'从停机问题作归约。'}}]
+    const h=calls.length
+    await click('start')
+    await text('dialog','正在重新推导')
+    await text('dialog','从停机问题作归约')
+    assert.equal(calls.length,h+2)
+    assert.equal(calls.at(-1).problem,halting)
+    assert.equal(calls.at(-1).brief,true)
+    await click('close')
+    const ellipse="设椭圆 `C:x2a2+y2b2=1 (a>b>0)` 的离心率为 `223`，下顶点为 `A`，右顶点为 `B`，`∣AB∣=10`。\n\n(1) 求椭圆 `C` 的标准方程；\n\n(2) 已知动点 `P` 不在 `y` 轴上，点 `R` 在射线 `AP` 上，且满足 `∣AR∣⋅∣AP∣=3`。\n\n(i) 设 `P(m,n)`，求点 `R` 的坐标（用 `m,n` 表示）；\n\n(ii) 设 `O` 为坐标原点，`Q` 是椭圆上的动点，直线 `OR` 的斜率为直线 `OP` 的斜率的 3 倍，求 `∣PQ∣` 的最大值。"
+    await $('#pl-input').fill(ellipse)
+    const reply=message=>({json:{verdict:'explanation',message}})
+    next=[reply('第一步确定椭圆。'),{status:502,json:{error:'aiLength'}},reply('第二步计算坐标。'),reply('最后求最大值。 $a^2$ 和 $\\unknowncommand{z}$')]
+    const j=calls.length
+    await click('start')
+    await text('dialog','第一步确定椭圆')
+    await text('dialog','正在重新推导')
+    await text('dialog','最后求最大值')
+    assert.deepEqual(calls.slice(j).map(c=>c.section.id),['(1)','(2)(i)','(2)(i)','(2)(ii)'])
+    assert.equal(calls.at(-1).section.previous.length,2)
+    assert(calls.at(-1).section.question.includes('射线'))
+    assert.equal(calls.at(-1).problem,ellipse)
+    assert(calls.at(-1).interpretation.includes('223'))
+    assert.equal(await page.locator('dialog .katex-error').count(),0)
+    assert.equal(await page.locator('dialog section:last-of-type .pl-part-answer .katex').count(),1)
+    await $('[data-part="1"]').click()
+    assert.equal(await page.locator('dialog section:visible').count(),1)
+    await text('dialog section:visible','第二步计算坐标')
+    await $('[data-part="-1"]').click()
+    assert.equal(await page.locator('dialog section:visible').count(),3)
+    assert.equal(calls.length,j+4)
+    for(const width of [320,375,768,1366]){
+      await page.setViewportSize({width,height:790})
+      assert(await page.evaluate(()=>{const d=document.querySelector('dialog');return d.scrollWidth<=d.clientWidth+1}))
+    }
+    await click('close')
+    await click('start')
+    await text('dialog','最后求最大值')
+    assert.equal(calls.length,j+4)
+    await click('close')
+    const pair='(1) 求平方。\n(2) 求立方。'
+    await $('#pl-input').fill(pair)
+    next=[reply('保留这问。'),{status:502,json:{error:'aiLength'}},{status:502,json:{error:'aiLength'}}]
+    await click('start')
+    await text('dialog','这问的推导超出了长度限制')
+    const retry=calls.length
+    next=reply('已解决立方。')
+    await $('[data-retry]').click()
+    await text('dialog','已解决立方')
+    assert.equal(calls.length,retry+1)
+    await text('dialog','保留这问')
+    await click('close')
+    await $('#pl-input').fill(pair+'再试一次')
+    next='hold'
+    await click('start')
+    await $('.pl-part-view').waitFor()
+    await $('[data-pause]').click()
+    await text('[data-pause]','继续解答')
+    const pausedCount=calls.length
+    await page.waitForTimeout(550)
+    assert.equal(calls.length,pausedCount)
+    next=[reply('继续第一问。'),reply('继续第二问。')]
+    await $('[data-pause]').click()
+    await text('dialog','继续第二问')
+    await click('close')
+    await $('#pl-input').fill(question)
     await page.click('[data-id=guide]')
     await click('start')
     await click('hint')
