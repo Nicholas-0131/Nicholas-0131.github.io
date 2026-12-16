@@ -1141,13 +1141,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 1px soli
 .site-header .lang-select { color:var(--text); border-radius:2px; padding-inline:.4rem; background-color:transparent; border-color:transparent; }
 .site-header .theme-toggle { border-color:transparent; }
 .nav-actions { gap:.4rem; }
+.math-lab-links { display:flex; flex-wrap:wrap; gap:.75rem; }
+.math-lab-links .cv-trigger { margin:0; }
 @media(min-width:961px) {
-  .nav { gap:clamp(.92rem,1.85vw,1.98rem); white-space:nowrap; }
+  .nav { gap:clamp(.76rem,calc(3.5vw - 1.4rem),1.7rem); white-space:nowrap; }
   .nav a { font-size:clamp(.78rem,1vw,.89rem); }
   .header-right { gap:clamp(.8rem,1.6vw,1.75rem); }
   .nav-actions { border-left:1px solid var(--border); padding-left:.7rem; }
 }
+@media(min-width:961px) and (max-width:1080px) {
+  .header-inner { padding-inline:2.2vw; }
+  .brand [data-lang="en"] { letter-spacing:.1em; }
+}
 @media(max-width:960px) {
+  #universe .atlas-cv.atlas-prooflab { display:none; }
   .nav { max-height:calc(100dvh - var(--header-height)); overflow-y:auto; }
   .nav:not(.open) { visibility:hidden; pointer-events:none; }
   .nav.open { visibility:visible; }
