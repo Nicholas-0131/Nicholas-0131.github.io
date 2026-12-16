@@ -275,11 +275,11 @@
   // Only the full-claim recognizers may supply a standard interpretation.
   // Keep the user's words for display and for any offline recovery. Send no
   // reference solution, saved proof or graph to the model.
-  function interpretedClaim(value,assumptions) {
-    if(assumptions||ProofSolver.restricted(prefs)||value.length>800)return
+  function interpretedClaim(value,assumptions,settings=prefs) {
+    if(assumptions||ProofSolver.restricted(settings)||value.length>800)return
     try {
       const claim=window.proveDeRham(value)||window.proveManifold(value)
-      if(claim?.statement?.length===3&&claim.nodes?.length)return claim.statement
+      if(claim?.statement?.length===3&&claim.nodes?.length)return claim
     } catch {}
   }
   function start() {
@@ -290,7 +290,7 @@
       if(aiState===null)return
       const assumptions=given.trim()
       if(!online())return localProof(value,assumptions)
-      const statement=interpretedClaim(value,assumptions)
+      const statement=interpretedClaim(value,assumptions)?.statement
       const data={problem:value,given:assumptions,preferences:parameters(prefs)}
       return askAI('prove',data,result=>{
         dialog.close()
@@ -458,6 +458,21 @@
     return `<ol class="pl-list">${C.order(items).map(n=>`<li><strong>${math(n.title)}</strong><p>${math(n.text)}</p>
       ${n.latex&&!tr(n.text).includes(n.latex)?`<div class="pl-equation">${symbol(n.latex)}</div>`:''}
       ${n.detail?muted(math(n.detail)):''}</li>`).join('')}</ol>`
+  }
+
+  function readWhole() {
+    const problem='<p>'+math(current.problem)+'</p>'
+    const reference=current.source==='deepseek'&&current.request&&
+      interpretedClaim(current.request,'',current.prefs)
+    // Only pair exact, unchanged statements. This second derivation is
+    // produced locally and is not a claim that the AI proof was verified.
+    const matches=reference&&Array.isArray(current.problem)&&
+      reference.statement.every((s,i)=>s===current.problem[i])
+    const content=matches
+      ?problem+'<h3>'+t('ruleReference')+'</h3>'+outline(reference.nodes)+
+        '<h3>'+t('aiDraft')+'</h3>'+caution()+outline(nodes())
+      :caution()+problem+outline(nodes())
+    modal(t('whole'),content)
   }
 
   function workspace() {
@@ -852,7 +867,7 @@
         dialog.close()
         return newProject({...result,problem:result.statement||value,mode:'tree',prefs:{}})
       }
-      case 'whole':return modal(t('whole'),caution()+`<p>${math(current.problem)}</p>`+outline(nodes()))
+      case 'whole':return readWhole()
       case 'example': return startExample(example(id))
       case 'prefs': return settings()
       case 'close': return dialog.close()

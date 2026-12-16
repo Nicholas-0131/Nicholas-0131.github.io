@@ -5,6 +5,7 @@ window.ProofWords = {
   aiSend:'发送提问|Send question|質問を送信',
   aiDraft:'DeepSeek 草稿|DeepSeek draft|DeepSeek の草案',
   aiWait:'DeepSeek 正在推导|DeepSeek is working on your question|DeepSeek が推論中',
+  ruleReference:'内置参考证明|Built-in reference proof|内蔵の参考証明',
   aiCaution:'AI 生成的草稿，请逐步核对推导和定理条件。|AI draft. Check each inference and theorem assumption.|AI の草案です。各推論と定理の仮定を確認してください。',
   aiFailed:'证明服务暂时不可用|Proof service temporarily unavailable|証明サービスは一時的に利用できません',
   aiBusy:'当前使用人数较多，请稍后再试。|The service is busy. Please try again later.|現在混み合っています。しばらくしてからもう一度お試しください。',
