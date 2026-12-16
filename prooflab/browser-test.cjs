@@ -39,7 +39,7 @@ async function check(browser, url) {
   await page.goto(url+'?lang=zh')
   await find('#pl-input').waitFor()
   assert.equal(await page.locator('#pl-provider').count(),0)
-  const manifold='对于联通拓扑流行M和任何两点p,q证明存在同胚使得f(p)=q'
+  const manifold='设M是一个联通拓扑流行，证明任何两点p，q之间一定存在autohomeo满足f(p)=q'
   await find('#pl-input').fill(manifold)
   await click('start')
   await find('.pfc-node').waitFor()

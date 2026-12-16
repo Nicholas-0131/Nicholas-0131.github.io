@@ -1,6 +1,6 @@
 # ProofLab 在线后台
 
-[从个人主页打开证明工坊](https://nicholasshu.com/prooflab.html?lang=zh)。访客输入命题即可生成证明，无需运行这里的代码。
+[从个人主页打开证明工坊](https://prooflab.nicholasshu.com/?lang=zh)。访客输入命题即可生成证明，无需运行这里的代码。
 
 ## 源码与运行方式
 

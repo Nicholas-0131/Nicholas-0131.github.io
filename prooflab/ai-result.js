@@ -111,7 +111,33 @@
     const title = prose(answer.title, 300)
     const subject = prose(answer.subject, 120, true)
     const nodes = window.ProofSolver.checked(answer.steps.map(node))
-    return {source:'deepseek', title, subject, nodes}
+    return {source:'ai', title, subject, nodes}
   }
-  window.ProofAIResult = {parse}
+  // A readable answer and a valid dependency graph are different things.
+  // This path never creates nodes, guesses edges, or feeds unverified TeX
+  // into exports. The view escapes any text that fails the formula checks.
+  function forReading(answer) {
+    const verdict=field(answer?.verdict,24).toLowerCase()
+    let message
+    if (verdict==='proof') {
+      check(Array.isArray(answer.steps) && answer.steps.length>0 && answer.steps.length<=limit)
+      message=answer.steps.map((step,i)=>{
+        const title=field(step?.title,200,true)
+        const text=field(step?.text,4000,true)
+        const latex=field(step?.latex,2010,true)
+        const detail=field(step?.detail,4000,true)
+        check(text || latex || detail)
+        const equation=latex && !text.includes(latex) ? (latex.startsWith('$')?latex:'$$'+latex+'$$') : ''
+        return [String(i+1)+'. '+title,text,equation,detail].filter(Boolean).join('\n')
+      }).join('\n\n')
+    } else {
+      check(['explanation','unresolved','counterexample'].includes(verdict))
+      message=field(answer.message,16000)
+    }
+    check(message.length<=64000)
+    let plain=false
+    try { prose(message,64000) } catch { plain=true }
+    return {verdict:verdict==='proof'?'explanation':verdict,message,plain}
+  }
+  window.ProofAIResult = {parse,forReading}
 })()

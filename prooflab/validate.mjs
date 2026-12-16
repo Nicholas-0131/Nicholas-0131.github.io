@@ -151,6 +151,11 @@ for(const name of ['rules-classic','rules-algebra','rules-analysis','rules-quadr
 const solver=window.ProofSolver
 for(const problem of [
   ...solver.samples.flatMap(([,inputs])=>inputs),
+  '设M是一个联通拓扑流行，证明任何两点p，q之间一定存在autohomeo满足f(p)=q',
+  '设 M 为连通的拓扑流形，对任两点 p 与 q，都存在 auto-homeomorphism f 使 f(p)=q。',
+  '设 M 是连通无边界拓扑流形，给定 x、y，一定有 self-homeo g:M→M 满足 g(x)=y。',
+  '设 M 是连通拓扑流形，对任意 p,q ∈ M，∃ f ∈ Homeo(M) 满足 f(p)=q。',
+  'Let M be a connected topological manifold. For any two points p,q there exists an autohomeomorphism f with f(p)=q.',
   '对于联通拓扑流行M和任何两点p,q证明存在同胚使得f(p)=q',
   '对于连通拓扑流形M和任何两点p,q证明存在同胚使得f(p)=q',
   'H^0\\_{dR}(Z)无穷维','H^0_{dR}(Z)无穷维','证明 $H^{0}_{\\mathrm{dR}}(\\mathbb Z)$ 是无限维的',
@@ -181,6 +186,16 @@ for(const problem of [
   for(const lang of languages)assert(core.tex({...proof,problem:proof.statement||problem},lang,true,true).includes('\\end{proof}'))
 }
 const original=solver.local('H^0\\_{dR}(Z)无穷维')
+const mixedClaim='设M是一个联通拓扑流行，证明任何两点p，q之间一定存在autohomeo满足f(p)=q'
+const understood=solver.local(mixedClaim)
+assert.match(understood.statement[0],/无边界.*自同胚/)
+assert.equal(understood.nodes.at(-1).type,'conclusion')
+assert(solver.local(mixedClaim.replace('拓扑流行','带边界拓扑流形')).counterexample.includes('[0,1]'))
+for(const [part,replacement] of [
+  ['联通','不连通'],['联通',''],['拓扑流行','拓扑空间'],['一定存在','不存在'],
+  ['一定存在','存在唯一的'],['autohomeo','diffeomorphism'],['autohomeo','autohomeo g'],
+  ['f(p)=q','f(q)=q'],['f(p)=q','f(p)=q且f(q)=p']
+])assert.equal(solver.local(mixedClaim.replace(part,replacement)),null,replacement)
 const boundary=solver.local('对于连通带边界拓扑流形M和任何两点p,q证明存在同胚使得f(p)=q')
 assert(boundary.counterexample.includes('[0,1]'))
 checkText(boundary.explanation,'manifold with boundary')

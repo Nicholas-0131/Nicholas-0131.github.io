@@ -101,6 +101,8 @@
     openProject(p)
   }
   function openProject(p) {
+    // Keep projects created before the provider-neutral labels were introduced.
+    if(p.source==='deepseek')p.source='ai'
     reset('work'); current=p
     active=graph().selected?.filter(id=>node(id))||[]
     if(!active.length) active=[(nodes().find(n=>current.mode==='guide'?n.type==='goal':n.from.length)||nodes()[0]).id]
@@ -169,18 +171,31 @@
     else if(pane==='work'&&current) panels()
   }
   function localMiss(reason) {
+    if(reason){
+      const detail=['aiQuota','aiBusy','aiInput','aiLength','aiTimeout'].includes(reason)?reason:
+        ['aiFormat','aiGraph','aiEmpty'].includes(reason)?'aiIncomplete':'aiUpstream'
+      modal(t(reason==='aiInput'?'unresolved':'aiFailed'),
+        '<p>'+esc(t(detail))+'</p>'+btn('revise','revise','','primary wide'))
+      return
+    }
     const detail=ProofSolver.restricted(prefs)?'methodLimit':'unknownClaim'
-    modal(t(reason==='aiInput'?'unresolved':'aiFailed'),
-      (['aiQuota','aiBusy','aiInput'].includes(reason)?'<p>'+esc(t(reason))+'</p>':'')+
+    modal(t('aiFailed'),
       '<p>'+esc(t(detail))+'</p>'+btn('revise','revise','','primary wide')+btn('formats','formats','library','wide'))
     // Recheck availability for the next click without sending the draft.
     if(!online())checkService()
   }
-  function verdict(reply) {
-    modal(t(reply.verdict==='counterexample'?'aiCounter':'unresolved'),
-      '<div class="pl-copy">'+math(reply.message)+'</div>'+muted(t('aiCaution'))+btn('revise','revise','','wide'))
+  function verdict(reply,reference) {
+    const heading={counterexample:'aiCounter',unresolved:'unresolved',explanation:'aiReading'}[reply.verdict]
+    const content=reply.plain?esc(reply.message).replaceAll('\n','<br>'):math(reply.message)
+    const comparison=reference?'<h3>'+t('ruleReference')+'</h3><p>'+math(reference.statement)+'</p>'+
+      outline(reference.nodes)+'<h3>'+t('aiDraft')+'</h3>':''
+    modal(t(heading),comparison+'<div class="pl-copy">'+content+'</div>'+muted(t('aiCaution'))+
+      btn('revise','revise','','wide'),'copy',async()=>{
+        await copy(reply.message)
+        return false
+      })
   }
-  const caution=()=>current?.source==='deepseek'?muted(t('aiCaution')):current?.source==='model'?muted(t('draftWarning')):''
+  const caution=()=>current?.source==='ai'?muted(t('aiCaution')):current?.source==='model'?muted(t('draftWarning')):''
   function stopAI() {
     if(aiJob){aiJob.abort();aiJob=null}
   }
@@ -197,12 +212,13 @@
     try {
       const request={...data,language:lang}
       if(statement){
-        request.problem=tr(statement)
+        request.interpretation=tr(statement)
         request.brief=true
       }
       const reply=await ProofAI.submit(action,request,job.signal)
       if(job.signal.aborted||!dialog.open)return
       if(reply.verdict==='unresolved')return localProof(data.problem,data.given,'',reply)
+      if(reply.verdict==='explanation')return verdict(reply,statement&&interpretedClaim(data.problem,data.given))
       if(reply.verdict)return verdict(reply)
       success(reply)
     } catch(e) {
@@ -234,7 +250,7 @@
           target:n.id,task:d.task,context,hintLevel:level}
         askAI('assist',payload,answer=>{
           if(guided&&d.task==='hint'){n.hint=level;save();panels()}
-          const note={q:'DeepSeek · '+noteTitle,a:answer.message}
+          const note={q:'AI · '+noteTitle,a:answer.message}
           modal(t('aiNode'),'<div class="pl-copy">'+math(note.a)+'</div>'+muted(t('aiCaution')),'save',()=>change(list=>{
             const dest=list.find(m=>m.id===n.id)
             ;(dest.notes||=[]).push(note)
@@ -462,7 +478,7 @@
 
   function readWhole() {
     const problem='<p>'+math(current.problem)+'</p>'
-    const reference=current.source==='deepseek'&&current.request&&
+    const reference=current.source==='ai'&&current.request&&
       interpretedClaim(current.request,'',current.prefs)
     // Only pair exact, unchanged statements. This second derivation is
     // produced locally and is not a claim that the AI proof was verified.
@@ -531,6 +547,10 @@
       desk.dataset.panel=which
     } else if(which!=='graph') desk.classList.toggle('hide-'+which)
   }
+  function shownNote(note) {
+    const q=typeof note.q==='string'?note.q.replace(/^DeepSeek · /,'AI · '):note.q
+    return {...note,q}
+  }
   function panels() {
     const v=graph(), n=selected()
     const guided=current.mode==='guide'
@@ -540,7 +560,7 @@
     const readable=!guided&&nodes().some(m=>m.type==='conclusion')
     $('pl-mobile').innerHTML=btn('left','problem','left')+btn('graph','diagram','tree')+btn('right','details','right')+
       (readable?btn('whole','fullProof','library'):'')
-    const origin=ex?'demo':current.source==='deepseek'?'aiDraft':current.source==='model'?'modelProof':current.source==='rules'?'autoProof':'offline'
+    const origin=ex?'demo':current.source==='ai'?'aiDraft':current.source==='model'?'modelProof':current.source==='rules'?'autoProof':'offline'
     left.innerHTML=`<div class="pl-bar"><span class="pl-caption">${guided?'MathGuide':'ProofTree'} · ${t(origin)}</span>${btn('left','left','left','square quiet')}</div>
       <div class="pl-copy">${math(current.problem)}</div>
       ${current.request?'<details class="pl-muted"><summary>'+t('typed')+'</summary><div class="pl-copy">'+esc(current.request)+'</div></details>':''}
@@ -564,7 +584,7 @@
         ${n&&active.length===1?btn('checkOne','checkOne','check'):''}
         ${active.length&&nodes().length>active.length?btn('delete','remove','remove','quiet danger'):''}
       </div>
-      ${n&&active.length===1?(n.notes||[]).map(note=>`<details><summary>${t('notes')}</summary><b>${txt(note.q)}</b><p>${math(note.a)}</p></details>`).join(''):''}
+      ${n&&active.length===1?(n.notes||[]).map(note=>`<details><summary>${t('notes')}</summary><b>${txt(shownNote(note).q)}</b><p>${math(note.a)}</p></details>`).join(''):''}
       <details class="pl-advanced"><summary>${t('moreOptions')}</summary>${btn('manual','manual','manual','wide')}</details>`
     right.scrollTop=0
     for(const side of ['left','right']) {
@@ -786,7 +806,7 @@
       const settings=parameters(pref)
       const context=nodes().filter(m=>m.type==='hypothesis'||m.type==='goal'||n?.id===m.id||n?.from.includes(m.id)||m.from.includes(n?.id))
         .map(m=>({id:m.id,type:m.type,title:tr(m.title),text:tr(m.text),latex:m.latex,reason:tr(m.detail),from:m.from,pending:m.pending}))
-      const payload={problem:tr(current.problem),preferences:settings,target:n?.id,context,history:n?.notes?.slice(-3),question:$('pl-question').value}
+      const payload={problem:tr(current.problem),preferences:settings,target:n?.id,context,history:n?.notes?.slice(-3).map(shownNote),question:$('pl-question').value}
       const format='A node is {"id":"a","type":"hypothesis","title":"...","text":"...","latex":"x","detail":"...","from":[]}. Types: '+C.types.join(', ')+'. Unique ASCII ids. from = joint premises pointing towards this conclusion. No cycles. Use $...$ in prose. Escape JSON backslashes.'
       let instruction='Respond in '+tr(['Simplified Chinese','English','Japanese'])+'. '+t(task)+'. Do not invent assumptions or results. Respect excluded methods. State gaps explicitly. Never claim formal verification. '
       if(task==='generate') instruction+='Build one proof with 5-10 nodes. Return only JSON {"title":"...","problem":"...","nodes":[...]}. '+format
@@ -833,7 +853,10 @@
   function exporting(type) {
     const {title,problem,mode,subject,example,prefs}=current
     const data={title,problem,mode,subject,example,prefs,source:current.source,nodes:nodes()}
-    if(type==='json') return download(JSON.stringify(data,null,2),'.json','application/json')
+    if(type==='json'){
+      data.nodes=data.nodes.map(n=>n.notes?{...n,notes:n.notes.map(shownNote)}:n)
+      return download(JSON.stringify(data,null,2),'.json','application/json')
+    }
     const tex=C.tex(data,lang,type==='full',$('pl-explain').checked)
     $('pl-source').hidden=false; $('pl-source').value=tex
     if(type==='full') download(tex,'.tex','text/plain')

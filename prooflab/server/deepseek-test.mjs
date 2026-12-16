@@ -84,6 +84,55 @@ test('only proof data is sent to DeepSeek and only the proof is returned',async 
   assert.deepEqual(JSON.parse(payload.messages[1].content),{problem:input.problem,given:input.given,preferences:{level:'beginner'}})
 })
 
+test('the original mixed-language problem and restrictions accompany a separate optional reading',async t=>{
+  const {send,calls}=await local(t)
+  const problem='M 是 connected manfiold, 任意 p,q に対し autohomeo f(p)=q？'
+  const interpretation='For a connected manifold without boundary, prove homogeneity.'
+  const preferences={ban:'Do not use smoothness.'}
+  for(const [language,name] of [['zh','Simplified Chinese'],['en','English'],['ja','Japanese']]){
+    const data={problem,interpretation,given:'M is topological.',preferences}
+    assert.equal((await send({...data,language,brief:true})).status,200)
+    const options=JSON.parse(calls.at(-1).body)
+    assert.deepEqual(JSON.parse(options.messages[1].content),data)
+    const prompt=options.messages[0].content
+    assert.ok(prompt.includes(name))
+    assert.match(prompt,/interpretation is a fallible suggestion/)
+    assert.match(prompt,/"verdict":"explanation"/)
+    assert.equal(options.thinking.type,'disabled')
+    assert.equal(options.max_tokens,8192)
+  }
+  assert.equal(calls.length,3)
+})
+
+test('invalid interpretations fail before any provider call',async t=>{
+  const {send,calls}=await local(t)
+  for(const interpretation of [null,{},[],123,'  ','x'.repeat(16001),'sk-'+'x'.repeat(24)]){
+    assert.deepEqual(await send({...input,interpretation}),{status:400,body:{error:'aiInput'}})
+  }
+  const large='x'.repeat(13000)
+  assert.equal((await send({...input,problem:large,given:large,interpretation:large})).status,400)
+  assert.equal(calls.length,0)
+})
+
+test('a complete text solution is returned on its own, including a proof with no steps field',async t=>{
+  const message='取 $x>0$。\n两边乘以正数 $x$，故 $x^2>0$。'
+  for(const verdict of ['explanation','proof']){
+    const {send,calls}=await local(t,()=>completion({verdict,message,reasoning_content:'private-reasoning',notes:'provider-detail'}))
+    assert.deepEqual(await send(),{status:200,body:{verdict:'explanation',message}})
+    assert.equal(calls.length,1)
+  }
+})
+
+test('broken graph metadata cannot hide extra fields or suppress readable steps',async t=>{
+  const hidden={notes:'provider-detail'}
+  const {send}=await local(t,()=>completion({verdict:'proof',title:hidden,steps:[
+    {id:hidden,text:'设 $x>0$。',from:[hidden]},{type:hidden,text:'于是 $x^2>0$。',latex:hidden}
+  ]}))
+  assert.deepEqual(await send(),{status:200,body:{verdict:'proof',steps:[
+    {text:'设 $x>0$。'},{text:'于是 $x^2>0$。'}
+  ]}})
+})
+
 test('counterexamples and unresolved claims remain distinct from proofs',async t=>{
   for(const [language,verdict,message] of [['en','counterexample','Take $x=0$.'],['ja','unresolved','仮定が不足しています。']]){
     const {send}=await local(t,()=>completion({verdict,message,steps:proof.steps}))
@@ -96,7 +145,7 @@ test('assistance forwards selected context and hint level, and returns just a me
   const {send,calls}=await local(t,()=>completion({message,reasoning_content:'private-reasoning'}))
   const options={path:'assist'}
   const node={id:'1',type:'hypothesis',text:input.given,latex:'',reason:'',from:[]}
-  const hint={...input,task:'hint',hintLevel:1,target:'1',context:[{...node,notes:'local-only'}]}
+  const hint={...input,task:'hint',hintLevel:1,target:'1',context:[{...node,notes:'local-only'}],interpretation:'local-only'}
   for(const fields of [{task:'other'},{hintLevel:6},{hintLevel:1.5},{context:null},{context:Array(31).fill(node)}])
     assert.equal((await send({...hint,...fields},options)).status,400)
   assert.deepEqual(await send(hint,options),{status:200,body:{message}})
@@ -106,6 +155,7 @@ test('assistance forwards selected context and hint level, and returns just a me
   assert.equal(data.target,'1')
   assert.equal(data.hintLevel,1)
   assert.equal(data.task,'hint')
+  assert.ok(!Object.hasOwn(data,'interpretation'))
 })
 
 test('requests must come from the matching local origin and ProofLab client',async t=>{
@@ -170,5 +220,23 @@ test('invalid or sensitive completions fail safely',async t=>{
     ()=>completion({verdict:'counterexample',message:' '}),()=>completion({verdict:'unknown'})]){
     const {send}=await local(t,reply)
     assert.deepEqual(await send(),{status:502,body:{error:'aiFormat'}})
+  }
+})
+
+test('prose needs a complete, safe JSON answer and cannot override present but invalid steps',async t=>{
+  const message='Since $x>0$, multiplication by $x$ gives $x^2>0$.'
+  const answer={verdict:'explanation',message}
+  for(const reply of [
+    ()=>completion(answer,'length'),()=>completion(answer,null),()=>completion(answer,'content_filter'),
+    ()=>completion(message),()=>completion({message}),()=>completion(JSON.stringify(answer).slice(0,-1)),
+    ...[[],null,'invalid',[{}]].map(steps=>()=>completion({verdict:'proof',steps,message})),
+    ...[null,{},['proof'],'  ','y'.repeat(16001),key,'sk-'+'s'.repeat(22),
+      '<script>alert(1)</script>','$\\input{file}$','\\href{file}{x}','x\u0000y'].map(message=>()=>completion({...answer,message}))
+  ]){
+    const {send,calls}=await local(t,reply)
+    const result=await send()
+    assert.equal(result.status,502)
+    assert.ok(['aiLength','aiFormat'].includes(result.body.error))
+    assert.equal(calls.length,1)
   }
 })

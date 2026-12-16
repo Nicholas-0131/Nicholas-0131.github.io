@@ -44,9 +44,16 @@ for (const [id,draw] of Object.entries(illustrations)) {
   assert.equal(typeof tool.mount,'function',id+' missing mount')
 }
 for (const dir of ['../','../posts/']) {
-  for (const name of readdirSync(file(dir)).filter(n=>n.endsWith('.html') && n!=='workspace.html')) {
-    const prefix = dir==='../'?'':'../'
-    assert(read(dir+name).includes('href="'+prefix+'workspace.html"'),name+' workspace navigation')
+  const prefix = dir==='../'?'':'../'
+  for (const name of readdirSync(file(dir)).filter(n=>n.endsWith('.html'))) {
+    const nav = read(dir+name).match(/<nav\b[^>]*id="nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1]
+    assert(nav,name+' primary navigation')
+    for (const page of ['workspace.html','prooflab.html']) {
+      if (name === page) continue
+      const link = nav.split('href="'+prefix+page+'"')[1]?.split('</a>')[0]
+      assert(link,name+' navigation to '+page)
+      for (const lang of ['zh','en','ja']) assert(link.includes('data-lang="'+lang+'"'),name+' '+lang+' link to '+page)
+    }
   }
 }
 const fonts = readdirSync(file('../universe/vendor/fonts/')).filter(n=>n.endsWith('.woff2'))

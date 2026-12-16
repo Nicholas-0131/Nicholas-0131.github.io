@@ -106,7 +106,7 @@
     }
     return {title:cleanText(data.title||problem,true),problem,subject:cleanText(data.subject),nodes,prefs,
       mode:data.mode==='guide'?'guide':'tree',example:isID(data.example)?data.example:'',
-      source:['rules','model','deepseek'].includes(data.source)?data.source:''}
+      source:data.source==='deepseek'?'ai':['rules','model','ai'].includes(data.source)?data.source:''}
   }
 
   // Only a fixed set of math delimiters is recognized. User prose is TeX-escaped.
@@ -131,7 +131,7 @@
       out.push('\\newtheorem{theorem}{'+names[0]+'}','\\newtheorem{lemma}{'+names[2]+'}',
         '\\renewcommand{\\proofname}{'+names[1]+'}','\\begin{document}')
     }
-    if(['model','deepseek'].includes(project.source))out.push('% AI-generated draft. Check the mathematical arguments before using it.')
+    if(['model','ai','deepseek'].includes(project.source))out.push('% AI-generated draft. Check the mathematical arguments before using it.')
     out.push('\\begin{theorem}',mixed(project.problem),'\\end{theorem}','\\begin{proof}')
     const issues=audit(project.nodes)
     for(const n of order(project.nodes)) {

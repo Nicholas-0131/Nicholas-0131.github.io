@@ -15,6 +15,8 @@
       .replace(/(?:请(?:你|帮我)?|帮我|试|如何|怎么|怎样)?(?:证明(?:一下)?|求证|说明)|(?:please)?(?:prove|show)(?:that)?/,'')
       .replace(/(?:こと)?を(?:証明せよ|示せ|証明してください|示してください)$/,'')
       .replace(/聯通|連通|联通/g,'连通').replace(/拓撲/g,'拓扑').replace(/拓扑流行/g,'拓扑流形')
+      .replace(/[‐‑–−]/g,'-').replace(/\\(?:operatorname|mathrm|text)\{(homeo|autohomeo)\}/g,'$1')
+      .replace(/\\exists(?![a-z])/g,'∃')
       .replace(/同胚映射/g,'同胚').replace(/[:：](?!m→)/g,'')
       .replace(/^(?:the)?homogeneityof(.+)$/,'$1ishomogeneous')
 
@@ -32,17 +34,21 @@
 
     // Require a point-moving homeomorphism, with no extra conditions.
     // The variables may be renamed, but must agree throughout the question.
-    s=s.replace(/^(?:和|及|与|且|的|の|and)?(?:对于?|给定|取|任取|for|let)?(?:任意の|任意的?|任何|每|随意|any|all|every|∀)?(?:两点|二点|2点|两个点|twopoints|points|pairsofpoints|pairofpoints)?/,'')
-    const pair=/^(p和?q|x和?y|pandq|xandy|pとq|xとy)(?:∈m|inm|[是为]m(?:上|中)的?任意两点)?(?:之间|に対し(?:て)?|について|を取る)?/.exec(s)
+    s=s.replace(/^(?:和|及|与|且|的|の|and)?(?:对于?|给定|取|任取|for|let)?(?:任意の|任意的?|任何|任|每|随意|any|all|every|∀)?(?:两点|二点|2点|两个点|twopoints|points|pairsofpoints|pairofpoints)?/,'')
+    const pair=/^(p[和与及]?q|x[和与及]?y|pandq|xandy|pとq|xとy)(?:∈m|inm|[是为]m(?:上|中)的?任意两点)?(?:之间|に対し(?:て)?|について|を取る)?/.exec(s)
     if(pair)s=s.slice(pair[0].length)
-    if(!/^(?:总?存在|可找到|有|thereis|thereexists|exists|find)/.test(s)&&!/(?:が存在する|がある)$/.test(s))return null
+    // Normalize the existence phrase only after both the hypothesis and the
+    // optional point pair. Negations and uniqueness claims must not match.
+    s=s.replace(/^(?:(?:都|均)?(?:一定|必然|必定|必|总|总是)?(?:存在着?|有|能找到|可以找到|可找到)|∃)/,'存在')
+      .replace(/^存在([fgh])∈homeo\(m\)/,'存在自同胚$1')
+    if(!/^(?:存在|thereis|thereexists|exists|find)/.test(s)&&!/(?:が存在する|がある)$/.test(s))return null
     const moving=/(?:([fgh])\(([px])\)=([qy])|(?:sends?|taking|sending|mapping|maps?)([px])to([qy])|[把将]([px])(?:映射|映|送)到([qy])|([px])を([qy])に移す)/.exec(s)
     if(!moving)return null
     const p=moving[2]||moving[4]||moving[6]||moving[8]
     const q=moving[3]||moving[5]||moving[7]||moving[9]
     if((p+q!=='pq'&&p+q!=='xy')||(pair&&!pair[1].startsWith(p)))return null
     s=s.replace(moving[0],'').replace(/^(?:を満たす|となるような|となる)/,'')
-    const map=/^(?:总?存在着?|可找到|有|there(?:is|exists)|exists|find)?(?:一个|一|a|an)?(?:m上的?|m到自身的?|m到m的?)?(?:自?同胚|(?:self-?)?homeomorphism|自己同相写像|同相写像)([fgh])?(?::?m→m|ofm|frommtom)?(?:使得?|满足|suchthat|with|that|が存在する|がある)?$/.exec(s)
+    const map=/^(?:存在|there(?:is|exists)|exists|find)?(?:一个|一|a|an)?(?:m上的?|m到自身的?|m到m的?)?(?:自?同胚|(?:(?:self|auto)-?)?homeo(?:morphism)?|自己同相写像|同相写像)([fgh])?(?::?m→m|ofm|frommtom)?(?:使得?|满足|suchthat|with|that|が存在する|がある)?$/.exec(s)
     if(!map||(map[1]&&moving[1]&&map[1]!==moving[1]))return null
     return boundary
   }
@@ -57,7 +63,7 @@
     }
     const subject=tri('拓扑学|Topology|位相幾何学')
     const title=tri('连通流形的齐性|Homogeneity of connected manifolds|連結多様体の等質性')
-    const statement=tri('设 $M$ 是连通的无边界拓扑流形。对任意两点 $p,q\\in M$，证明存在同胚 $f:M\\to M$ 使得 $f(p)=q$。|Let $M$ be a connected topological manifold without boundary. For any $p,q\\in M$, prove that there is a homeomorphism $f:M\\to M$ with $f(p)=q$.|境界のない連結な位相多様体 $M$ の任意の二点 $p,q$ に対し、$f(p)=q$ を満たす同相写像 $f:M\\to M$ が存在することを示せ。')
+    const statement=tri('设 $M$ 是连通的无边界拓扑流形。对任意两点 $p,q\\in M$，证明存在自同胚 $f:M\\to M$ 使得 $f(p)=q$。|Let $M$ be a connected topological manifold without boundary. For any $p,q\\in M$, prove that there is a self-homeomorphism $f:M\\to M$ with $f(p)=q$.|境界のない連結な位相多様体 $M$ の任意の二点 $p,q$ に対し、$f(p)=q$ を満たす自己同相写像 $f:M\\to M$ が存在することを示せ。')
     if(boundary==='implicit') {
       const note=tri('（题目未注明边界，这里按无边界流形理解。）| Here “manifold” follows the convention of having no boundary.|（境界の指定がないので、多様体は境界をもたないものとする。）')
       statement.forEach((s,i)=>statement[i]=s+note[i])

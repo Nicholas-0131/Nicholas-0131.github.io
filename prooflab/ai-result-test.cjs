@@ -4,6 +4,7 @@ const assert = require('node:assert/strict')
 globalThis.window = {katex:require('../universe/vendor/katex.min.js')}
 for (const name of ['core', 'solver', 'ai-result']) require('./' + name + '.js')
 const {parse} = window.ProofAIResult
+const {forReading} = window.ProofAIResult
 const {tex, audit} = window.ProofCore
 const given = {id:1, type:'hypothesis', title:'条件', text:'设 $x\\in\\mathbb{R}$.', from:[]}
 const end = {id:'2', type:'conclusion', title:'結論', text:'The square is nonnegative.', from:['1']}
@@ -15,7 +16,8 @@ const graph = example(
   {id:'3', from:[1], type:'deduction', title:'Case I', text:'For $x\\ge 0$, multiply by $x$.'},
   {id:4, from:['1'], type:'deduction', title:'Case II', text:'For \\(x<0\\), use $(-x)^2=x^2$.'}
 )
-assert.equal(graph.source, 'deepseek')
+assert.equal(graph.source, 'ai')
+assert.equal(window.ProofCore.read(JSON.stringify({...graph,source:'deepseek',problem:'x'})).source,'ai')
 assert.equal(graph.title, answer.title)
 assert.equal(graph.subject, answer.subject)
 assert.deepEqual(graph.nodes.map(n=>n.id), ['1','3','4','2'])
@@ -68,6 +70,15 @@ function checkUnsafe() {
   }
 }
 checkUnsafe()
+const readable=forReading({verdict:'proof',steps:[{title:'A',text:'$x$ is real.'},{text:'This conclusion remains readable.',from:['bad']}]})
+assert.equal(readable.verdict,'explanation')
+assert(readable.message.includes('conclusion remains readable.'))
+assert.equal(readable.nodes,undefined)
+assert(forReading({verdict:'explanation',message:'$\\input{private}$'}).plain)
+assert.throws(()=>forReading({verdict:'proof',steps:[]}))
+assert.throws(()=>forReading({verdict:'explanation',message:' '.repeat(12)}))
+assert.throws(()=>forReading({verdict:'explanation',message:'x'.repeat(16001)}))
+assert.equal(forReading({verdict:'counterexample',message:'There is a counterexample.'}).verdict,'counterexample')
 assert.throws(()=>example(given, {...end, latex:'\\frac{1}'}), /invalid/)
 delete window.katex
 checkUnsafe()

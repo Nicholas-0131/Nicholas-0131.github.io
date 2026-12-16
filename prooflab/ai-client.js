@@ -2,12 +2,13 @@
 // service and the optional same-origin desktop server accept proof requests.
 (function(){
   'use strict'
-  const hosted='https://nicholas-prooflab.youngflute8193.chatgpt.site'
+  const hosted='https://prooflab.nicholasshu.com'
+  const originalHost='https://nicholas-prooflab.youngflute8193.chatgpt.site'
   const local=location.protocol==='http:'&&['127.0.0.1','localhost'].includes(location.hostname)
   const homepage=['https://nicholasshu.com','https://www.nicholasshu.com','https://nicholas-0131.github.io'].includes(location.origin)
   const file=location.protocol==='file:'
   const api=(homepage||file?hosted:'')+'/api/prooflab/'
-  const trusted=local||homepage||location.origin===hosted
+  const trusted=local||homepage||location.origin===hosted||location.origin===originalHost
   async function status(){
     if(!trusted&&!file)return 'static'
     try{
@@ -20,7 +21,7 @@
         if(data.enabled===true&&data.model==='deepseek-flash'&&
             document.getElementById('pl-input')?.value===''&&!document.getElementById('pl-given')?.value&&
             !document.querySelector('dialog[open], .pl-given[open]')){
-          location.replace(hosted+'/prooflab.html?lang='+document.documentElement.lang)
+          location.replace(hosted+'/?lang='+document.documentElement.lang)
         }
         return 'static'
       }
@@ -41,7 +42,8 @@
         if(!body.message?.trim()||body.message.length>16000)throw Error('invalid')
         return {message:body.message}
       }
-      return window.ProofAIResult.parse(body)
+      try {return window.ProofAIResult.parse(body)}
+      catch {return window.ProofAIResult.forReading(body)}
     }catch{throw Error('aiGraph')}
   }
   window.ProofAI={status,submit}

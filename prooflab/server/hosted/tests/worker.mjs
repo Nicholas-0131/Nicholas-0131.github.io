@@ -2,6 +2,7 @@ import test from 'node:test'
 import {DatabaseSync} from 'node:sqlite'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
+import {runInNewContext} from 'node:vm'
 import {reserve} from '../worker/quota.js'
 import worker from '../dist/server/index.js'
 
@@ -58,4 +59,33 @@ test('public page serves only approved assets and accepts validated proofs from 
   env.DB.batch=()=>{throw Error('no storage')}
   assert.equal((await run(api,{method,headers,body})).status,503)
   assert.equal(calls,1)
+})
+
+test('custom domain uses its own AI endpoint and only the server calls the provider',async t=>{
+  const origin='https://prooflab.nicholasshu.com'
+  const env={DB:database(),DEEPSEEK_API_KEY:'synthetic-only'}
+  const serve=(path,init)=>worker.fetch(new Request(new URL(path,origin),init),env)
+  const home=await (await serve('/')).text()
+  const script=home.match(/<script src="(prooflab\/ai-client\.js[^"]*)"/)[1]
+  const client=await (await serve(script)).text()
+  const window={ProofAIResult:{parse:data=>data}}
+  const calls=[]
+  const browserFetch=(path,options)=>{
+    assert.equal(new URL(path,origin).origin,origin)
+    assert.equal(options.credentials,'omit')
+    assert.equal(new Headers(options.headers).has('authorization'),false)
+    calls.push(path)
+    return serve(path,{...options,headers:{...options.headers,origin}})
+  }
+  t.mock.method(globalThis,'fetch',async (url,options)=>{
+    assert.equal(url,'https://api.deepseek.com/chat/completions')
+    assert.equal(options.headers.Authorization,'Bearer synthetic-only')
+    return Response.json({choices:[{message:{content:JSON.stringify({verdict:'unresolved',message:'fixture'})}}]})
+  })
+  runInNewContext(client,{window,location:new URL(origin),fetch:browserFetch,AbortSignal})
+  assert.equal(await window.ProofAI.status(),'online')
+  const result=await window.ProofAI.submit('prove',{problem:'x=x',language:'zh'},new AbortController().signal)
+  assert.equal(result.message,'fixture')
+  assert.deepEqual(calls,['/api/prooflab/status','/api/prooflab/prove'])
+  assert.equal(env.DB.count(),1)
 })

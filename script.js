@@ -19,6 +19,10 @@
 
   /* ---------- Language ---------- */
   var languages = ["zh", "en", "ja"];
+  var publicSite = [
+    "https://nicholasshu.com", "https://www.nicholasshu.com", "https://nicholas-0131.github.io"
+  ].includes(window.location.origin);
+  var proofLabHome = "https://prooflab.nicholasshu.com/";
   var labels = {
     zh: { language: "选择语言", theme: "切换主题", menu: "菜单", nav: "主导航", copied: "已复制" },
     en: { language: "Choose language", theme: "Toggle theme", menu: "Menu", nav: "Primary", copied: "Copied" },
@@ -50,10 +54,15 @@
       if (link.hasAttribute("download") || link.getAttribute("href").startsWith("#")) return;
       try {
         var target = new URL(link.getAttribute("href"), window.location.href);
-        if (target.origin !== window.location.origin || !/\.html$/.test(target.pathname)) return;
-        target.searchParams.set("lang", lang);
-        // Retain relative paths so the site can be moved to any hosting subdirectory.
         var href = link.getAttribute("href").split(/[?#]/)[0];
+        // Keep the old page's self-link local. Language changes revisit the hosted URL.
+        if (publicSite && link.getAttribute("aria-current") !== "page" &&
+            (href === "prooflab.html" || href === "../prooflab.html" || href === proofLabHome)) {
+          href = proofLabHome;
+        } else if (target.origin !== window.location.origin || !/\.html$/.test(target.pathname)) {
+          return;
+        }
+        target.searchParams.set("lang", lang);
         link.setAttribute("href", href + target.search + target.hash);
       } catch (e) {}
     });
