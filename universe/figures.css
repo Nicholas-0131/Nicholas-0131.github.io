@@ -46,6 +46,37 @@ html[data-theme="dark"] #math-figure {
 }
 #math-figure .plate-star { right: 3%; color: var(--plate-gold); }
 #math-figure .plate-play { left: 3%; }
+#math-figure .plate-cycle {
+  grid-column: 1 / -1;
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: .68rem;
+  width: auto;
+  min-height: 44px;
+  padding-inline: .75rem;
+  font: 500 .75rem/1.3 var(--font-ui);
+  letter-spacing: .035em;
+}
+#math-figure .plate-switch {
+  display: flex;
+  align-items: center;
+  width: 28px;
+  height: 15px;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 2px;
+}
+#math-figure .plate-switch::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+  transition: transform .2s ease;
+}
+#math-figure .plate-cycle[aria-pressed="true"] { color: var(--plate-gold); }
+#math-figure .plate-cycle[aria-pressed="true"] .plate-switch::before { transform: translateX(13px); }
 #math-figure .plate-desc div {
   display: flex;
   gap: 2.6cqw;

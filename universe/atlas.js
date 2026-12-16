@@ -56,9 +56,16 @@ export async function createAtlas(env){
     }catch{}
   }
 
+  // The first visit already has a persisted flag for the opening sequence.
+  let introduceResearch=!pref.get('seen') && (!location.hash || location.hash==='#universe') && scrollY===0
   function skip(){
     state.intro=false
     atlas.classList.remove('opening')
+    if(introduceResearch){
+      introduceResearch=false
+      atlas.classList.add('introduce-research')
+      setTimeout(()=>atlas.classList.remove('introduce-research'),3000)
+    }
     pref.set('seen',true)
   }
   function engage(){

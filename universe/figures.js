@@ -249,11 +249,15 @@ function mount(figure) {
   figure.innerHTML = '<canvas width="520" height="420" role="img" tabindex="0"></canvas>' +
     '<figcaption><button type="button" class="plate-prev">' + icon('M21 12H3m6-6-6 6 6 6') + '</button>' +
     '<div class="plate-desc" aria-live="polite" aria-atomic="true"><div><small></small><a class="plate-name"></a></div><i></i></div>' +
-    '<button type="button" class="plate-next">' + icon('M3 12h18m-6-6 6 6-6 6') + '</button></figcaption>' +
+    '<button type="button" class="plate-next">' + icon('M3 12h18m-6-6 6 6-6 6') + '</button>' +
+    '<button type="button" class="plate-cycle" aria-pressed="false"><span></span><span class="plate-switch" aria-hidden="true"></span></button></figcaption>' +
     '<button type="button" class="plate-play"></button>' +
     '<a class="plate-star">' + icon('M12 2C11 10 10 11 2 12C10 13 11 14 12 22C13 14 14 13 22 12C14 11 13 10 12 2ZM19 2v5m-2.5-2.5h5') + '</a>'
   const get = s => figure.querySelector(s)
   const canvas = get('canvas'), ctx = canvas.getContext('2d')
+  const cycle = get('.plate-cycle')
+  const cycleSeconds = 12
+  let cycling = false, cycleTimer
   const root = document.documentElement
   const motion = matchMedia('(prefers-reduced-motion: reduce)')
   let playing = !motion.matches, visible = false
@@ -274,6 +278,7 @@ function mount(figure) {
     describe(get('.plate-play'), playing ? 'Pause rotation|暂停旋转|回転を停止' : 'Rotate|自动旋转|自動回転')
     describe(get('.plate-prev'), 'Previous figure|上一个模型|前の図')
     describe(get('.plate-next'), 'Next figure|下一个模型|次の図')
+    cycle.firstElementChild.textContent = tr('Slideshow|自动轮播|自動切替') + ' · ' + cycleSeconds + tr(' s| 秒| 秒')
     describe(get('.plate-star'), 'Locate in the atlas|在星图中定位|星図で見る')
     describe(canvas, title.split('|').map((s, i) => s + [' · Drag or use arrow keys to rotate',' · 拖动或按方向键旋转',' · ドラッグまたは矢印キーで回転'][i]).join('|'))
   }
@@ -301,7 +306,20 @@ function mount(figure) {
   }
   function sync() {
     cancelAnimationFrame(frame)
-    if (visible && playing && !document.hidden && !drag) frame = requestAnimationFrame(tick)
+    clearTimeout(cycleTimer)
+    if (!visible || document.hidden || drag) return
+    if (playing) frame = requestAnimationFrame(tick)
+    if (cycling) cycleTimer = setTimeout(() => {
+      change(1)
+      sync()
+    }, cycleSeconds * 1000)
+  }
+  function setCycling(on) {
+    if (cycling === on) return
+    cycling = on
+    cycle.setAttribute('aria-pressed', String(on))
+    get('.plate-desc').setAttribute('aria-live', on ? 'off' : 'polite')
+    sync()
   }
   function change(step) {
     index = (index + step + models.length) % models.length
@@ -309,8 +327,13 @@ function mount(figure) {
     translate()
     redraw()
   }
-  get('.plate-prev').onclick = () => change(-1)
-  get('.plate-next').onclick = () => change(1)
+  // Keep a manually selected or rotated figure on screen until explicitly restarted.
+  cycle.onclick = () => setCycling(!cycling)
+  figure.addEventListener('focusin', e => {
+    if (e.target.matches('canvas, .plate-star, .plate-name')) setCycling(false)
+  })
+  get('.plate-prev').onclick = () => { setCycling(false); change(-1) }
+  get('.plate-next').onclick = () => { setCycling(false); change(1) }
   get('.plate-play').onclick = () => { playing = !playing; translate(); sync() }
   function rotate(dx, dy) {
     angle -= dx
@@ -320,11 +343,12 @@ function mount(figure) {
   }
   canvas.onkeydown = e => {
     const step = { ArrowLeft:[-.1, 0], ArrowRight:[.1, 0], ArrowUp:[0, -.1], ArrowDown:[0, .1] }[e.key]
-    if (step) { e.preventDefault(); rotate(...step) }
+    if (step) { e.preventDefault(); setCycling(false); rotate(...step) }
   }
   canvas.onpointerdown = e => {
     if (e.button || drag) return
     drag = e
+    setCycling(false)
     canvas.setPointerCapture(e.pointerId)
     sync()
   }
@@ -335,7 +359,12 @@ function mount(figure) {
     drag = e
   }
   canvas.onlostpointercapture = () => { drag = null; sync() }
-  motion.addEventListener('change', () => { playing = !motion.matches; translate(); sync() })
+  motion.addEventListener('change', () => {
+    playing = !motion.matches
+    if (motion.matches) setCycling(false)
+    translate()
+    sync()
+  })
   document.addEventListener('site:language', translate)
   document.addEventListener('visibilitychange', sync)
   new MutationObserver(redraw).observe(root, { attributes:true, attributeFilter:['data-theme'] })

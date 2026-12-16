@@ -153,3 +153,45 @@ html:not([data-lang=en]) .atlas-heading p {font-style:normal;letter-spacing:.16e
   #universe,#universe * {transition:none!important;animation:none!important}
 }
 @media print {#universe,.back-atlas {display:none!important}}
+
+/* Keep the CV available while the atlas assets load. */
+#universe .atlas-cv {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.4rem;
+  min-height:40px;
+  min-width:36px;
+  padding:0 4px;
+  color:var(--gold);
+  font:500 13px var(--font-ui);
+  letter-spacing:.07em;
+}
+#universe .atlas-cv:hover { color:white; }
+@media(max-width:680px) {
+  #universe .atlas-cv { font-size:11px; padding:0; min-width:32px; }
+  #universe .atlas-cv svg { display:none; }
+}
+@media(max-width:365px) {
+  #universe .signature { font-size:0; gap:0; letter-spacing:0; }
+  #universe .signature svg { width:27px; }
+}
+#universe .research-toggle { position:relative; }
+#universe.introduce-research .research-toggle[aria-expanded=false]::before {
+  content:"";
+  position:absolute;
+  inset:0 -9px;
+  border-radius:3px;
+  pointer-events:none;
+  border:1px solid #f6cd7cab;
+  background:radial-gradient(ellipse at 18% 50%,#e9b45647,#dbac5521);
+  box-shadow:0 0 24px #e7b96055, inset 0 0 15px #f9ca7624;
+  animation:research-welcome 3s ease-in-out both;
+}
+@keyframes research-welcome {
+  0%,100% {opacity:0}
+  24%,55% {opacity:1}
+}
+@media(prefers-reduced-motion:reduce) {
+  #universe.introduce-research .research-toggle[aria-expanded=false]::before { animation:none; }
+}

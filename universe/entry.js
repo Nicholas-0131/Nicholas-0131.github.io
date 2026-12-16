@@ -100,7 +100,7 @@
       atlas.querySelector('#toolset').append(skip)
       setTimeout(()=>{if(!app)skip.onclick()},4800)
     }
-    import('./atlas.js?v=2').then(async ({createAtlas}) => {
+    import('./atlas.js?v=3').then(async ({createAtlas}) => {
       app = await createAtlas({atlas, sky, pref, enter, reduce})
       if(location.hash.startsWith('#star=')) route()
       visibility()

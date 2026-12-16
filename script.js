@@ -102,6 +102,40 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  /* Research page link and its adjacent disclosure share the primary navigation. */
+  var researchNav = document.querySelector(".research-nav");
+  var researchToggle = document.querySelector(".research-toggle-nav");
+  var researchMenu = document.getElementById("research-menu");
+  function showResearchMenu(open) {
+    if (!researchMenu) return;
+    researchMenu.hidden = !open;
+    researchToggle.setAttribute("aria-expanded", String(open));
+  }
+  if (researchNav) {
+    var closeResearchTimer;
+    var wideScreen = window.matchMedia("(min-width: 961px)");
+    researchToggle.addEventListener("click", function () {
+      showResearchMenu(researchMenu.hidden);
+    });
+    researchNav.querySelector("a").addEventListener("pointerenter", function (event) {
+      if (wideScreen.matches && event.pointerType === "mouse") showResearchMenu(true);
+    });
+    researchNav.addEventListener("pointerenter", function () { clearTimeout(closeResearchTimer); });
+    researchNav.addEventListener("pointerleave", function (event) {
+      if (!wideScreen.matches || event.pointerType !== "mouse") return;
+      // Allow a diagonal pointer path from the link to the wider menu.
+      closeResearchTimer = setTimeout(function () {
+        if (!researchNav.contains(document.activeElement)) showResearchMenu(false);
+      }, 180);
+    });
+    ["pointerdown", "focusin"].forEach(function (name) {
+      document.addEventListener(name, function (event) {
+        if (!researchNav.contains(event.target)) showResearchMenu(false);
+      });
+    });
+    wideScreen.addEventListener("change", function () { showResearchMenu(false); });
+  }
+
   /* ---------- Mobile navigation ---------- */
   var navToggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector(".nav");
@@ -112,17 +146,70 @@
     });
     nav.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", function () {
+        showResearchMenu(false);
         nav.classList.remove("open");
         navToggle.setAttribute("aria-expanded", "false");
       });
     });
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape" && nav.classList.contains("open")) {
+      if (event.key !== "Escape") return;
+      if (researchMenu && !researchMenu.hidden) {
+        showResearchMenu(false);
+        researchToggle.focus();
+      } else if (nav.classList.contains("open")) {
         nav.classList.remove("open");
         navToggle.setAttribute("aria-expanded", "false");
         navToggle.focus();
       }
     });
+  }
+
+  /* One note can belong to several topics. The original order and links stay intact. */
+  var filters = document.querySelector(".note-filters");
+  if (filters) {
+    var noteButtons = Array.from(filters.querySelectorAll("[data-topic]"));
+    var notes = Array.from(document.querySelectorAll(".post-list > article"));
+    var headings = document.querySelectorAll(".post-list > .post-year");
+    var result = document.getElementById("note-result");
+    var matchesTopic = function (note, topic) {
+      return topic === "all" || (note.dataset.topics || "").split(" ").includes(topic);
+    };
+    var showNotes = function () {
+      var topic = new URLSearchParams(location.search).get("topic");
+      if (!noteButtons.some(function (button) { return button.dataset.topic === topic; })) topic = "all";
+      noteButtons.forEach(function (button) {
+        button.setAttribute("aria-pressed", String(button.dataset.topic === topic));
+      });
+      var count = 0;
+      notes.forEach(function (note) {
+        note.hidden = !matchesTopic(note, topic);
+        if (!note.hidden) count++;
+      });
+      headings.forEach(function (heading) {
+        var row = heading.nextElementSibling;
+        while (row && row.hidden && row.matches("article")) row = row.nextElementSibling;
+        heading.hidden = !row || !row.matches("article");
+      });
+      result.textContent = {zh: count + " 篇笔记", en: count + (count === 1 ? " note" : " notes"), ja: count + " 件のノート"}[getLang()];
+    };
+    noteButtons.forEach(function (button) {
+      var topic = button.dataset.topic;
+      var count = notes.filter(function (note) { return matchesTopic(note, topic); }).length;
+      button.querySelector("small").textContent = String(count).padStart(2, "0");
+      button.addEventListener("click", function () {
+        if (button.getAttribute("aria-pressed") === "true") return;
+        var url = new URL(location.href);
+        if (topic === "all") url.searchParams.delete("topic");
+        else url.searchParams.set("topic", topic);
+        history.replaceState(history.state, "", url);
+        showNotes();
+      });
+    });
+    document.querySelector(".notebook-label").hidden = true;
+    filters.hidden = false;
+    showNotes();
+    document.addEventListener("site:language", showNotes);
+    window.addEventListener("popstate", showNotes);
   }
 
   /* ---------- Article navigation and reading progress ---------- */

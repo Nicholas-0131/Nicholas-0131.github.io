@@ -12,10 +12,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="style.css?v=20261216-atlas">
+  <link rel="stylesheet" href="style.css?v=20261216-nav2">
   <link rel="stylesheet" href="atlas-links.css?v=1">
-  <link rel="stylesheet" href="universe/figures.css?v=1">
-  <link rel="stylesheet" href="universe/atlas.css?v=2">
+  <link rel="stylesheet" href="universe/figures.css?v=3">
+  <link rel="stylesheet" href="universe/atlas.css?v=3">
 </head>
 <body class="home-page">
 
@@ -30,6 +30,7 @@
       </a>
       <div class="atlas-tools">
         <div id="toolset"></div>
+        <a href="cv.html" class="atlas-cv">CV<span class="sr-only"><span data-lang="zh"> · 简历</span><span data-lang="en"> · Curriculum vitae</span><span data-lang="ja" lang="ja"> · 履歴書</span></span><svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M2 10 10 2M3 2h7v7"/></svg></a>
         <label class="atlas-lang">
           <select class="lang-select" aria-label="Language">
             <option value="zh">中文</option><option value="en">EN</option><option value="ja">日本語</option>
@@ -67,9 +68,19 @@
         <nav class="nav" id="nav" aria-label="Primary">
           <a href="#universe" class="back-atlas"><span aria-hidden="true">✧ </span><span data-lang="zh">返回数学宇宙</span><span data-lang="en">Return to the Universe</span><span data-lang="ja" lang="ja">数学宇宙に戻る</span></a>
           <a href="about.html"><span data-lang="zh">关于</span><span data-lang="en">About</span><span data-lang="ja" lang="ja">自己紹介</span></a>
-          <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
+          <div class="research-nav">
+            <a href="research.html"><span data-lang="zh">研究</span><span data-lang="en">Research</span><span data-lang="ja" lang="ja">研究</span></a>
+            <button type="button" class="research-toggle-nav" aria-expanded="false" aria-controls="research-menu">
+              <span class="sr-only"><span data-lang="zh">研究子菜单</span><span data-lang="en">Research submenu</span><span data-lang="ja" lang="ja">研究サブメニュー</span></span>
+              <svg width="11" height="7" viewBox="0 0 12 7" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="m1 1 5 5 5-5"/></svg>
+            </button>
+            <div id="research-menu" hidden>
+              <a href="research.html#interests"><span data-lang="zh">研究方向</span><span data-lang="en">Research interests</span><span data-lang="ja" lang="ja">研究分野</span></a>
+              <a href="research.html#projects"><span data-lang="zh">当前项目</span><span data-lang="en">Current projects</span><span data-lang="ja" lang="ja">研究テーマ</span></a>
+              <a href="kakeya.html"><span data-lang="zh">Kakeya 工作台</span><span data-lang="en">Kakeya Workspace</span><span data-lang="ja" lang="ja">掛谷ワークスペース</span></a>
+            </div>
+          </div>
           <a href="blog.html"><span data-lang="zh">笔记</span><span data-lang="en">Notes</span><span data-lang="ja" lang="ja">ノート</span></a>
-          <a href="kakeya.html"><span data-lang="zh">工作台</span><span data-lang="en">Workspace</span><span data-lang="ja" lang="ja">研究室</span></a>
           <a href="cv.html"><span data-lang="zh">简历</span><span data-lang="en">CV</span><span data-lang="ja" lang="ja">履歴書</span></a>
           <a href="contact.html"><span data-lang="zh">联系</span><span data-lang="en">Contact</span><span data-lang="ja" lang="ja">連絡先</span></a>
         </nav>
@@ -288,16 +299,16 @@
         <span class="footer-meta"><span data-lang="zh">数学 · 中国科大</span><span data-lang="en">Mathematics · USTC</span><span data-lang="ja" lang="ja">数学 · 中国科学技術大学</span></span>
       </div>
       <p class="footer-meta">© 2026 Nicholas Shu</p>
-      <p class="friend-links"><span data-lang="zh">友情链接：</span><span data-lang="en">Friends: </span><span data-lang="ja" lang="ja">友人のサイト：</span><a href="https://www.raymondzylei.me/" target="_blank" rel="noopener noreferrer">https://www.raymondzylei.me/</a> <span aria-hidden="true">↗</span></p>
+      <p class="friend-links"><span data-lang="zh">友情链接：</span><span data-lang="en">Friends: </span><span data-lang="ja" lang="ja">友人のサイト：</span><a href="https://www.raymondzylei.me/" target="_blank" rel="noopener noreferrer"><span lang="zh">雷章越</span></a> <span aria-hidden="true">↗</span></p>
       <p class="footer-tagline"><span data-lang="zh">为数学而建。</span><span data-lang="en">Built with passion for Mathematics.</span>
 <span data-lang="ja" lang="ja">数学への情熱を込めて。</span></p>
     </div>
   </footer>
 
-  <script src="script.js?v=20261216-atlas"></script>
+  <script src="script.js?v=20261216-nav2"></script>
   <script src="atlas-links.js?v=1"></script>
-  <script src="universe/entry.js?v=2"></script>
-  <script type="module" src="universe/figures.js?v=1"></script>
+  <script src="universe/entry.js?v=3"></script>
+  <script type="module" src="universe/figures.js?v=3"></script>
 </body>
 </html>
 
