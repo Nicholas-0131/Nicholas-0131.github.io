@@ -13,7 +13,7 @@ const server=createServer(async(req,res)=>{
   try{
     let path=decodeURIComponent(new URL(req.url,'http://localhost').pathname)
     if(path==='/')path='/index.html'
-    if(!/^\/(?:universe\/|image\/|posts\/|[^/]+$)/.test(path)||path.includes('..')||path.includes('\\'))throw Error()
+    if(!/^\/(?:universe\/|workspace\/|image\/|posts\/|[^/]+$)/.test(path)||path.includes('..')||path.includes('\\'))throw Error()
     const file=await realpath(resolve(root,'.'+path))
     const rel=relative(root,file)
     const type=mime[extname(file)]

@@ -56,7 +56,7 @@
     ["spectral-geometry", ["谱几何", "Spectral geometry", "スペクトル幾何学"],
       ["laplace-beltrami", "eigenvalue", "spectral"]]
   ];
-  const workspace = ["kakeya.html", ["凸 Kakeya 研究工作台", "Convex Kakeya workspace", "凸掛谷研究ワークスペース"],
+  const workspace = ["kakeya.html", ["凸 Kakeya 研究", "Convex Kakeya research", "凸掛谷研究"],
     ["s-kakeya", "convex-body", "support-function"]];
   const notes = [
     ["Gidas-Spruck.pdf", ["Gidas–Spruck · 非线性椭圆方程的正解", "Gidas–Spruck · Positive solutions of nonlinear elliptic equations", "Gidas–Spruck · 非線形楕円型方程式の正値解"],
@@ -100,6 +100,14 @@
       }
     }
     if (frontier || workspace[2].includes(id)) add(workspace[0] + "?lang=" + lang, workspace[1]);
+    const lab = "workspace.html?lang=" + lang;
+    if (frontier) add(lab, ["数学工作台", "Math workspace", "数学ワークスペース"]);
+    if (["convex-kakeya", "s-kakeya", "convex-hull", "width"].includes(id)) {
+      add(lab + "#kakeya", ["Kakeya 几何挑战", "Kakeya challenge", "掛谷チャレンジ"]);
+    }
+    if (["heat-equation", "wave-equation", "heat-kernel", "dalembert-wave"].includes(id)) {
+      add(lab + "#pde", ["PDE 模拟器", "PDE simulator", "偏微分方程式シミュレーター"]);
+    }
     for (const [file, title, ids] of notes) {
       if (!ids.includes(id)) continue;
       const pdf = file.endsWith(".pdf");

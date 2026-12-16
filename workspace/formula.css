@@ -1,0 +1,44 @@
+.fx-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:1rem}
+.fx-pane {display:flex;flex-direction:column;gap:.9rem}
+.fx-head,.fx-foot {justify-content:space-between;min-height:42px}
+.fx-head .lab-label {font-size:.95rem;color:var(--text)}
+.fx-head .lab-select {max-width:75%}
+.fx-tools {display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+.fx-tools button {
+  font:1.16rem/1.2 var(--font-serif);color:var(--lab-ink);
+  min-height:39px;background:var(--lab-tint);border:1px solid transparent;border-radius:4px
+}
+.fx-tools button:hover {border-color:var(--lab-ink)}
+.fx-input.lab-field {
+  width:100%;resize:vertical;flex:auto;min-height:10.5rem;
+  font:1rem/1.8 var(--font-mono);padding:.9rem;tab-size:2;caret-color:var(--lab-ink)
+}
+.fx-input[aria-invalid=true] {border-color:var(--lab-gold)}
+.fx-live {display:flex;align-items:center;gap:.6rem}
+.fx-live::before {content:"";width:7px;height:7px;border-radius:50%;background:var(--lab-ink);box-shadow:0 0 0 4px var(--lab-tint)}
+.fx-engine {font:.8rem var(--font-mono);color:var(--muted)}
+.fx-scroll {
+  overflow:auto;flex:1;display:flex;border:1px solid var(--border);border-radius:5px;min-height:11rem;max-height:32rem;
+  background:radial-gradient(color-mix(in srgb,var(--lab-grid) 66%, transparent) .7px,transparent 1px) center/16px 16px
+}
+.fx-preview {margin:auto;flex:none;padding:1.25rem;color:var(--muted);font-size:.92rem}
+.fx-preview .katex-display {margin:0;color:var(--text);font-size:clamp(1.03rem,1.62vw,1.35rem)}
+.fx-message {margin:.9rem 0;overflow-wrap:anywhere}
+.fx-message.fx-warn {color:var(--lab-gold)}
+
+/* Measure at a fixed size so exported geometry is independent of the viewport. */
+.fx-measure {position:fixed;inset:0 auto auto 0;visibility:hidden;pointer-events:none;width:max-content;font-size:48px;color:black}
+.fx-measure .katex-display {margin:0}
+.fx-measure .katex {font-size:1em}
+.fx-baseline {display:inline-block;width:0;height:0;vertical-align:baseline}
+@media (min-width:821px) and (max-width:1130px), (max-width:601px) {
+  .fx-tools {grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media (max-width:820px) {
+  .fx-grid {grid-template-columns:minmax(0,1fr)}
+  .fx-input.lab-field {min-height:7rem;height:7rem}
+  .fx-scroll {min-height:9rem}
+  .fx-head,.fx-foot {min-height:32px}
+  .fx-pane {gap:.75rem}
+  .fx-preview {padding:.75rem}
+}

@@ -1,0 +1,126 @@
+.pde-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(310px,29%,350px);
+  gap:18px;
+  align-items:start;
+}
+.pde-main, .pde-controls { min-width:0; }
+.pde-head, .pde-key, .pde-player {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.pde-head { justify-content:space-between; }
+.pde-layout .lab-label { margin:0; }
+.pde-modes {
+  display:inline-flex;
+  border:1px solid var(--border);
+  border-radius:6px;
+  background:var(--bg);
+  padding:3px;
+  gap:3px;
+}
+.pde-modes button, .pde-presets button, .pde-clear {
+  background:transparent;
+  color:var(--muted);
+  border:0;
+  cursor:pointer;
+  font:inherit;
+  font-size:.85rem;
+}
+.pde-modes button { border-radius:4px; min-height:36px; padding:5px 15px; }
+.pde-modes button[aria-pressed="true"], .pde-presets button[aria-pressed="true"] {
+  color:var(--lab-ink);
+  background:color-mix(in srgb,var(--lab-ink) 10%,transparent);
+  border-color:var(--lab-ink);
+}
+.pde-modes button:hover, .pde-presets button:hover { color:var(--lab-ink); }
+.pde-formula { font:italic 1.5rem/1.25 var(--font-serif); letter-spacing:.02em; }
+.pde-formula sub { font-size:.66em; }
+.pde-graph {
+  width:100%;
+  height:clamp(244px,25vw,305px);
+  margin:10px 0 4px;
+  user-select:none;
+  touch-action:none;
+  cursor:crosshair;
+}
+.pde-layout :focus-visible { outline:2px solid var(--lab-ink); outline-offset:3px; }
+.pde-grid path { stroke:var(--lab-grid); }
+.pde-grid text { fill:var(--muted); text-anchor:middle; font:11px var(--font-mono); }
+.pde-first, .pde-curve { fill:none; stroke-linejoin:round; stroke-linecap:round; }
+.pde-first { stroke:var(--lab-gold); stroke-width:1.7; stroke-dasharray:5 5; }
+.pde-curve { stroke:var(--lab-ink); stroke-width:2.55; }
+.pde-probe line { stroke:var(--muted); stroke-dasharray:2 4; opacity:.65; }
+.pde-probe circle { stroke:var(--lab-surface); stroke-width:1.8; fill:var(--lab-ink); }
+.pde-key {
+  font-size:.78rem;
+  gap:5px 16px;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.pde-key span:first-child::before, .pde-key span:nth-child(2)::before {
+  display:inline-block;
+  content:"";
+  width:19px;
+  border-top:2px solid var(--lab-ink);
+  margin-right:7px;
+  vertical-align:middle;
+}
+.pde-key span:nth-child(2)::before { border-top:2px dashed var(--lab-gold); }
+.pde-clock, .pde-reading, .pde-value { font: .8rem/1.6 var(--font-mono); color:var(--text); }
+.pde-reading { margin-left:auto; white-space:pre; }
+.pde-player {
+  padding-top:15px;
+  margin-bottom:10px;
+  border-top:1px solid var(--border);
+}
+.pde-player .pde-play { min-width:100px; }
+.pde-player .pde-reset { width:42px; padding-inline:0; }
+.pde-player .pde-time { min-width:70px; flex:1; }
+.pde-layout input[type="range"] {
+  display:block;
+  width:100%;
+  min-height:32px;
+  cursor:pointer;
+  accent-color:var(--lab-ink);
+}
+.pde-controls { display:grid; gap:20px; }
+.pde-clear { min-height:32px; color:var(--lab-ink); font-size:.8rem; }
+.pde-clear:hover { text-decoration:underline; }
+.pde-presets {
+  margin-top:8px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+}
+.pde-presets button {
+  padding:11px 6px;
+  border:1px solid var(--border);
+  border-radius:5px;
+  background:var(--bg);
+  font-size:.79rem;
+}
+.pde-presets svg { margin:0 auto 5px; }
+.pde-param { margin:4px 0; }
+.pde-controls .pde-speed { width:6rem; }
+.pde-model { border-top:1px solid var(--border); padding-top:16px; }
+.pde-model summary { cursor:pointer; font-size:.88rem; color:var(--lab-ink); }
+.pde-model p { margin-top:10px; }
+@media(max-width:850px) {
+  .pde-layout { grid-template-columns:minmax(0,1fr); gap:14px; }
+  .pde-presets { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .pde-graph { height:clamp(220px,46vw,300px); }
+}
+@media(max-width:550px) {
+  .pde-layout .lab-panel { padding:14px; }
+  .pde-presets { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .pde-modes button { padding-inline:9px; font-size:.8rem; }
+  .pde-formula { font-size:1.2rem; }
+  .pde-player .pde-time { order:4; flex-basis:100%; }
+  .pde-clock { margin-left:auto; }
+  .pde-reading { width:100%; }
+  .pde-player { gap:6px 8px; margin-bottom:5px; padding-top:10px; }
+  .pde-key { margin-bottom:9px; }
+}

@@ -4,13 +4,35 @@
 
 ## 使用
 
-解压后打开 `index.html`，或通过静态文件服务器预览。上线时，将压缩包内的文件和目录按原结构一起上传。
+首页包含全屏三维星图 **Atlas Mathematica**。请通过 HTTP 静态服务器预览，保留 `universe/` 目录结构。直接双击 `index.html` 可进入原主页，浏览器在 file 协议下会限制星图的模块及 JSON 加载。
+
+本地可用 Node.js 22.7 或更高版本，在项目根目录运行 `node universe/tools/serve.mjs`，打开 [本地预览](http://127.0.0.1:4173/)。使用 `node universe/tools/validate.mjs` 检查数学数据。详见 [星图操作与维护说明](universe/README.md)。
 
 页眉语言选择器支持中文、English、日本語。选择会保存到浏览器，站内链接同时携带 `lang` 参数，例如：
 
 - `index.html?lang=ja`：日语首页
 - `cv.html?lang=ja`：日语履历书
 - `cv.html?lang=en`：英文简历
+
+## 公开数学工作台
+
+运行 `node universe/tools/serve.mjs` 后打开 [中文工作台](http://127.0.0.1:4173/workspace.html?lang=zh)。五个工具均可免登录使用。站点按原结构部署，保留 `workspace.html`、整个 `workspace/`、`universe/data/` 和 `universe/vendor/`（含字体及许可证）。浏览器直接打开本地 HTML 时会限制模块加载。
+
+| 入口 | 用法 |
+| --- | --- |
+| `workspace.html#kakeya` | 拖动顶点或用方向键调整凸多边形。通过最小宽度检验单位线段的逐方向覆盖，独立于角度滑块的采样。 |
+| `workspace.html#formula` | 编辑一条 KaTeX 支持的数学表达式，复制代码或导出透明背景的 SVG、PNG。导出时按需加载 `workspace/formula-fonts/` 中的字形轮廓。中日文等额外字符使用系统字体。 |
+| `workspace.html#dictionary` | 搜索三语名称和别名，按学科筛选，复制名称或 LaTeX。复用星图数据，并由 `workspace/basics.js` 补充基础词。链接末尾可加词条 ID，例如 `#dictionary/geodesic`。 |
+| `workspace.html#pde` | 手绘初值或选择预设，比较一维热方程和波动方程。区间两端固定为零，波动方程初速度为零。 |
+| `workspace.html#paths` | 五条路线各含四道练习。内容在 `workspace/courses.js`，各站用星图节点 ID 对应术语。可直接进入 `#paths/convex` 或 `#paths/equations` 等路线。 |
+
+学习进度保存在当前浏览器的 `workspace.lessons.v1`。公式草稿和实验参数仅在当前页面存续，切换语言和工具时会保留。私人研究区沿用外部登录入口，公开工具不读取研究记录或附件。`kakeya.html` 保留项目定义、挑战入口和折叠的私人研究链接。
+
+正式域名上的两项操作会自动发送结果。访客手动调整出可行的凸多边形后，发送顶点坐标供服务端重新计算面积。标记练习完成时发送练习编号，取消标记只修改本机进度。页面会显示上传范围和状态。公式原文、词典查询、模拟器手绘曲线和浏览器标识均不在上传内容中。本机预览不发送记录，网络失败时仍能继续使用工具。
+
+[站主结果页](https://nicholas-math-results.youngflute8193.chatgpt.site/) 与研究资料分开部署，使用 ChatGPT 登录并由服务端校验账号。只展示近 30 天的有效图形与练习完成次数，读取和写入时清理过期记录。统计以操作为单位，同一人可产生多条记录。匿名写入只做来源、格式、几何条件和请求频率校验，不能据此辨别真实身份或用于正式排名。
+
+用 `node workspace/validate.mjs` 检查词条和练习的三语完整性、星图引用、公式、字形映射与页面导航。星图数据校验仍使用 `node universe/tools/validate.mjs`。
 
 ## 文件
 

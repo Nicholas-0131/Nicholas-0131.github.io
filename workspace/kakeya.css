@@ -1,0 +1,92 @@
+.kg-page {
+  --kg-alert: #ae4937;
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+html[data-theme="dark"] .kg-page { --kg-alert: #ffa18d; }
+.kg-layout { display: grid; grid-template-columns: minmax(0, 1.68fr) minmax(310px, 1fr); gap: 18px; }
+.kg-layout .kg-plate {
+  padding: 0;
+  overflow: hidden;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.kg-head { justify-content: space-between; padding: 15px 18px; border-bottom: 1px solid var(--border); }
+.kg-presets { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; min-width: 0; }
+.kg-head .kg-presets select { width: auto; max-width: 100%; }
+.kg-sketch {
+  width: 100%;
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: 480px;
+  margin: auto;
+  overflow: hidden;
+  color: var(--lab-ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.kg-guides { fill: none; stroke: currentColor; opacity: .55; stroke-dasharray: 6 6; stroke-width: 1.4; }
+.kg-outline { stroke: currentColor; stroke-width: 2.25; stroke-linejoin: round; }
+.kg-stick { color: var(--lab-gold); fill: currentColor; stroke: var(--lab-surface); stroke-linecap: round; stroke-width: 1.5; }
+.kg-stick-shadow { stroke-width: 7; }
+.kg-segment { stroke: currentColor; stroke-width: 4; }
+.kg-page .kg-miss { color: var(--kg-alert); }
+.kg-handle { touch-action: none; cursor: grab; outline: none; }
+.kg-handle:active { cursor: grabbing; }
+.kg-touch { fill: transparent; }
+.kg-ring { fill: currentColor; fill-opacity: .13; }
+.kg-knot { fill: var(--lab-surface); stroke: currentColor; stroke-width: 3; }
+.kg-handle:hover .kg-ring, .kg-handle:focus-visible .kg-ring { fill-opacity: .22; stroke: currentColor; stroke-width: 1.5; }
+.kg-handle:active .kg-knot { fill: currentColor; }
+.kg-handle text {
+  font: italic 20px var(--font-serif);
+  fill: currentColor;
+  stroke: var(--lab-surface);
+  stroke-width: 4;
+  paint-order: stroke;
+}
+.kg-scale { color: var(--muted); pointer-events: none; }
+.kg-scale path { stroke: currentColor; stroke-width: 1.5; }
+.kg-scale text { fill: currentColor; font: 15px var(--font-mono); }
+.kg-plate .kg-instructions { margin: 0; padding: 13px 18px; border-top: 1px solid var(--border); }
+.kg-controls { display: flex; flex-direction: column; justify-content: space-between; min-width: 0; gap: 18px; }
+.kg-goal { font-size: .98rem; line-height: 1.65; color: var(--text); }
+.kg-outcome { margin: 12px 0 14px; color: var(--lab-ink); font-size: .93rem; font-weight: 600; }
+.kg-results { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.kg-results div + div { border-left: 1px solid var(--border); padding-left: 18px; }
+.kg-results dt { font-size: .8rem; color: var(--muted); }
+.kg-results dd { margin-top: 6px; font: 500 clamp(1.65rem, 3cqw, 2.15rem)/1.1 var(--font-serif); }
+.kg-best { color: var(--lab-ink); }
+.kg-section { padding-top: 15px; border-top: 1px solid var(--border); }
+.kg-control { display: grid; gap: 6px; margin-bottom: 10px; }
+.kg-key, .kg-tools { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.kg-key > span:first-child { margin: 0; }
+.kg-width-value, .kg-angle-value { font: .96rem var(--font-mono); color: var(--lab-ink); }
+.kg-angle-value { color: var(--lab-gold); }
+.kg-control input { width: 100%; height: 24px; cursor: pointer; accent-color: var(--lab-ink); }
+.kg-control .kg-angle { accent-color: var(--lab-gold); }
+.kg-tools .lab-hint { margin: 0; }
+.kg-controls .lab-btn { font-size: .83rem; min-height: 38px; padding: .42rem .75rem; }
+.kg-controls .lab-btn:disabled { opacity: .5; cursor: not-allowed; }
+.kg-controls .kg-current { margin: 12px 0 0; }
+.kg-proof { margin-top: 16px; font-size: .89rem; line-height: 1.8; color: var(--muted); }
+.kg-proof summary { width: fit-content; cursor: pointer; color: var(--lab-ink); }
+.kg-proof p { max-width: 80ch; margin-top: .7rem; }
+@container (max-width: 770px) {
+  .kg-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .kg-head { padding: 12px; }
+  .kg-plate .kg-instructions { padding: 12px 14px; }
+  .kg-controls { gap: 14px; }
+  .kg-handle text { font-size: 24px; }
+  .kg-touch { r: 29px; }
+  .kg-knot { r: 8px; }
+  .kg-scale text { font-size: 18px; }
+}
+@container (max-width: 460px) {
+  .kg-presets .lab-label { display: none; }
+  .kg-layout .kg-controls { padding: 16px; }
+  .kg-head .kg-presets { flex: 1 1 0; }
+  .kg-head .kg-presets select { width: 100%; }
+  .kg-controls .lab-btn { padding-inline: .6rem; }
+}
