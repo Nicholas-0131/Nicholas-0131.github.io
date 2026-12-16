@@ -186,7 +186,7 @@
   }
   dialog.addEventListener('close',()=>{if(!dialog.open)stopAI()})
   window.addEventListener('pagehide',stopAI)
-  async function askAI(action,data,success) {
+  async function askAI(action,data,success,statement) {
     if(aiJob)return
     const job=aiJob=new AbortController()
     const start=Date.now()
@@ -195,7 +195,12 @@
       if($('pl-elapsed'))$('pl-elapsed').textContent=Math.floor((Date.now()-start)/1000)+' s'
     },1000)
     try {
-      const reply=await ProofAI.submit(action,{...data,language:lang},job.signal)
+      const request={...data,language:lang}
+      if(statement){
+        request.problem=tr(statement)
+        request.brief=true
+      }
+      const reply=await ProofAI.submit(action,request,job.signal)
       if(job.signal.aborted||!dialog.open)return
       if(reply.verdict==='unresolved')return localProof(data.problem,data.given,'',reply)
       if(reply.verdict)return verdict(reply)
@@ -267,6 +272,16 @@
     adopt(result,value,assumptions)
     if(reason||reply)toast(quota?'aiQuota':'aiFallback')
   }
+  // Only the full-claim recognizers may supply a standard interpretation.
+  // Keep the user's words for display and for any offline recovery. Send no
+  // reference solution, saved proof or graph to the model.
+  function interpretedClaim(value,assumptions) {
+    if(assumptions||ProofSolver.restricted(prefs)||value.length>800)return
+    try {
+      const claim=window.proveDeRham(value)||window.proveManifold(value)
+      if(claim?.statement?.length===3&&claim.nodes?.length)return claim.statement
+    } catch {}
+  }
   function start() {
     if(busy||aiJob)return
     const value=draft.trim()
@@ -275,10 +290,13 @@
       if(aiState===null)return
       const assumptions=given.trim()
       if(!online())return localProof(value,assumptions)
-      return askAI('prove',{problem:value,given:assumptions,preferences:parameters(prefs)},result=>{
+      const statement=interpretedClaim(value,assumptions)
+      const data={problem:value,given:assumptions,preferences:parameters(prefs)}
+      return askAI('prove',data,result=>{
         dialog.close()
+        if(statement)result.statement=statement
         adopt(result,value,assumptions)
-      })
+      },statement)
     }
     const ex=ProofExamples.find(x=>[...x.title,...x.problem].includes(value))
     if(ex&&!given.trim()) return startExample(ex)
