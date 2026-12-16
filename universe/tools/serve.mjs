@@ -3,6 +3,8 @@ import {createServer} from 'node:http'
 import {readFile,realpath} from 'node:fs/promises'
 import {fileURLToPath} from 'node:url'
 import {extname,relative,resolve,isAbsolute} from 'node:path'
+import {createProofHandler} from '../../prooflab/server/deepseek.mjs'
+const proofHandler=createProofHandler()
 const root=await realpath(fileURLToPath(new URL('../../',import.meta.url)))
 const mime={
   '.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8',
@@ -11,15 +13,17 @@ const mime={
 }
 const server=createServer(async(req,res)=>{
   try{
+    if(req.url.startsWith('/api/prooflab/'))return await proofHandler(req,res)
     let path=decodeURIComponent(new URL(req.url,'http://localhost').pathname)
     if(path==='/')path='/index.html'
-    if(!/^\/(?:universe\/|workspace\/|image\/|posts\/|[^/]+$)/.test(path)||path.includes('..')||path.includes('\\'))throw Error()
+    if(!/^\/(?:universe\/|workspace\/|prooflab\/|image\/|posts\/|[^/]+$)/.test(path)||path.includes('..')||path.includes('\\'))throw Error()
     const file=await realpath(resolve(root,'.'+path))
     const rel=relative(root,file)
     const type=mime[extname(file)]
-    if(!type||rel.startsWith('..')||isAbsolute(rel)||!['GET','HEAD'].includes(req.method))throw Error()
+    if(!type||rel.startsWith('..')||isAbsolute(rel)||/^prooflab[\\/]server[\\/]/i.test(rel)||!['GET','HEAD'].includes(req.method))throw Error()
     const data=await readFile(file)
-    res.writeHead(200,{'Content-Type':type,'Content-Length':data.length,'Cache-Control':'no-store'})
+    res.writeHead(200,{'Content-Type':type,'Content-Length':data.length,'Cache-Control':'no-store',
+      'X-Frame-Options':'SAMEORIGIN','X-Content-Type-Options':'nosniff'})
     res.end(req.method==='GET'?data:undefined)
   }catch{res.writeHead(404);res.end('Not found')}
 })
