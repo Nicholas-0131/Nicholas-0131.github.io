@@ -20,22 +20,35 @@
 }
 
 % English and Latin characters
-\IfFontExistsTF{TeX Gyre Termes}{\setmainfont[Ligatures=TeX]{TeX Gyre Termes}}{\setmainfont[Ligatures=TeX,Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}}
+\IfFontExistsTF{TeX Gyre Termes}{
+  \setmainfont[Ligatures=TeX]{TeX Gyre Termes}
+}{
+  \IfFontExistsTF{texgyretermes-regular.otf}{
+    \setmainfont[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]{texgyretermes}
+  }{
+    \setmainfont[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}
+  }
+}
 
 % Preserve Yu fonts when available; use open Japanese fonts otherwise.
 \IfFontExistsTF{Yu Mincho}{
   \setCJKmainfont[BoldFont=Yu Mincho Demibold,AutoFakeSlant=true]{Yu Mincho}
   \setCJKsansfont[BoldFont=Yu Gothic Bold]{Yu Gothic}
 }{
-  \setCJKmainfont[BoldFont=Noto Serif CJK JP Bold,AutoFakeSlant=true]{Noto Serif CJK JP}
-  \setCJKsansfont{Noto Sans CJK JP}
+  \IfFontExistsTF{Noto Serif CJK JP}{
+    \setCJKmainfont[BoldFont=Noto Serif CJK JP Bold,AutoFakeSlant=true]{Noto Serif CJK JP}
+    \setCJKsansfont{Noto Sans CJK JP}
+  }{
+    \setCJKmainfont[BoldFont=HaranoAjiMincho-Bold.otf,AutoFakeSlant=true]{HaranoAjiMincho-Regular.otf}
+    \setCJKsansfont[BoldFont=HaranoAjiGothic-Bold.otf]{HaranoAjiGothic-Medium.otf}
+  }
 }
 
 \definecolor{navy}{HTML}{183650}
 \hypersetup{
   colorlinks=true,
   urlcolor=navy,
-  pdftitle={日本语履歴書}
+  pdftitle={日本語履歴書}
 }
 
 \setlength{\parindent}{0pt}
@@ -51,9 +64,9 @@
 \titleformat{\section}
   {\large\bfseries\color{navy}}
   {}{0pt}{}
-  [\vspace{-4pt}\color{navy}\titlerule]
+  [\vspace{-2pt}\color{navy}\titlerule]
 
-\titlespacing*{\section}{0pt}{8pt}{4pt}
+\titlespacing*{\section}{0pt}{6pt}{4pt}
 
 \newcommand{\entry}[3]{
   \textbf{#1}\hfill{\small #2}\\
@@ -172,13 +185,13 @@
 
 \textbf{基礎科目：}
 数学解析、線形代数学、常微分方程式論、
-古典微分幾何学、凸解析。\\
+古典微分幾何学、凸解析。\par\medskip
 
 \textbf{発展的な学習・自主研究：}
 滑らかな多様体、微分位相幾何学、
 幾何解析学、偏微分方程式論、
 極小曲面論、微分形式、
-ド・ラームコホモロジー。\\
+ド・ラームコホモロジー。\par\medskip
 
 \emph{
 注：上記には大学での履修科目と
@@ -195,7 +208,6 @@
 \textbf{技術スキル：}
 LaTeX、XeLaTeX、Beamer、SolidWorks。\\
 \textbf{言語：}
-中国語（母語）；
-英語（習熟度未記載）。
+中国語（母語）、英語（流暢）、日本語（学習中）、広東語（流暢）。
 
 \end{document}

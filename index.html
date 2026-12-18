@@ -16,6 +16,21 @@
   <link rel="stylesheet" href="atlas-links.css?v=1">
   <link rel="stylesheet" href="universe/figures.css?v=3">
   <link rel="stylesheet" href="universe/atlas.css?v=3">
+  <style>
+    #about-preview { align-items: center; }
+    #about-preview .split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(9rem, 18vw, 14rem);
+      align-items: center;
+      gap: clamp(1.5rem, 3vw, 3rem);
+    }
+    .about-portrait { width: 100%; height: auto; border-radius: 3px; }
+    @media (max-width: 560px) {
+      #about-preview { grid-template-columns: 1fr 40%; column-gap: 1rem; }
+      #about-preview .split { display: contents; }
+      #about-preview .split-left { grid-column: 1 / -1; grid-row: 2; }
+    }
+  </style>
 </head>
 <body class="home-page">
 
@@ -159,6 +174,15 @@
 <span data-lang="ja" lang="ja">プロフィールを見る</span> <span class="arrow">→</span></a>
           </div>
         </div>
+        <figure>
+          <img class="about-portrait" src="image/nicholas-shu-speaking.jpg"
+               alt="" width="720" height="900" loading="lazy" decoding="async">
+          <figcaption class="sr-only">
+            <span data-lang="zh">舒屹扬在讲台上发言</span>
+            <span data-lang="en">Nicholas Shu speaking at a lectern</span>
+            <span data-lang="ja" lang="ja">演壇で話す舒屹扬</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 

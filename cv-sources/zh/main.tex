@@ -16,15 +16,27 @@
 }
 
 % English font
-\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}}
+\IfFontExistsTF{TeX Gyre Termes}{
+  \setmainfont[Ligatures=TeX]{TeX Gyre Termes}
+}{
+  \IfFontExistsTF{texgyretermes-regular.otf}{
+    \setmainfont[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]{texgyretermes}
+  }{
+    \setmainfont[Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{NimbusRoman}
+  }
+}
 
 % Preserve the Windows fonts when available; use open CJK fonts otherwise.
 \IfFontExistsTF{SimSun}{
   \setCJKmainfont[BoldFont=SimHei,ItalicFont=KaiTi]{SimSun}
   \setCJKsansfont{SimHei}
 }{
-  \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold,AutoFakeSlant=true]{Noto Serif CJK SC}
-  \setCJKsansfont{Noto Sans CJK SC}
+  \IfFontExistsTF{Noto Serif CJK SC}{
+    \setCJKmainfont[BoldFont=Noto Serif CJK SC Bold,AutoFakeSlant=true]{Noto Serif CJK SC}
+    \setCJKsansfont{Noto Sans CJK SC}
+  }{
+    \ctexset{fontset=fandol}
+  }
 }
 
 \definecolor{navy}{HTML}{183650}
@@ -50,10 +62,10 @@
   {}
   {0pt}
   {}
-  [\vspace{-4pt}\color{navy}\titlerule]
+  [\vspace{-2pt}\color{navy}\titlerule]
 
 \titlespacing*{\section}
-  {0pt}{8pt}{4pt}
+  {0pt}{6pt}{4pt}
 \newcommand{\entry}[3]{%
   \textbf{#1}\hfill{\small #2}\\%
   {\emph{#3}}\par%
@@ -114,5 +126,6 @@
 \emph{说明：以上兼含正式课程与自主学习内容。}
 \section*{学生工作与技能}
 \textbf{学生工作：} 少年班学院班级团支部书记（2025--至今）；少年班学院学生会学术实践部干事（2026--至今）。\\
-\textbf{技术工具：} LaTeX、XeLaTeX、Beamer、SolidWorks。\quad\textbf{语言：} 中文（母语）、英语（水平待补充）。
+\textbf{技术工具：} LaTeX、XeLaTeX、Beamer、SolidWorks。\\
+\textbf{语言：} 中文（母语）、英语（流利）、日语（学习中）、粤语（流利）。
 \end{document}
