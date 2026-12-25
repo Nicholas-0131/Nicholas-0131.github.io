@@ -95,12 +95,13 @@
       atlas.classList.add('opening')
       const skip=document.createElement('button')
       skip.className='skip'
-      skip.textContent=({en:'Skip intro',zh:'跳过开场',ja:'イントロをスキップ'})[document.documentElement.lang]+' ↠'
+      const labels={en:'Skip intro',zh:'跳过开场',ja:'イントロをスキップ'}
+      skip.textContent=(labels[document.documentElement.dataset.lang] || labels.en)+' ↠'
       skip.onclick=()=>{pref.set('seen',true);atlas.classList.remove('opening')}
       atlas.querySelector('#toolset').append(skip)
       setTimeout(()=>{if(!app)skip.onclick()},4800)
     }
-    import('./atlas.js?v=3').then(async ({createAtlas}) => {
+    import('./atlas.js?v=4').then(async ({createAtlas}) => {
       app = await createAtlas({atlas, sky, pref, enter, reduce})
       if(location.hash.startsWith('#star=')) route()
       visibility()

@@ -22,17 +22,29 @@ function formula(el,source){
 export async function createAtlas(env){
   const {atlas,sky,pref,enter,reduce}=env
   const $=s=>atlas.querySelector(s)
+  const root=document.documentElement
+  // Use the site's language selection even if a browser translator rewrites html.lang.
+  function siteLanguage(){
+    const lang=root.dataset.lang
+    return ['en','zh','ja'].includes(lang)?lang:'en'
+  }
   const graph=await loadGraph()
   const {nodes,map,journeys}=graph
   const fields=nodes.filter(n=>n.type==='discipline')
   const state={
-    lang:document.documentElement.lang, panel:'',filter:{},year:present,
+    lang:siteLanguage(), panel:'',filter:{},year:present,
     sound:pref.get('sound'), direct:pref.get('direct'),lite:pref.get('lite',innerWidth<680),
     intro:!location.hash&&!reduce.matches&&!pref.get('seen')&&scrollY===0, selected:null,
     explore:false,engaged:false,history:false,playing:false,speed:1
   }
   let audio,screen,tour,timer,clock,playTime,query='',pathStart,pathEnd,active=false,returnFocus
   const t=key=>tr(state.lang,key)
+  function updateTitle(){
+    const title=root.getAttribute('data-title-'+state.lang)?.trim()
+    const fallback=state.lang==='en'?'Nicholas Shu | Mathematics':'舒屹扬 | 数学'
+    const homeTitle=title && !/^(null|undefined)$/i.test(title)?title:fallback
+    document.title=active?t('title')+' · Nicholas Shu':homeTitle
+  }
   const name=n=>escape(n.name[state.lang])
   const year=y=>yearText(state.lang,y)
   const btn=(id,title=t(id),cls='')=>'<button class="'+cls+'" data-act="'+id+'">'+title+'</button>'
@@ -364,6 +376,8 @@ export async function createAtlas(env){
   }
   filterGraph(graph,state)
   screen=await renderer(env,graph,state,actions)
+  // The selection may have changed during the asynchronous renderer setup.
+  state.lang=siteLanguage()
   controls()
   state.start=performance.now()
   if(state.intro&&!pref.get('seen')){atlas.classList.add('opening');setTimeout(skip,3120)}
@@ -402,17 +416,18 @@ export async function createAtlas(env){
       } else if(state.panel==='filter') $('#count').textContent=nodes.filter(n=>n.show).length+' / '+nodes.length
     }
   })
-  document.addEventListener('site:language',e=>{
-    state.lang=e.detail
+  document.addEventListener('site:language',()=>{
+    state.lang=siteLanguage()
+    updateTitle()
     controls()
     if(state.panel) openPanel(state.panel,true)
-    if(active) document.title=t('title')+' · Nicholas Shu'
   })
+  updateTitle()
   function visible(on){
     if(on===active) return
     active=on
     screen.visible(on)
-    document.title=on?t('title')+' · Nicholas Shu':document.documentElement.getAttribute('data-title-'+state.lang)
+    updateTitle()
     if(!on){
       pause()
       if(timer){clearInterval(timer);timer=null;detail()}
